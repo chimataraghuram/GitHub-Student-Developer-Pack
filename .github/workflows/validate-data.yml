@@ -1,0 +1,36 @@
+name: Validate Pack Data
+
+on:
+  push:
+    branches: [main, chimataraghuram-dev]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate-json:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate offers.json and categories.json
+        run: |
+          python -c "
+          import json
+          with open('data/categories.json', encoding='utf-8') as f:
+              categories = json.load(f)
+          cat_ids = {c['id'] for c in categories}
+          with open('data/offers.json', encoding='utf-8') as f:
+              offers = json.load(f)
+          required = {'partner', 'benefit', 'duration', 'category', 'status', 'url', 'last_verified'}
+          for i, o in enumerate(offers):
+              missing = required - set(o.keys())
+              assert not missing, f'Offer {i} missing keys: {missing}'
+              assert o['category'] in cat_ids, f'Offer {o[\"partner\"]} has unknown category {o[\"category\"]}'
+          print(f'Validated {len(offers)} offers across {len(categories)} categories.')
+          "

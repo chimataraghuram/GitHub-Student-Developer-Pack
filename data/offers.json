@@ -1,0 +1,74 @@
+[
+  {
+    "partner": "GitHub Copilot",
+    "benefit": "Free access to GitHub Copilot for verified students",
+    "duration": "While student",
+    "category": "developer-tools",
+    "status": "Verified",
+    "url": "https://github.com/features/copilot",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "partner": "JetBrains",
+    "benefit": "Free access to all JetBrains IDEs",
+    "duration": "12 months (renewable)",
+    "category": "developer-tools",
+    "status": "Verified",
+    "url": "https://www.jetbrains.com/community/education/",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "partner": "DigitalOcean",
+    "benefit": "$200 in platform credit for cloud infrastructure",
+    "duration": "12 months",
+    "category": "cloud-hosting",
+    "status": "Verified",
+    "url": "https://www.digitalocean.com/github-students",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "partner": "Microsoft Azure",
+    "benefit": "$100 in Azure credits + free services",
+    "duration": "12 months",
+    "category": "cloud-hosting",
+    "status": "Verified",
+    "url": "https://azure.microsoft.com/en-us/free/students/",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "partner": "Namecheap",
+    "benefit": "1-year domain name registration + SSL certificate",
+    "duration": "12 months",
+    "category": "domains-websites",
+    "status": "Verified",
+    "url": "https://nc.me/",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "partner": "MongoDB",
+    "benefit": "$50 in MongoDB Atlas credits + certification",
+    "duration": "While student",
+    "category": "databases-apis",
+    "status": "Verified",
+    "url": "https://www.mongodb.com/students",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "partner": "Frontend Masters",
+    "benefit": "Free 6-month access to all courses and workshops",
+    "duration": "6 months",
+    "category": "education-learning",
+    "status": "Verified",
+    "url": "https://frontendmasters.com/welcome/github-student-developers/",
+    "last_verified": "2026-11-28"
+  },
+  {
+    "partner": "1Password",
+    "benefit": "Free 1Password for Students",
+    "duration": "12 months",
+    "category": "security-monitoring",
+    "status": "Needs verification",
+    "url": "https://1password.com/github-students",
+    "last_verified": "2026-11-28"
+  }
+]

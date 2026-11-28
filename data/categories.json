@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ai-machine-learning",
+    "name": "AI & Machine Learning",
+    "description": "AI tools, APIs, ML platforms",
+    "file": "benefits/ai-machine-learning.md"
+  },
+  {
+    "id": "cloud-hosting",
+    "name": "Cloud & Hosting",
+    "description": "Cloud credits, hosting services",
+    "file": "benefits/cloud-hosting.md"
+  },
+  {
+    "id": "developer-tools",
+    "name": "Developer Tools",
+    "description": "IDEs, coding tools, extensions",
+    "file": "benefits/developer-tools.md"
+  },
+  {
+    "id": "education-learning",
+    "name": "Education & Learning",
+    "description": "Courses, tutorials, learning platforms",
+    "file": "benefits/education-learning.md"
+  },
+  {
+    "id": "domains-websites",
+    "name": "Domains & Websites",
+    "description": "Domain registration, website tools",
+    "file": "benefits/domains-websites.md"
+  },
+  {
+    "id": "databases-apis",
+    "name": "Databases & APIs",
+    "description": "Database services, API platforms",
+    "file": "benefits/databases-apis.md"
+  },
+  {
+    "id": "design-productivity",
+    "name": "Design & Productivity",
+    "description": "UI/UX, collaboration, productivity",
+    "file": "benefits/design-productivity.md"
+  },
+  {
+    "id": "security-monitoring",
+    "name": "Security & Monitoring",
+    "description": "Security and monitoring tools",
+    "file": "benefits/security-monitoring.md"
+  }
+]
