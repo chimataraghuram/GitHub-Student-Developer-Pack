@@ -1,7 +1,8 @@
 <div align="center">
 
 <!-- Project Banner / Logo -->
-<h1>🎓 GitHub Student Developer Pack</h1>
+<img src="assets/banner.webp" alt="GitHub Student Developer Pack" width="520" />
+<h1>GitHub Student Developer Pack</h1>
 
 <p><strong>Your student developer journey starts here.</strong></p>
 
