@@ -22,15 +22,29 @@ jobs:
         run: |
           python -c "
           import json
+          from datetime import datetime
+
           with open('data/categories.json', encoding='utf-8') as f:
               categories = json.load(f)
           cat_ids = {c['id'] for c in categories}
+
           with open('data/offers.json', encoding='utf-8') as f:
               offers = json.load(f)
-          required = {'partner', 'benefit', 'duration', 'category', 'status', 'url', 'last_verified'}
+
+          required = {'partner', 'benefit', 'category', 'status', 'duration', 'official_offer_url', 'source_url', 'last_verified', 'notes'}
+          valid_statuses = {'active', 'needs-verification', 'paused', 'removed', 'expired'}
+          seen_partners = set()
+
           for i, o in enumerate(offers):
               missing = required - set(o.keys())
               assert not missing, f'Offer {i} missing keys: {missing}'
+              assert o['partner'] not in seen_partners, f'Duplicate partner: {o[\"partner\"]}'
+              seen_partners.add(o['partner'])
               assert o['category'] in cat_ids, f'Offer {o[\"partner\"]} has unknown category {o[\"category\"]}'
+              assert o['status'] in valid_statuses, f'Offer {o[\"partner\"]} has invalid status {o[\"status\"]}'
+              assert o['official_offer_url'].startswith('https://'), f'Invalid URL for {o[\"partner\"]}'
+              assert o['source_url'].startswith('https://'), f'Invalid source_url for {o[\"partner\"]}'
+              datetime.strptime(o['last_verified'], '%Y-%m-%d')
+
           print(f'Validated {len(offers)} offers across {len(categories)} categories.')
           "

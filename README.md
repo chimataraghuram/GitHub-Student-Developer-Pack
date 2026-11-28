@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- Project Banner / Logo -->
 <img src="assets/banner.webp" alt="GitHub Student Developer Pack" width="520" />
 <h1>GitHub Student Developer Pack</h1>
 
@@ -8,10 +7,9 @@
 
 <p>
   Discover tools, resources, and exclusive student offers to build, learn, and grow.<br />
-  <em>Community maintained · Regularly updated · Open source</em>
+  <em>Community maintained · Open source</em>
 </p>
 
-<!-- Badges -->
 <p>
   <a href="https://github.com/chimataraghuram/GitHub-Student-Developer-Pack/stargazers">
     <img src="https://img.shields.io/github/stars/chimataraghuram/GitHub-Student-Developer-Pack?style=for-the-badge&logo=github" alt="GitHub Stars" />
@@ -27,7 +25,6 @@
   </a>
 </p>
 
-<!-- Quick Navigation Links -->
 <p>
   <a href="#3-explore-benefits"><strong>Explore Benefits</strong></a> ·
   <a href="#6-how-to-claim-the-pack"><strong>How to Claim</strong></a> ·
@@ -42,54 +39,42 @@
 
 ## Table of Contents
 
-1. [About the Project](#1-about-the-project)
-2. [Pack at a Glance](#2-pack-at-a-glance)
+1. [About This Project](#1-about-this-project)
+2. [Pack Overview](#2-pack-overview)
 3. [Explore Benefits](#3-explore-benefits)
 4. [Complete Benefits Directory](#4-complete-benefits-directory)
-5. [Latest Updates](#5-latest-updates)
+5. [Recently Added & Updated](#5-recently-added--updated)
 6. [How to Claim the Pack](#6-how-to-claim-the-pack)
 7. [Eligibility & Verification](#7-eligibility--verification)
 8. [Student Learning Roadmaps](#8-student-learning-roadmaps)
 9. [Frequently Asked Questions](#9-frequently-asked-questions)
 10. [Contributing](#10-contributing)
-11. [Data Accuracy & Update Policy](#11-data-accuracy--update-policy)
+11. [Data Verification & Update Policy](#11-data-verification--update-policy)
 12. [Official Resources](#12-official-resources)
 13. [License](#13-license)
 14. [Disclaimer](#14-disclaimer)
 
 ---
 
-## 1. About the Project
+## 1. About This Project
 
-- **What is the GitHub Student Developer Pack?**
-  The [GitHub Student Developer Pack](https://education.github.com/pack) is a free program by GitHub Education that gives verified students access to real-world developer tools, cloud credits, domains, learning platforms, and software offers from industry partners.
-- **Why this repository exists:**
-  Official partner offers change frequently—new tools are added, terms are updated, and some offers expire or pause. This repository organizes those benefits into a clean, searchable, and transparent reference.
-- **Who can use it:**
-  High school, college, university, and bootcamp students (as well as educators and curious learners) looking to discover what tools are available and how to use them effectively.
-- **How it makes discovery easier:**
-  Benefits are grouped by category, summarized in a scannable directory, and connected to practical student learning roadmaps.
-- **How changes are tracked over time:**
-  Every offer is tracked with a verification status and a last-verified date, with all additions, updates, and removals recorded in `CHANGELOG.md`.
+The [GitHub Student Developer Pack](https://education.github.com/pack) gives verified students free access to developer tools, cloud credits, domains, and learning platforms from industry partners.
+
+Because partner offers change over time, this repository organizes the Pack's benefits into a structured directory backed by [`data/offers.json`](data/offers.json), category pages in `benefits/`, and a transparent [`CHANGELOG.md`](CHANGELOG.md).
 
 ---
 
-## 2. Pack at a Glance
+## 2. Pack Overview
 
-| Metric | Value | Description |
+| Metric | Count | Source |
 | :--- | :--- | :--- |
-| **Benefits Listed** | `100+` | Partner offers across tools, cloud, and learning *(illustrative)* |
-| **Categories** | `8+` | Organized by developer workflow |
-| **Change Tracking** | `Live` | Transparent history of added, updated, and removed offers |
-| **Contributions** | `Open` | Community-maintained and open to pull requests |
-
-> *Note: Counts above are illustrative placeholders and will reflect live repository data once `data/offers.json` is populated.*
+| **Active Offers** | `73` | [`data/offers.json`](data/offers.json) |
+| **Removed Offers** | `1` | [`data/offers.json`](data/offers.json) |
+| **Categories** | `8` | [`data/categories.json`](data/categories.json) |
 
 ---
 
 ## 3. Explore Benefits
-
-Browse benefits organized by category. Each category will link to its dedicated page in `benefits/` as the directory expands.
 
 | Category | What Visitors Find | Details |
 | :--- | :--- | :--- |
@@ -106,78 +91,120 @@ Browse benefits organized by category. Each category will link to its dedicated 
 
 ## 4. Complete Benefits Directory
 
-A quick-scan directory of Pack offers. Each entry links to its detailed offer page (coming in Stage 2) and the official partner website.
+Generated from [`data/offers.json`](data/offers.json) (`73` active offers):
 
 | Partner | Benefit | Duration | Category | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| [GitHub Copilot](https://github.com/features/copilot) | Free access to GitHub Copilot for verified students | While student | Developer Tools | `Verified` |
-| [JetBrains](https://www.jetbrains.com/community/education/) | Free access to all JetBrains IDEs | 12 months (renewable) | Developer Tools | `Verified` |
-| [DigitalOcean](https://www.digitalocean.com/github-students) | \$200 in platform credit for cloud infrastructure | 12 months | Cloud & Hosting | `Verified` |
-| [Microsoft Azure](https://azure.microsoft.com/en-us/free/students/) | \$100 in Azure credits + free services | 12 months | Cloud & Hosting | `Verified` |
-| [Namecheap](https://nc.me/) | 1-year domain name registration + SSL certificate | 12 months | Domains & Websites | `Verified` |
-| [MongoDB](https://www.mongodb.com/students) | \$50 in MongoDB Atlas credits + certification | While student | Databases & APIs | `Verified` |
-| [Frontend Masters](https://frontendmasters.com/welcome/github-student-developers/) | Free 6-month access to all courses and workshops | 6 months | Education & Learning | `Verified` |
-| [1Password](https://1password.com/github-students) | Free 1Password for Students | 12 months | Security & Monitoring | `Needs verification` |
-
-> *Want to add or update an entry? See [Contributing](#10-contributing).*
+| [1Password](https://1password.com/github-students) | Get 1Password free for 2 years including 1Password Developer Tools | 2 years | Security & Monitoring | `active` |
+| [Adafruit](https://www.adafruit.com/) | One year of Adafruit IO+ and discounts on selected hardware | 1 year | Developer Tools | `active` |
+| [AlgoExpert](https://www.algoexpert.io/) | Free access to 20 coding interview questions + 10% discount on all products | While student | Education & Learning | `active` |
+| [Appfigures](https://appfigures.com/) | Free access to analytics tracking, alerts, and App Store Optimization tools | 1 year | Security & Monitoring | `active` |
+| [Appwrite](https://appwrite.io/education) | Free access to Appwrite Education plan (2 projects, worth $40/month) | 6 months | Databases & APIs | `active` |
+| [Arduino](https://www.arduino.cc/) | Free Arduino Create Maker plan for 6 months + hardware discounts | 6 months | Developer Tools | `active` |
+| [AstraSecurity](https://www.getastra.com/) | 6 month access to website firewall & malware scanner | 6 months | Security & Monitoring | `active` |
+| [Blackfire.io](https://www.blackfire.io/) | Free Profiler subscription for students and teachers | While student | Security & Monitoring | `active` |
+| [Blockchair](https://blockchair.com/) | 100,000 free requests | While student | Databases & APIs | `active` |
+| [Boot.dev](https://www.boot.dev/) | 3 months of free access to Boot.dev complete interactive membership | 3 months | Education & Learning | `active` |
+| [Bootstrap Studio](https://bootstrapstudio.io/) | Free license for Bootstrap Studio while you are a student | While student | Design & Productivity | `active` |
+| [BrowserStack](https://www.browserstack.com/github-students) | Free Automate Mobile Plan for 1 parallel and 1 user | 1 year | Developer Tools | `active` |
+| [Camber](https://cambercloud.com/) | Free Camber Student plan: 40 compute hours, 50 GB storage, 50 agent messages/mo | While student | AI & Machine Learning | `active` |
+| [Carto](https://carto.com/) | Free account upgrades, increased DB storage, Location Data Services Credits | 2 years | Databases & APIs | `active` |
+| [Clerk](https://clerk.com/) | Free Pro plan while you are a student | While student | Security & Monitoring | `active` |
+| [Codecov](https://about.codecov.io/) | Free access to Codecov on public and private repositories | While student | Developer Tools | `active` |
+| [Codedex](https://www.codedex.io/) | 1 month of Codedex Club premium membership for free | 1 month | Education & Learning | `active` |
+| [CodeScene](https://codescene.com/) | Free Student account to analyze private GitHub repositories | While student | Developer Tools | `active` |
+| [ConfigCat](https://configcat.com/) | 1000 feature flags, unlimited users for free | While student | Developer Tools | `active` |
+| [Dashlane](https://www.dashlane.com/) | Dashlane Premium free for 6 months | 6 months | Security & Monitoring | `active` |
+| [DataCamp](https://www.datacamp.com/github-students) | Free 3-month individual subscription for students | 3 months | Education & Learning | `active` |
+| [DataDog](https://www.datadoghq.com/) | Pro Account, including 10 servers, free for 2 years | 2 years | Security & Monitoring | `active` |
+| [Deepnote](https://deepnote.com/) | Free Deepnote Team plan: unlimited members & projects, 5GB RAM, 2vCPU | While student | AI & Machine Learning | `active` |
+| [DeepScan](https://deepscan.io/) | Free 6-month trial while you are a student | 6 months | Developer Tools | `active` |
+| [DevCycle](https://devcycle.com/) | 1 Free Year on Starter Plan to Verified Students | 1 year | Developer Tools | `active` |
+| [Doppler](https://www.doppler.com/) | Free Doppler subscription while an active student | While student | Security & Monitoring | `active` |
+| [Educative](https://www.educative.io/github-students) | 6 free months of 60+ courses covering Web Dev, Python, Java, ML | 6 months | Education & Learning | `active` |
+| [FrontendMasters](https://frontendmasters.com/welcome/github-student-developers/) | Free 6-months access to all courses and workshops | 6 months | Education & Learning | `active` |
+| [GitHub Copilot Student](https://github.com/features/copilot) | Free use of the Copilot Student plan while you are a student | While student | AI & Machine Learning | `active` |
+| [GitHub Pro](https://github.com/pricing) | Free use of the GitHub Pro plan while you are a student | While student | Developer Tools | `active` |
+| [GitKraken](https://www.gitkraken.com/github-student-developer-pack-bundle) | 6 months free of GitKraken Student plan + 80% off remaining months | 6 months + discount | Developer Tools | `active` |
+| [GitLens](https://www.gitkraken.com/gitlens) | GitLens+ Pro features included with GitKraken Student Pack | 6 months + discount | Developer Tools | `active` |
+| [GoRails](https://gorails.com/) | Free access to all videos and lessons for 12 months | 12 months | Education & Learning | `active` |
+| [Haze Over](https://hazeover.com/) | Free app license, including minor updates | While student | Design & Productivity | `active` |
+| [Heroku](https://www.heroku.com/github-students) | Credit of $13 USD per month for 24 months | 24 months | Cloud & Hosting | `active` |
+| [Honeybadger](https://www.honeybadger.io/) | Free Small account for 1 year | 1 year | Security & Monitoring | `active` |
+| [Icons8](https://icons8.com/github-students) | 3-month All Access subscription with icons, photos, illustrations, music | 3 months | Design & Productivity | `active` |
+| [IconScout](https://iconscout.com/) | Download 60 premium icons per month for 1 year | 1 year | Design & Productivity | `active` |
+| [Imgbot](https://imgbot.net/) | Free image optimization for all public and private projects | While student | Developer Tools | `active` |
+| [Interview Cake](https://www.interviewcake.com/) | Access to full coding interview prep course for 1 week | 1 week | Education & Learning | `active` |
+| [JetBrains](https://www.jetbrains.com/community/education/) | Free subscription for students, renewed annually | 12 months (renewable) | Developer Tools | `active` |
+| [LambdaTest](https://www.lambdatest.com/github-students) | Free LambdaTest Live Plan for one year | 1 year | Developer Tools | `active` |
+| [LocalStack](https://localstack.cloud/) | Free license to LocalStack AWS emulator in cloud environment | While student | Cloud & Hosting | `active` |
+| [Microsoft Azure](https://azure.microsoft.com/en-us/free/students/) | Free access to 25+ Azure cloud services + $100 Azure credit (18+) | 12 months | Cloud & Hosting | `active` |
+| [MongoDB](https://www.mongodb.com/students) | $50 in MongoDB Atlas Credits + Compass + University certification ($150) | While student | Databases & APIs | `active` |
+| [Name.com](https://www.name.com/partner/github-students) | 1 free year domain registration + 1 free year Advanced Security (SSL) | 1 year | Domains & Websites | `active` |
+| [Namecheap](https://nc.me/) | 1 year domain name registration on .me TLD + 1 SSL certificate free | 1 year | Domains & Websites | `active` |
+| [New Relic](https://newrelic.com/) | Free New Relic while you are a student ($300/month value) | While student | Security & Monitoring | `active` |
+| [Notion](https://www.notion.so/students) | Notion Education plan with additional AI responses | While student | Design & Productivity | `active` |
+| [Pageclip](https://pageclip.co/) | Free basic plan while you are a student | While student | Domains & Websites | `active` |
+| [POEditor](https://poeditor.com/) | Plus Plan for free for one year | 1 year | Design & Productivity | `active` |
+| [Polypane](https://polypane.app/github-students/) | Polypane free for 1 year | 1 year | Developer Tools | `active` |
+| [Pomodone](https://pomodoneapp.com/) | PomoDone Lite plan free for 2 years | 2 years | Design & Productivity | `active` |
+| [PopSQL](https://popsql.com/) | Free Premium subscription for PopSQL while a student | While student | Databases & APIs | `active` |
+| [Requestly](https://requestly.com/) | Requestly Professional plan (worth $270) free for one year | 1 year | Developer Tools | `active` |
+| [Scrimba](https://scrimba.com/) | 1 month of free access to entirety of catalogue (40+ courses) | 1 month | Education & Learning | `active` |
+| [Sentry](https://sentry.io/for/education/) | 50K errors, 100K transactions, 1GB attachments, 500 replays (1 yr renewable) | 1 year (renewable) | Security & Monitoring | `active` |
+| [Simple Analytics](https://simpleanalytics.com/) | Starter plan free for one year (100k page views/month) | 1 year | Security & Monitoring | `active` |
+| [Sqlgate](https://www.sqlgate.com/) | Access to most Standard Subscription features for 1 year | 1 year | Databases & APIs | `active` |
+| [Stripe](https://stripe.com/) | Waived transaction fees on first $1000 in revenue processed | While student | Databases & APIs | `active` |
+| [SymfonyCasts](https://symfonycasts.com/) | Free 3-month subscription for students | 3 months | Education & Learning | `active` |
+| [Tech Domains](https://get.tech/github-student-developer-pack) | One standard .TECH domain free for 1 year | 1 year | Domains & Websites | `active` |
+| [Termius](https://termius.com/education) | Free access to Premium plan while you are a student | While student | Developer Tools | `active` |
+| [Testmail.app](https://testmail.app/) | Free Essential plan while you are a student | While student | Developer Tools | `active` |
+| [Themeisle](https://themeisle.com/) | Free year of Neve Agency WordPress theme exclusively for students | 1 year | Domains & Websites | `active` |
+| [ToDiagram](https://todiagram.com/) | ToDiagram Pro Plan (full editor, no data limits, 10 cloud docs) | While student | Design & Productivity | `active` |
+| [Tower](https://www.git-tower.com/students/github) | 6 months of Tower Pro free, then 70% off while enrolled (up to 4 years) | 6 months + discount | Developer Tools | `active` |
+| [Travis CI](https://www.travis-ci.com/) | Private builds for free while you are a student | While student | Developer Tools | `active` |
+| [Vaadin](https://vaadin.com/) | Free Pro subscription license to access commercial components and tools | While student | Developer Tools | `active` |
+| [Visme](https://www.visme.co/) | 3 free months access to Visme Starter plan | 3 months | Design & Productivity | `active` |
+| [Working Copy](https://workingcopyapp.com/) | All Pro features for free while you are a student | While student | Developer Tools | `active` |
+| [Xojo](https://www.xojo.com/) | Xojo Desktop license free while you are a student | While student | Developer Tools | `active` |
+| [Zyte](https://www.zyte.com/) | 1 Free Forever Scrapy Cloud Unit (unlimited team/projects/requests) | Forever | Databases & APIs | `active` |
 
 ---
 
-## 5. Latest Updates
+## 5. Recently Added & Updated
 
-This section highlights recent changes to the GitHub Student Developer Pack so you can quickly see what is new, changed, or no longer available.
+- **2026-11-28:** Added initial directory of 74 partner offers in [`data/offers.json`](data/offers.json) and category pages in `benefits/`.
+- **2025-12-10:** Marked **Bump.sh** as `removed` (left the pack).
 
-- 🟢 **Added** — New partner offers added to the Pack
-- 🟡 **Updated** — Existing offer terms, duration, or eligibility changed
-- 🔴 **Removed** — Offer expired or no longer available
-- ⏸️ **Paused** — Offer temporarily unavailable
-
-> *View the complete history in [`CHANGELOG.md`](CHANGELOG.md) (automated generation coming in Stage 3).*
+See [`CHANGELOG.md`](CHANGELOG.md) for the full history.
 
 ---
 
 ## 6. How to Claim the Pack
 
-Follow these steps to apply for and activate your GitHub Student Developer Pack:
+1. Visit the [GitHub Student Developer Pack](https://education.github.com/pack) page.
+2. Sign in with your GitHub account.
+3. Apply for student verification and submit your academic proof.
+4. Once approved, browse the Pack dashboard and follow each partner's activation instructions.
 
-1. **Visit the official page:** Go to the [GitHub Student Developer Pack](https://education.github.com/pack) website.
-2. **Sign in:** Log in with your GitHub account (create one if you don't have it yet).
-3. **Apply for verification:** Click **Sign up for Student Developer Pack** and select your academic status.
-4. **Complete verification:** Submit proof of enrollment (such as a school-issued email, student ID, or enrollment letter) and enable 2FA on your GitHub account.
-5. **Explore available offers:** Once approved, browse the Pack dashboard to see all unlocked partner offers.
-6. **Activate partner benefits:** Follow each partner's specific activation link and instructions from the GitHub Education portal.
-
-For official instructions, see [GitHub's Apply for a Student Developer Pack guide](https://docs.github.com/en/education/explore-the-benefits-of-teaching-and-learning-with-github-education/github-global-campus-for-students/apply-to-github-global-campus-as-a-student).
+See [GitHub's official application guide](https://docs.github.com/en/education/explore-the-benefits-of-teaching-and-learning-with-github-education/github-global-campus-for-students/apply-to-github-global-campus-as-a-student) for exact steps.
 
 ---
 
 ## 7. Eligibility & Verification
 
-- **Who is eligible?**
-  Students aged 13+ (or the minimum age required in your region) currently enrolled in a degree- or diploma-granting course of study—such as high school, secondary school, college, university, homeschool, or similar educational institution.
-- **What student verification means:**
-  GitHub verifies that you are an active student before unlocking partner offers.
-- **Accepted documents:**
-  A school-issued email address, dated student ID card, official enrollment letter, or academic transcript.
-- **Handling verification issues:**
-  Make sure your GitHub profile has your full legal name matching your document, 2FA is enabled, and any uploaded photo is clear and uncropped.
-- **Official rules:**
-  Requirements can change at any time. Always check [GitHub Education's official eligibility documentation](https://docs.github.com/en/education).
+Eligibility requirements, accepted verification documents, and regional rules are set by GitHub Education and may change over time.
+
+Always refer to [GitHub Education's official documentation](https://docs.github.com/en/education) for current eligibility and verification requirements.
 
 ---
 
 ## 8. Student Learning Roadmaps
 
-Pair your Pack benefits with structured learning paths:
-
-| Roadmap | Focus Areas | Suggested Pack Tools |
-| :--- | :--- | :--- |
-| **AI & Machine Learning Roadmap** | Python, ML frameworks, model training, APIs | Cloud credits, GPU/notebook platforms, AI APIs |
-| **Python Full Stack Roadmap** | Python, Django/FastAPI, databases, deployment | JetBrains PyCharm, MongoDB Atlas, DigitalOcean |
-| **Web Development Roadmap** | HTML/CSS/JS, React/Next.js, hosting, domains | Frontend Masters, Namecheap, GitHub Copilot |
-| **Cloud Computing Roadmap** | Containers, CI/CD, cloud architecture, monitoring | Microsoft Azure, DigitalOcean, GitHub Actions |
-| **Mobile App Development Roadmap** | Cross-platform & native mobile apps, APIs | JetBrains IDEs, cloud backends, testing tools |
-| **UI/UX Design Roadmap** | Wireframing, prototyping, design systems | Design & collaboration tools |
+- [AI & Machine Learning Roadmap](roadmaps/ai-ml.md)
+- [Python Full Stack Roadmap](roadmaps/python-full-stack.md)
+- [Web Development Roadmap](roadmaps/web-development.md)
+- [Cloud Computing Roadmap](roadmaps/cloud-computing.md)
 
 ---
 
@@ -185,87 +212,52 @@ Pair your Pack benefits with structured learning paths:
 
 <details>
 <summary><strong>Is the GitHub Student Developer Pack free?</strong></summary>
-Yes. Applying for and accessing the Pack is completely free for verified students. Individual partner offers may have their own duration limits or renewal rules.
-</details>
-
-<details>
-<summary><strong>Who can apply?</strong></summary>
-Any student currently enrolled in an eligible degree- or diploma-granting educational institution who meets GitHub Education's age and verification requirements.
-</details>
-
-<details>
-<summary><strong>Can school students apply?</strong></summary>
-Yes, high school and secondary school students can apply as long as they meet the minimum age requirement and can provide valid proof of enrollment.
-</details>
-
-<details>
-<summary><strong>How long does verification take?</strong></summary>
-Verification can take anywhere from a few minutes to several days (or longer during peak periods), depending on the verification method and document review.
+Yes. Applying for and accessing the Pack is free for verified students. Individual partner offers may have their own duration limits or renewal rules.
 </details>
 
 <details>
 <summary><strong>Do all offers work in every country?</strong></summary>
-No. Some partner offers have regional restrictions or require specific payment methods for identity verification. Check each partner's terms before activating.
+No. Some partner offers have regional or age restrictions set by the partner's own terms.
 </details>
 
 <details>
 <summary><strong>Do benefits expire?</strong></summary>
-Yes. Most partner offers have a fixed duration (e.g., 6 or 12 months) or remain active only while you are a verified student.
-</details>
-
-<details>
-<summary><strong>What happens when a partner removes an offer?</strong></summary>
-If a partner leaves the Pack or pauses an offer, new activations are disabled. Existing activated accounts follow that partner's terms.
+Yes. Most partner offers have a fixed duration or remain active only while you are a verified student.
 </details>
 
 <details>
 <summary><strong>How can I report outdated information?</strong></summary>
-Open an issue or submit a pull request in this repository. See the <a href="#10-contributing">Contributing</a> section for details.
+Open an issue using our <a href=".github/ISSUE_TEMPLATE/outdated-offer.md">Outdated Offer template</a> or submit a pull request.
 </details>
 
 ---
 
 ## 10. Contributing
 
-Contributions from the community keep this directory accurate and useful! You can help by:
-
-- Adding a newly launched partner offer
-- Reporting an outdated, paused, or expired offer
-- Correcting inaccurate terms, durations, or links
-- Improving documentation and learning roadmaps
-- Suggesting new features or automation
-
-Please check [`CONTRIBUTING.md`](CONTRIBUTING.md) and our issue templates before opening a pull request or issue.
+Contributions are welcome! Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) before opening an issue or pull request.
 
 ---
 
-## 11. Data Accuracy & Update Policy
+## 11. Data Verification & Update Policy
 
-Accuracy and transparency are core to this project:
-
-- **Official sources first:** Offers are checked against official GitHub Education and partner pages.
-- **Last-verified dates:** Each offer tracks when it was last verified.
-- **Transparent history:** All additions, term changes, and removals are recorded in `CHANGELOG.md`.
-- **Verification flags:** Unconfirmed or potentially changed offers are marked as `Needs verification`.
-- **Continuous updates:** The repository is updated whenever changes are identified.
-- **Final authority:** GitHub and individual partner websites always remain the final authority on availability, eligibility, and terms.
+- Offers are tracked in [`data/offers.json`](data/offers.json) with `official_offer_url`, `source_url`, `status`, and `last_verified` fields.
+- Unconfirmed offers are marked `needs-verification`.
+- GitHub and partner websites remain the final authority on availability and terms.
 
 ---
 
 ## 12. Official Resources
 
-- [GitHub Student Developer Pack](https://education.github.com/pack) — Official Pack homepage
-- [GitHub Education](https://education.github.com/) — Programs for students and educators
-- [GitHub Education Docs](https://docs.github.com/en/education) — Official eligibility and application documentation
-- [Repository Changelog](CHANGELOG.md) — Tracked updates to listed offers
+- [GitHub Student Developer Pack](https://education.github.com/pack)
+- [GitHub Education](https://education.github.com/)
+- [GitHub Education Docs](https://docs.github.com/en/education)
+- [Repository Changelog](CHANGELOG.md)
 
 ---
 
 ## 13. License
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
-If you find this repository helpful, consider giving it a ⭐ **Star** or **Forking** it to share with fellow students!
+Licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
 
 Maintained by [@chimataraghuram](https://github.com/chimataraghuram) and contributors.
 
@@ -273,4 +265,4 @@ Maintained by [@chimataraghuram](https://github.com/chimataraghuram) and contrib
 
 ## 14. Disclaimer
 
-This repository is an independent, community-maintained resource. It is **not** affiliated with, sponsored by, or endorsed by GitHub, Inc. or any of the partner companies listed. All trademarks, logos, and brand names belong to their respective owners.
+This repository is an independent, community-maintained resource and is **not** affiliated with, sponsored by, or endorsed by GitHub, Inc. or any listed partner. All trademarks belong to their respective owners.
