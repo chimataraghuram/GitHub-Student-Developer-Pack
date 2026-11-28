@@ -2,667 +2,815 @@
   {
     "partner": "1Password",
     "benefit": "Get 1Password free for 2 years including 1Password Developer Tools",
-    "duration": "2 years",
     "category": "security-monitoring",
-    "status": "Verified",
-    "url": "https://1password.com/github-students",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "2 years",
+    "official_offer_url": "https://1password.com/github-students",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Adafruit",
     "benefit": "One year of Adafruit IO+ and discounts on selected hardware",
-    "duration": "1 year",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://www.adafruit.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://www.adafruit.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "AlgoExpert",
     "benefit": "Free access to 20 coding interview questions + 10% discount on all products",
-    "duration": "While student",
     "category": "education-learning",
-    "status": "Verified",
-    "url": "https://www.algoexpert.io/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://www.algoexpert.io/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Appfigures",
     "benefit": "Free access to analytics tracking, alerts, and App Store Optimization tools",
-    "duration": "1 year",
     "category": "security-monitoring",
-    "status": "Verified",
-    "url": "https://appfigures.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://appfigures.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Appwrite",
     "benefit": "Free access to Appwrite Education plan (2 projects, worth $40/month)",
-    "duration": "6 months",
     "category": "databases-apis",
-    "status": "Verified",
-    "url": "https://appwrite.io/education",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "6 months",
+    "official_offer_url": "https://appwrite.io/education",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Arduino",
     "benefit": "Free Arduino Create Maker plan for 6 months + hardware discounts",
-    "duration": "6 months",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://www.arduino.cc/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "6 months",
+    "official_offer_url": "https://www.arduino.cc/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "AstraSecurity",
     "benefit": "6 month access to website firewall & malware scanner",
-    "duration": "6 months",
     "category": "security-monitoring",
-    "status": "Verified",
-    "url": "https://www.getastra.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "6 months",
+    "official_offer_url": "https://www.getastra.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Blackfire.io",
     "benefit": "Free Profiler subscription for students and teachers",
-    "duration": "While student",
     "category": "security-monitoring",
-    "status": "Verified",
-    "url": "https://www.blackfire.io/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://www.blackfire.io/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Blockchair",
     "benefit": "100,000 free requests",
-    "duration": "While student",
     "category": "databases-apis",
-    "status": "Verified",
-    "url": "https://blockchair.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://blockchair.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Boot.dev",
     "benefit": "3 months of free access to Boot.dev complete interactive membership",
-    "duration": "3 months",
     "category": "education-learning",
-    "status": "Verified",
-    "url": "https://www.boot.dev/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "3 months",
+    "official_offer_url": "https://www.boot.dev/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Bootstrap Studio",
     "benefit": "Free license for Bootstrap Studio while you are a student",
-    "duration": "While student",
     "category": "design-productivity",
-    "status": "Verified",
-    "url": "https://bootstrapstudio.io/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://bootstrapstudio.io/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "BrowserStack",
     "benefit": "Free Automate Mobile Plan for 1 parallel and 1 user",
-    "duration": "1 year",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://www.browserstack.com/github-students",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://www.browserstack.com/github-students",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Bump.sh",
     "benefit": "Free access to Standard plan, worth $149/month (left the pack 12/10/25)",
-    "duration": "While student",
     "category": "developer-tools",
-    "status": "Removed",
-    "url": "https://bump.sh/",
-    "last_verified": "2026-11-28"
+    "status": "removed",
+    "duration": "While student",
+    "official_offer_url": "https://bump.sh/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": "Left the pack on 2025-12-10"
   },
   {
     "partner": "Camber",
     "benefit": "Free Camber Student plan: 40 compute hours, 50 GB storage, 50 agent messages/mo",
-    "duration": "While student",
     "category": "ai-machine-learning",
-    "status": "Verified",
-    "url": "https://cambercloud.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://cambercloud.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Carto",
     "benefit": "Free account upgrades, increased DB storage, Location Data Services Credits",
-    "duration": "2 years",
     "category": "databases-apis",
-    "status": "Verified",
-    "url": "https://carto.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "2 years",
+    "official_offer_url": "https://carto.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Clerk",
     "benefit": "Free Pro plan while you are a student",
-    "duration": "While student",
     "category": "security-monitoring",
-    "status": "Verified",
-    "url": "https://clerk.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://clerk.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Codecov",
     "benefit": "Free access to Codecov on public and private repositories",
-    "duration": "While student",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://about.codecov.io/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://about.codecov.io/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Codedex",
     "benefit": "1 month of Codedex Club premium membership for free",
-    "duration": "1 month",
     "category": "education-learning",
-    "status": "Verified",
-    "url": "https://www.codedex.io/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 month",
+    "official_offer_url": "https://www.codedex.io/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "CodeScene",
     "benefit": "Free Student account to analyze private GitHub repositories",
-    "duration": "While student",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://codescene.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://codescene.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "ConfigCat",
     "benefit": "1000 feature flags, unlimited users for free",
-    "duration": "While student",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://configcat.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://configcat.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Dashlane",
     "benefit": "Dashlane Premium free for 6 months",
-    "duration": "6 months",
     "category": "security-monitoring",
-    "status": "Verified",
-    "url": "https://www.dashlane.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "6 months",
+    "official_offer_url": "https://www.dashlane.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "DataCamp",
     "benefit": "Free 3-month individual subscription for students",
-    "duration": "3 months",
     "category": "education-learning",
-    "status": "Verified",
-    "url": "https://www.datacamp.com/github-students",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "3 months",
+    "official_offer_url": "https://www.datacamp.com/github-students",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "DataDog",
     "benefit": "Pro Account, including 10 servers, free for 2 years",
-    "duration": "2 years",
     "category": "security-monitoring",
-    "status": "Verified",
-    "url": "https://www.datadoghq.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "2 years",
+    "official_offer_url": "https://www.datadoghq.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Deepnote",
     "benefit": "Free Deepnote Team plan: unlimited members & projects, 5GB RAM, 2vCPU",
-    "duration": "While student",
     "category": "ai-machine-learning",
-    "status": "Verified",
-    "url": "https://deepnote.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://deepnote.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "DeepScan",
     "benefit": "Free 6-month trial while you are a student",
-    "duration": "6 months",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://deepscan.io/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "6 months",
+    "official_offer_url": "https://deepscan.io/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "DevCycle",
     "benefit": "1 Free Year on Starter Plan to Verified Students",
-    "duration": "1 year",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://devcycle.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://devcycle.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Doppler",
     "benefit": "Free Doppler subscription while an active student",
-    "duration": "While student",
     "category": "security-monitoring",
-    "status": "Verified",
-    "url": "https://www.doppler.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://www.doppler.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Educative",
     "benefit": "6 free months of 60+ courses covering Web Dev, Python, Java, ML",
-    "duration": "6 months",
     "category": "education-learning",
-    "status": "Verified",
-    "url": "https://www.educative.io/github-students",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "6 months",
+    "official_offer_url": "https://www.educative.io/github-students",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "FrontendMasters",
     "benefit": "Free 6-months access to all courses and workshops",
-    "duration": "6 months",
     "category": "education-learning",
-    "status": "Verified",
-    "url": "https://frontendmasters.com/welcome/github-student-developers/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "6 months",
+    "official_offer_url": "https://frontendmasters.com/welcome/github-student-developers/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "GitHub Copilot Student",
     "benefit": "Free use of the Copilot Student plan while you are a student",
-    "duration": "While student",
     "category": "ai-machine-learning",
-    "status": "Verified",
-    "url": "https://github.com/features/copilot",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://github.com/features/copilot",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "GitHub Pro",
     "benefit": "Free use of the GitHub Pro plan while you are a student",
-    "duration": "While student",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://github.com/pricing",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://github.com/pricing",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "GitKraken",
     "benefit": "6 months free of GitKraken Student plan + 80% off remaining months",
-    "duration": "6 months + discount",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://www.gitkraken.com/github-student-developer-pack-bundle",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "6 months + discount",
+    "official_offer_url": "https://www.gitkraken.com/github-student-developer-pack-bundle",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "GitLens",
-    "benefit": "6 months free of GitKraken Student plan + 80% off remaining months",
-    "duration": "6 months + discount",
+    "benefit": "GitLens+ Pro features included with GitKraken Student Pack",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://www.gitkraken.com/gitlens",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "6 months + discount",
+    "official_offer_url": "https://www.gitkraken.com/gitlens",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "GoRails",
     "benefit": "Free access to all videos and lessons for 12 months",
-    "duration": "12 months",
     "category": "education-learning",
-    "status": "Verified",
-    "url": "https://gorails.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "12 months",
+    "official_offer_url": "https://gorails.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Haze Over",
     "benefit": "Free app license, including minor updates",
-    "duration": "While student",
     "category": "design-productivity",
-    "status": "Verified",
-    "url": "https://hazeover.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://hazeover.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Heroku",
     "benefit": "Credit of $13 USD per month for 24 months",
-    "duration": "24 months",
     "category": "cloud-hosting",
-    "status": "Verified",
-    "url": "https://www.heroku.com/github-students",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "24 months",
+    "official_offer_url": "https://www.heroku.com/github-students",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Honeybadger",
     "benefit": "Free Small account for 1 year",
-    "duration": "1 year",
     "category": "security-monitoring",
-    "status": "Verified",
-    "url": "https://www.honeybadger.io/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://www.honeybadger.io/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Icons8",
     "benefit": "3-month All Access subscription with icons, photos, illustrations, music",
-    "duration": "3 months",
     "category": "design-productivity",
-    "status": "Verified",
-    "url": "https://icons8.com/github-students",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "3 months",
+    "official_offer_url": "https://icons8.com/github-students",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "IconScout",
     "benefit": "Download 60 premium icons per month for 1 year",
-    "duration": "1 year",
     "category": "design-productivity",
-    "status": "Verified",
-    "url": "https://iconscout.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://iconscout.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Imgbot",
     "benefit": "Free image optimization for all public and private projects",
-    "duration": "While student",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://imgbot.net/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://imgbot.net/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Interview Cake",
     "benefit": "Access to full coding interview prep course for 1 week",
-    "duration": "1 week",
     "category": "education-learning",
-    "status": "Verified",
-    "url": "https://www.interviewcake.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 week",
+    "official_offer_url": "https://www.interviewcake.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "JetBrains",
     "benefit": "Free subscription for students, renewed annually",
-    "duration": "12 months (renewable)",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://www.jetbrains.com/community/education/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "12 months (renewable)",
+    "official_offer_url": "https://www.jetbrains.com/community/education/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "LambdaTest",
     "benefit": "Free LambdaTest Live Plan for one year",
-    "duration": "1 year",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://www.lambdatest.com/github-students",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://www.lambdatest.com/github-students",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "LocalStack",
     "benefit": "Free license to LocalStack AWS emulator in cloud environment",
-    "duration": "While student",
     "category": "cloud-hosting",
-    "status": "Verified",
-    "url": "https://localstack.cloud/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://localstack.cloud/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Microsoft Azure",
     "benefit": "Free access to 25+ Azure cloud services + $100 Azure credit (18+)",
-    "duration": "12 months",
     "category": "cloud-hosting",
-    "status": "Verified",
-    "url": "https://azure.microsoft.com/en-us/free/students/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "12 months",
+    "official_offer_url": "https://azure.microsoft.com/en-us/free/students/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "MongoDB",
     "benefit": "$50 in MongoDB Atlas Credits + Compass + University certification ($150)",
-    "duration": "While student",
     "category": "databases-apis",
-    "status": "Verified",
-    "url": "https://www.mongodb.com/students",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://www.mongodb.com/students",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Name.com",
     "benefit": "1 free year domain registration + 1 free year Advanced Security (SSL)",
-    "duration": "1 year",
     "category": "domains-websites",
-    "status": "Verified",
-    "url": "https://www.name.com/partner/github-students",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://www.name.com/partner/github-students",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Namecheap",
     "benefit": "1 year domain name registration on .me TLD + 1 SSL certificate free",
-    "duration": "1 year",
     "category": "domains-websites",
-    "status": "Verified",
-    "url": "https://nc.me/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://nc.me/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "New Relic",
     "benefit": "Free New Relic while you are a student ($300/month value)",
-    "duration": "While student",
     "category": "security-monitoring",
-    "status": "Verified",
-    "url": "https://newrelic.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://newrelic.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Notion",
     "benefit": "Notion Education plan with additional AI responses",
-    "duration": "While student",
     "category": "design-productivity",
-    "status": "Verified",
-    "url": "https://www.notion.so/students",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://www.notion.so/students",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Pageclip",
     "benefit": "Free basic plan while you are a student",
-    "duration": "While student",
     "category": "domains-websites",
-    "status": "Verified",
-    "url": "https://pageclip.co/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://pageclip.co/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "POEditor",
     "benefit": "Plus Plan for free for one year",
-    "duration": "1 year",
     "category": "design-productivity",
-    "status": "Verified",
-    "url": "https://poeditor.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://poeditor.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Polypane",
     "benefit": "Polypane free for 1 year",
-    "duration": "1 year",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://polypane.app/github-students/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://polypane.app/github-students/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Pomodone",
     "benefit": "PomoDone Lite plan free for 2 years",
-    "duration": "2 years",
     "category": "design-productivity",
-    "status": "Verified",
-    "url": "https://pomodoneapp.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "2 years",
+    "official_offer_url": "https://pomodoneapp.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "PopSQL",
     "benefit": "Free Premium subscription for PopSQL while a student",
-    "duration": "While student",
     "category": "databases-apis",
-    "status": "Verified",
-    "url": "https://popsql.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://popsql.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Requestly",
     "benefit": "Requestly Professional plan (worth $270) free for one year",
-    "duration": "1 year",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://requestly.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://requestly.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Scrimba",
     "benefit": "1 month of free access to entirety of catalogue (40+ courses)",
-    "duration": "1 month",
     "category": "education-learning",
-    "status": "Verified",
-    "url": "https://scrimba.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 month",
+    "official_offer_url": "https://scrimba.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Sentry",
     "benefit": "50K errors, 100K transactions, 1GB attachments, 500 replays (1 yr renewable)",
-    "duration": "1 year (renewable)",
     "category": "security-monitoring",
-    "status": "Verified",
-    "url": "https://sentry.io/for/education/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year (renewable)",
+    "official_offer_url": "https://sentry.io/for/education/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Simple Analytics",
     "benefit": "Starter plan free for one year (100k page views/month)",
-    "duration": "1 year",
     "category": "security-monitoring",
-    "status": "Verified",
-    "url": "https://simpleanalytics.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://simpleanalytics.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Sqlgate",
     "benefit": "Access to most Standard Subscription features for 1 year",
-    "duration": "1 year",
     "category": "databases-apis",
-    "status": "Verified",
-    "url": "https://www.sqlgate.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://www.sqlgate.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Stripe",
     "benefit": "Waived transaction fees on first $1000 in revenue processed",
-    "duration": "While student",
     "category": "databases-apis",
-    "status": "Verified",
-    "url": "https://stripe.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://stripe.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "SymfonyCasts",
     "benefit": "Free 3-month subscription for students",
-    "duration": "3 months",
     "category": "education-learning",
-    "status": "Verified",
-    "url": "https://symfonycasts.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "3 months",
+    "official_offer_url": "https://symfonycasts.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Tech Domains",
     "benefit": "One standard .TECH domain free for 1 year",
-    "duration": "1 year",
     "category": "domains-websites",
-    "status": "Verified",
-    "url": "https://get.tech/github-student-developer-pack",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://get.tech/github-student-developer-pack",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Termius",
     "benefit": "Free access to Premium plan while you are a student",
-    "duration": "While student",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://termius.com/education",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://termius.com/education",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Testmail.app",
     "benefit": "Free Essential plan while you are a student",
-    "duration": "While student",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://testmail.app/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://testmail.app/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Themeisle",
     "benefit": "Free year of Neve Agency WordPress theme exclusively for students",
-    "duration": "1 year",
     "category": "domains-websites",
-    "status": "Verified",
-    "url": "https://themeisle.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://themeisle.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "ToDiagram",
     "benefit": "ToDiagram Pro Plan (full editor, no data limits, 10 cloud docs)",
-    "duration": "While student",
     "category": "design-productivity",
-    "status": "Verified",
-    "url": "https://todiagram.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://todiagram.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Tower",
     "benefit": "6 months of Tower Pro free, then 70% off while enrolled (up to 4 years)",
-    "duration": "6 months + discount",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://www.git-tower.com/students/github",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "6 months + discount",
+    "official_offer_url": "https://www.git-tower.com/students/github",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Travis CI",
     "benefit": "Private builds for free while you are a student",
-    "duration": "While student",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://www.travis-ci.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://www.travis-ci.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Vaadin",
     "benefit": "Free Pro subscription license to access commercial components and tools",
-    "duration": "While student",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://vaadin.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://vaadin.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Visme",
     "benefit": "3 free months access to Visme Starter plan",
-    "duration": "3 months",
     "category": "design-productivity",
-    "status": "Verified",
-    "url": "https://www.visme.co/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "3 months",
+    "official_offer_url": "https://www.visme.co/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Working Copy",
     "benefit": "All Pro features for free while you are a student",
-    "duration": "While student",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://workingcopyapp.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://workingcopyapp.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Xojo",
     "benefit": "Xojo Desktop license free while you are a student",
-    "duration": "While student",
     "category": "developer-tools",
-    "status": "Verified",
-    "url": "https://www.xojo.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://www.xojo.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   },
   {
     "partner": "Zyte",
     "benefit": "1 Free Forever Scrapy Cloud Unit (unlimited team/projects/requests)",
-    "duration": "Forever",
     "category": "databases-apis",
-    "status": "Verified",
-    "url": "https://www.zyte.com/",
-    "last_verified": "2026-11-28"
+    "status": "active",
+    "duration": "Forever",
+    "official_offer_url": "https://www.zyte.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-11-28",
+    "notes": ""
   }
 ]
