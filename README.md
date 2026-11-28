@@ -45,32 +45,7 @@ Because partner offers change over time, this repository organizes the Pack's be
 
 ---
 
-## 2. Pack Overview
-
-| Metric | Count | Source |
-| :--- | :--- | :--- |
-| **Active Offers** | `73` | [`data/offers.json`](data/offers.json) |
-| **Removed Offers** | `1` | [`data/offers.json`](data/offers.json) |
-| **Categories** | `8` | [`data/categories.json`](data/categories.json) |
-
----
-
-## 3. Explore Benefits
-
-| Category | What Visitors Find | Details |
-| :--- | :--- | :--- |
-| **AI & Machine Learning** | AI tools, APIs, ML platforms | [`benefits/ai-machine-learning.md`](benefits/ai-machine-learning.md) |
-| **Cloud & Hosting** | Cloud credits, hosting services | [`benefits/cloud-hosting.md`](benefits/cloud-hosting.md) |
-| **Developer Tools** | IDEs, coding tools, extensions | [`benefits/developer-tools.md`](benefits/developer-tools.md) |
-| **Education & Learning** | Courses, tutorials, learning platforms | [`benefits/education-learning.md`](benefits/education-learning.md) |
-| **Domains & Websites** | Domain registration, website tools | [`benefits/domains-websites.md`](benefits/domains-websites.md) |
-| **Databases & APIs** | Database services, API platforms | [`benefits/databases-apis.md`](benefits/databases-apis.md) |
-| **Design & Productivity** | UI/UX, collaboration, productivity | [`benefits/design-productivity.md`](benefits/design-productivity.md) |
-| **Security & Monitoring** | Security and monitoring tools | [`benefits/security-monitoring.md`](benefits/security-monitoring.md) |
-
----
-
-## 4. Complete Benefits Directory
+## 2. GitHub Student Developer Pack Active Benefits
 
 Generated from [`data/offers.json`](data/offers.json) (`73` active offers):
 
@@ -149,6 +124,31 @@ Generated from [`data/offers.json`](data/offers.json) (`73` active offers):
 | [Working Copy](https://workingcopyapp.com/) | All Pro features for free while you are a student | While student | Developer Tools | `active` |
 | [Xojo](https://www.xojo.com/) | Xojo Desktop license free while you are a student | While student | Developer Tools | `active` |
 | [Zyte](https://www.zyte.com/) | 1 Free Forever Scrapy Cloud Unit (unlimited team/projects/requests) | Forever | Databases & APIs | `active` |
+
+---
+
+## 3. Pack Overview
+
+| Metric | Count | Source |
+| :--- | :--- | :--- |
+| **Active Offers** | `73` | [`data/offers.json`](data/offers.json) |
+| **Removed Offers** | `1` | [`data/offers.json`](data/offers.json) |
+| **Categories** | `8` | [`data/categories.json`](data/categories.json) |
+
+---
+
+## 4. Explore Benefits
+
+| Category | What Visitors Find | Details |
+| :--- | :--- | :--- |
+| **AI & Machine Learning** | AI tools, APIs, ML platforms | [`benefits/ai-machine-learning.md`](benefits/ai-machine-learning.md) |
+| **Cloud & Hosting** | Cloud credits, hosting services | [`benefits/cloud-hosting.md`](benefits/cloud-hosting.md) |
+| **Developer Tools** | IDEs, coding tools, extensions | [`benefits/developer-tools.md`](benefits/developer-tools.md) |
+| **Education & Learning** | Courses, tutorials, learning platforms | [`benefits/education-learning.md`](benefits/education-learning.md) |
+| **Domains & Websites** | Domain registration, website tools | [`benefits/domains-websites.md`](benefits/domains-websites.md) |
+| **Databases & APIs** | Database services, API platforms | [`benefits/databases-apis.md`](benefits/databases-apis.md) |
+| **Design & Productivity** | UI/UX, collaboration, productivity | [`benefits/design-productivity.md`](benefits/design-productivity.md) |
+| **Security & Monitoring** | Security and monitoring tools | [`benefits/security-monitoring.md`](benefits/security-monitoring.md) |
 
 ---
 
@@ -253,9 +253,9 @@ This repository is an independent, community-maintained resource and is **not** 
 ## Table of Contents
 
 1. [What is the GitHub Student Developer Pack?](#1-what-is-the-github-student-developer-pack)
-2. [Pack Overview](#2-pack-overview)
-3. [Explore Benefits](#3-explore-benefits)
-4. [Complete Benefits Directory](#4-complete-benefits-directory)
+2. [GitHub Student Developer Pack Active Benefits](#2-github-student-developer-pack-active-benefits)
+3. [Pack Overview](#3-pack-overview)
+4. [Explore Benefits](#4-explore-benefits)
 5. [Recently Added & Updated](#5-recently-added--updated)
 6. [How to Claim the Pack](#6-how-to-claim-the-pack)
 7. [Eligibility & Verification](#7-eligibility--verification)
