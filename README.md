@@ -37,28 +37,9 @@
 
 ---
 
-## Table of Contents
+## 1. What is the GitHub Student Developer Pack?
 
-1. [About This Project](#1-about-this-project)
-2. [Pack Overview](#2-pack-overview)
-3. [Explore Benefits](#3-explore-benefits)
-4. [Complete Benefits Directory](#4-complete-benefits-directory)
-5. [Recently Added & Updated](#5-recently-added--updated)
-6. [How to Claim the Pack](#6-how-to-claim-the-pack)
-7. [Eligibility & Verification](#7-eligibility--verification)
-8. [Student Learning Roadmaps](#8-student-learning-roadmaps)
-9. [Frequently Asked Questions](#9-frequently-asked-questions)
-10. [Contributing](#10-contributing)
-11. [Data Verification & Update Policy](#11-data-verification--update-policy)
-12. [Official Resources](#12-official-resources)
-13. [License](#13-license)
-14. [Disclaimer](#14-disclaimer)
-
----
-
-## 1. About This Project
-
-The [GitHub Student Developer Pack](https://education.github.com/pack) gives verified students free access to developer tools, cloud credits, domains, and learning platforms from industry partners.
+The [GitHub Student Developer Pack](https://education.github.com/pack) is an official program by [GitHub Education](https://education.github.com/) that gives verified students free access to developer tools, cloud credits, domains, and learning platforms from industry partners.
 
 Because partner offers change over time, this repository organizes the Pack's benefits into a structured directory backed by [`data/offers.json`](data/offers.json), category pages in `benefits/`, and a transparent [`CHANGELOG.md`](CHANGELOG.md).
 
@@ -266,3 +247,22 @@ Maintained by [@chimataraghuram](https://github.com/chimataraghuram) and contrib
 ## 14. Disclaimer
 
 This repository is an independent, community-maintained resource and is **not** affiliated with, sponsored by, or endorsed by GitHub, Inc. or any listed partner. All trademarks belong to their respective owners.
+
+---
+
+## Table of Contents
+
+1. [What is the GitHub Student Developer Pack?](#1-what-is-the-github-student-developer-pack)
+2. [Pack Overview](#2-pack-overview)
+3. [Explore Benefits](#3-explore-benefits)
+4. [Complete Benefits Directory](#4-complete-benefits-directory)
+5. [Recently Added & Updated](#5-recently-added--updated)
+6. [How to Claim the Pack](#6-how-to-claim-the-pack)
+7. [Eligibility & Verification](#7-eligibility--verification)
+8. [Student Learning Roadmaps](#8-student-learning-roadmaps)
+9. [Frequently Asked Questions](#9-frequently-asked-questions)
+10. [Contributing](#10-contributing)
+11. [Data Verification & Update Policy](#11-data-verification--update-policy)
+12. [Official Resources](#12-official-resources)
+13. [License](#13-license)
+14. [Disclaimer](#14-disclaimer)
