@@ -127,17 +127,7 @@ Generated from [`data/offers.json`](data/offers.json) (`73` active offers):
 
 ---
 
-## 3. Pack Overview
-
-| Metric | Count | Source |
-| :--- | :--- | :--- |
-| **Active Offers** | `73` | [`data/offers.json`](data/offers.json) |
-| **Removed Offers** | `1` | [`data/offers.json`](data/offers.json) |
-| **Categories** | `8` | [`data/categories.json`](data/categories.json) |
-
----
-
-## 4. Explore Benefits
+## 3. Explore Benefits in Domain Categories
 
 | Category | What Visitors Find | Details |
 | :--- | :--- | :--- |
@@ -254,8 +244,7 @@ This repository is an independent, community-maintained resource and is **not** 
 
 1. [What is the GitHub Student Developer Pack?](#1-what-is-the-github-student-developer-pack)
 2. [GitHub Student Developer Pack Active Benefits](#2-github-student-developer-pack-active-benefits)
-3. [Pack Overview](#3-pack-overview)
-4. [Explore Benefits](#4-explore-benefits)
+3. [Explore Benefits in Domain Categories](#3-explore-benefits-in-domain-categories)
 5. [Recently Added & Updated](#5-recently-added--updated)
 6. [How to Claim the Pack](#6-how-to-claim-the-pack)
 7. [Eligibility & Verification](#7-eligibility--verification)
