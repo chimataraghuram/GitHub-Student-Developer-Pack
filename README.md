@@ -51,79 +51,79 @@ Generated from [`data/offers.json`](data/offers.json) (`73` active offers):
 
 | Partner | Benefit | Duration | Category | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| [1Password](https://1password.com/github-students) | Get 1Password free for 2 years including 1Password Developer Tools | 2 years | Security & Monitoring | `active` |
-| [Adafruit](https://www.adafruit.com/) | One year of Adafruit IO+ and discounts on selected hardware | 1 year | Developer Tools | `active` |
-| [AlgoExpert](https://www.algoexpert.io/) | Free access to 20 coding interview questions + 10% discount on all products | While student | Education & Learning | `active` |
-| [Appfigures](https://appfigures.com/) | Free access to analytics tracking, alerts, and App Store Optimization tools | 1 year | Security & Monitoring | `active` |
-| [Appwrite](https://appwrite.io/education) | Free access to Appwrite Education plan (2 projects, worth $40/month) | 6 months | Databases & APIs | `active` |
-| [Arduino](https://www.arduino.cc/) | Free Arduino Create Maker plan for 6 months + hardware discounts | 6 months | Developer Tools | `active` |
-| [AstraSecurity](https://www.getastra.com/) | 6 month access to website firewall & malware scanner | 6 months | Security & Monitoring | `active` |
-| [Blackfire.io](https://www.blackfire.io/) | Free Profiler subscription for students and teachers | While student | Security & Monitoring | `active` |
-| [Blockchair](https://blockchair.com/) | 100,000 free requests | While student | Databases & APIs | `active` |
-| [Boot.dev](https://www.boot.dev/) | 3 months of free access to Boot.dev complete interactive membership | 3 months | Education & Learning | `active` |
-| [Bootstrap Studio](https://bootstrapstudio.io/) | Free license for Bootstrap Studio while you are a student | While student | Design & Productivity | `active` |
-| [BrowserStack](https://www.browserstack.com/github-students) | Free Automate Mobile Plan for 1 parallel and 1 user | 1 year | Developer Tools | `active` |
-| [Camber](https://cambercloud.com/) | Free Camber Student plan: 40 compute hours, 50 GB storage, 50 agent messages/mo | While student | AI & Machine Learning | `active` |
-| [Carto](https://carto.com/) | Free account upgrades, increased DB storage, Location Data Services Credits | 2 years | Databases & APIs | `active` |
-| [Clerk](https://clerk.com/) | Free Pro plan while you are a student | While student | Security & Monitoring | `active` |
-| [Codecov](https://about.codecov.io/) | Free access to Codecov on public and private repositories | While student | Developer Tools | `active` |
-| [Codedex](https://www.codedex.io/) | 1 month of Codedex Club premium membership for free | 1 month | Education & Learning | `active` |
-| [CodeScene](https://codescene.com/) | Free Student account to analyze private GitHub repositories | While student | Developer Tools | `active` |
-| [ConfigCat](https://configcat.com/) | 1000 feature flags, unlimited users for free | While student | Developer Tools | `active` |
-| [Dashlane](https://www.dashlane.com/) | Dashlane Premium free for 6 months | 6 months | Security & Monitoring | `active` |
-| [DataCamp](https://www.datacamp.com/github-students) | Free 3-month individual subscription for students | 3 months | Education & Learning | `active` |
-| [DataDog](https://www.datadoghq.com/) | Pro Account, including 10 servers, free for 2 years | 2 years | Security & Monitoring | `active` |
-| [Deepnote](https://deepnote.com/) | Free Deepnote Team plan: unlimited members & projects, 5GB RAM, 2vCPU | While student | AI & Machine Learning | `active` |
-| [DeepScan](https://deepscan.io/) | Free 6-month trial while you are a student | 6 months | Developer Tools | `active` |
-| [DevCycle](https://devcycle.com/) | 1 Free Year on Starter Plan to Verified Students | 1 year | Developer Tools | `active` |
-| [Doppler](https://www.doppler.com/) | Free Doppler subscription while an active student | While student | Security & Monitoring | `active` |
-| [Educative](https://www.educative.io/github-students) | 6 free months of 60+ courses covering Web Dev, Python, Java, ML | 6 months | Education & Learning | `active` |
-| [FrontendMasters](https://frontendmasters.com/welcome/github-student-developers/) | Free 6-months access to all courses and workshops | 6 months | Education & Learning | `active` |
-| [GitHub Copilot Student](https://github.com/features/copilot) | Free use of the Copilot Student plan while you are a student | While student | AI & Machine Learning | `active` |
-| [GitHub Pro](https://github.com/pricing) | Free use of the GitHub Pro plan while you are a student | While student | Developer Tools | `active` |
-| [GitKraken](https://www.gitkraken.com/github-student-developer-pack-bundle) | 6 months free of GitKraken Student plan + 80% off remaining months | 6 months + discount | Developer Tools | `active` |
-| [GitLens](https://www.gitkraken.com/gitlens) | GitLens+ Pro features included with GitKraken Student Pack | 6 months + discount | Developer Tools | `active` |
-| [GoRails](https://gorails.com/) | Free access to all videos and lessons for 12 months | 12 months | Education & Learning | `active` |
-| [Haze Over](https://hazeover.com/) | Free app license, including minor updates | While student | Design & Productivity | `active` |
-| [Heroku](https://www.heroku.com/github-students) | Credit of $13 USD per month for 24 months | 24 months | Cloud & Hosting | `active` |
-| [Honeybadger](https://www.honeybadger.io/) | Free Small account for 1 year | 1 year | Security & Monitoring | `active` |
-| [Icons8](https://icons8.com/github-students) | 3-month All Access subscription with icons, photos, illustrations, music | 3 months | Design & Productivity | `active` |
-| [IconScout](https://iconscout.com/) | Download 60 premium icons per month for 1 year | 1 year | Design & Productivity | `active` |
-| [Imgbot](https://imgbot.net/) | Free image optimization for all public and private projects | While student | Developer Tools | `active` |
-| [Interview Cake](https://www.interviewcake.com/) | Access to full coding interview prep course for 1 week | 1 week | Education & Learning | `active` |
-| [JetBrains](https://www.jetbrains.com/community/education/) | Free subscription for students, renewed annually | 12 months (renewable) | Developer Tools | `active` |
-| [LambdaTest](https://www.lambdatest.com/github-students) | Free LambdaTest Live Plan for one year | 1 year | Developer Tools | `active` |
-| [LocalStack](https://localstack.cloud/) | Free license to LocalStack AWS emulator in cloud environment | While student | Cloud & Hosting | `active` |
-| [Microsoft Azure](https://azure.microsoft.com/en-us/free/students/) | Free access to 25+ Azure cloud services + $100 Azure credit (18+) | 12 months | Cloud & Hosting | `active` |
-| [MongoDB](https://www.mongodb.com/students) | $50 in MongoDB Atlas Credits + Compass + University certification ($150) | While student | Databases & APIs | `active` |
-| [Name.com](https://www.name.com/partner/github-students) | 1 free year domain registration + 1 free year Advanced Security (SSL) | 1 year | Domains & Websites | `active` |
-| [Namecheap](https://nc.me/) | 1 year domain name registration on .me TLD + 1 SSL certificate free | 1 year | Domains & Websites | `active` |
-| [New Relic](https://newrelic.com/) | Free New Relic while you are a student ($300/month value) | While student | Security & Monitoring | `active` |
-| [Notion](https://www.notion.so/students) | Notion Education plan with additional AI responses | While student | Design & Productivity | `active` |
-| [Pageclip](https://pageclip.co/) | Free basic plan while you are a student | While student | Domains & Websites | `active` |
-| [POEditor](https://poeditor.com/) | Plus Plan for free for one year | 1 year | Design & Productivity | `active` |
-| [Polypane](https://polypane.app/github-students/) | Polypane free for 1 year | 1 year | Developer Tools | `active` |
-| [Pomodone](https://pomodoneapp.com/) | PomoDone Lite plan free for 2 years | 2 years | Design & Productivity | `active` |
-| [PopSQL](https://popsql.com/) | Free Premium subscription for PopSQL while a student | While student | Databases & APIs | `active` |
-| [Requestly](https://requestly.com/) | Requestly Professional plan (worth $270) free for one year | 1 year | Developer Tools | `active` |
-| [Scrimba](https://scrimba.com/) | 1 month of free access to entirety of catalogue (40+ courses) | 1 month | Education & Learning | `active` |
-| [Sentry](https://sentry.io/for/education/) | 50K errors, 100K transactions, 1GB attachments, 500 replays (1 yr renewable) | 1 year (renewable) | Security & Monitoring | `active` |
-| [Simple Analytics](https://simpleanalytics.com/) | Starter plan free for one year (100k page views/month) | 1 year | Security & Monitoring | `active` |
-| [Sqlgate](https://www.sqlgate.com/) | Access to most Standard Subscription features for 1 year | 1 year | Databases & APIs | `active` |
-| [Stripe](https://stripe.com/) | Waived transaction fees on first $1000 in revenue processed | While student | Databases & APIs | `active` |
-| [SymfonyCasts](https://symfonycasts.com/) | Free 3-month subscription for students | 3 months | Education & Learning | `active` |
-| [Tech Domains](https://get.tech/github-student-developer-pack) | One standard .TECH domain free for 1 year | 1 year | Domains & Websites | `active` |
-| [Termius](https://termius.com/education) | Free access to Premium plan while you are a student | While student | Developer Tools | `active` |
-| [Testmail.app](https://testmail.app/) | Free Essential plan while you are a student | While student | Developer Tools | `active` |
-| [Themeisle](https://themeisle.com/) | Free year of Neve Agency WordPress theme exclusively for students | 1 year | Domains & Websites | `active` |
-| [ToDiagram](https://todiagram.com/) | ToDiagram Pro Plan (full editor, no data limits, 10 cloud docs) | While student | Design & Productivity | `active` |
-| [Tower](https://www.git-tower.com/students/github) | 6 months of Tower Pro free, then 70% off while enrolled (up to 4 years) | 6 months + discount | Developer Tools | `active` |
-| [Travis CI](https://www.travis-ci.com/) | Private builds for free while you are a student | While student | Developer Tools | `active` |
-| [Vaadin](https://vaadin.com/) | Free Pro subscription license to access commercial components and tools | While student | Developer Tools | `active` |
-| [Visme](https://www.visme.co/) | 3 free months access to Visme Starter plan | 3 months | Design & Productivity | `active` |
-| [Working Copy](https://workingcopyapp.com/) | All Pro features for free while you are a student | While student | Developer Tools | `active` |
-| [Xojo](https://www.xojo.com/) | Xojo Desktop license free while you are a student | While student | Developer Tools | `active` |
-| [Zyte](https://www.zyte.com/) | 1 Free Forever Scrapy Cloud Unit (unlimited team/projects/requests) | Forever | Databases & APIs | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=1password.com&sz=32" width="18" height="18" alt="1Password" /> [1Password](https://1password.com/github-students) | Get 1Password free for 2 years including 1Password Developer Tools | 2 years | Security & Monitoring | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.adafruit.com&sz=32" width="18" height="18" alt="Adafruit" /> [Adafruit](https://www.adafruit.com/) | One year of Adafruit IO+ and discounts on selected hardware | 1 year | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.algoexpert.io&sz=32" width="18" height="18" alt="AlgoExpert" /> [AlgoExpert](https://www.algoexpert.io/) | Free access to 20 coding interview questions + 10% discount on all products | While student | Education & Learning | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=appfigures.com&sz=32" width="18" height="18" alt="Appfigures" /> [Appfigures](https://appfigures.com/) | Free access to analytics tracking, alerts, and App Store Optimization tools | 1 year | Security & Monitoring | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=appwrite.io&sz=32" width="18" height="18" alt="Appwrite" /> [Appwrite](https://appwrite.io/education) | Free access to Appwrite Education plan (2 projects, worth $40/month) | 6 months | Databases & APIs | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.arduino.cc&sz=32" width="18" height="18" alt="Arduino" /> [Arduino](https://www.arduino.cc/) | Free Arduino Create Maker plan for 6 months + hardware discounts | 6 months | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.getastra.com&sz=32" width="18" height="18" alt="AstraSecurity" /> [AstraSecurity](https://www.getastra.com/) | 6 month access to website firewall & malware scanner | 6 months | Security & Monitoring | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.blackfire.io&sz=32" width="18" height="18" alt="Blackfire.io" /> [Blackfire.io](https://www.blackfire.io/) | Free Profiler subscription for students and teachers | While student | Security & Monitoring | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=blockchair.com&sz=32" width="18" height="18" alt="Blockchair" /> [Blockchair](https://blockchair.com/) | 100,000 free requests | While student | Databases & APIs | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.boot.dev&sz=32" width="18" height="18" alt="Boot.dev" /> [Boot.dev](https://www.boot.dev/) | 3 months of free access to Boot.dev complete interactive membership | 3 months | Education & Learning | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=bootstrapstudio.io&sz=32" width="18" height="18" alt="Bootstrap Studio" /> [Bootstrap Studio](https://bootstrapstudio.io/) | Free license for Bootstrap Studio while you are a student | While student | Design & Productivity | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.browserstack.com&sz=32" width="18" height="18" alt="BrowserStack" /> [BrowserStack](https://www.browserstack.com/github-students) | Free Automate Mobile Plan for 1 parallel and 1 user | 1 year | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=cambercloud.com&sz=32" width="18" height="18" alt="Camber" /> [Camber](https://cambercloud.com/) | Free Camber Student plan: 40 compute hours, 50 GB storage, 50 agent messages/mo | While student | AI & Machine Learning | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=carto.com&sz=32" width="18" height="18" alt="Carto" /> [Carto](https://carto.com/) | Free account upgrades, increased DB storage, Location Data Services Credits | 2 years | Databases & APIs | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=clerk.com&sz=32" width="18" height="18" alt="Clerk" /> [Clerk](https://clerk.com/) | Free Pro plan while you are a student | While student | Security & Monitoring | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=about.codecov.io&sz=32" width="18" height="18" alt="Codecov" /> [Codecov](https://about.codecov.io/) | Free access to Codecov on public and private repositories | While student | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.codedex.io&sz=32" width="18" height="18" alt="Codedex" /> [Codedex](https://www.codedex.io/) | 1 month of Codedex Club premium membership for free | 1 month | Education & Learning | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=codescene.com&sz=32" width="18" height="18" alt="CodeScene" /> [CodeScene](https://codescene.com/) | Free Student account to analyze private GitHub repositories | While student | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=configcat.com&sz=32" width="18" height="18" alt="ConfigCat" /> [ConfigCat](https://configcat.com/) | 1000 feature flags, unlimited users for free | While student | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.dashlane.com&sz=32" width="18" height="18" alt="Dashlane" /> [Dashlane](https://www.dashlane.com/) | Dashlane Premium free for 6 months | 6 months | Security & Monitoring | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.datacamp.com&sz=32" width="18" height="18" alt="DataCamp" /> [DataCamp](https://www.datacamp.com/github-students) | Free 3-month individual subscription for students | 3 months | Education & Learning | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.datadoghq.com&sz=32" width="18" height="18" alt="DataDog" /> [DataDog](https://www.datadoghq.com/) | Pro Account, including 10 servers, free for 2 years | 2 years | Security & Monitoring | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=deepnote.com&sz=32" width="18" height="18" alt="Deepnote" /> [Deepnote](https://deepnote.com/) | Free Deepnote Team plan: unlimited members & projects, 5GB RAM, 2vCPU | While student | AI & Machine Learning | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=deepscan.io&sz=32" width="18" height="18" alt="DeepScan" /> [DeepScan](https://deepscan.io/) | Free 6-month trial while you are a student | 6 months | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=devcycle.com&sz=32" width="18" height="18" alt="DevCycle" /> [DevCycle](https://devcycle.com/) | 1 Free Year on Starter Plan to Verified Students | 1 year | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.doppler.com&sz=32" width="18" height="18" alt="Doppler" /> [Doppler](https://www.doppler.com/) | Free Doppler subscription while an active student | While student | Security & Monitoring | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.educative.io&sz=32" width="18" height="18" alt="Educative" /> [Educative](https://www.educative.io/github-students) | 6 free months of 60+ courses covering Web Dev, Python, Java, ML | 6 months | Education & Learning | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=frontendmasters.com&sz=32" width="18" height="18" alt="FrontendMasters" /> [FrontendMasters](https://frontendmasters.com/welcome/github-student-developers/) | Free 6-months access to all courses and workshops | 6 months | Education & Learning | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=github.com&sz=32" width="18" height="18" alt="GitHub Copilot Student" /> [GitHub Copilot Student](https://github.com/features/copilot) | Free use of the Copilot Student plan while you are a student | While student | AI & Machine Learning | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=github.com&sz=32" width="18" height="18" alt="GitHub Pro" /> [GitHub Pro](https://github.com/pricing) | Free use of the GitHub Pro plan while you are a student | While student | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.gitkraken.com&sz=32" width="18" height="18" alt="GitKraken" /> [GitKraken](https://www.gitkraken.com/github-student-developer-pack-bundle) | 6 months free of GitKraken Student plan + 80% off remaining months | 6 months + discount | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.gitkraken.com&sz=32" width="18" height="18" alt="GitLens" /> [GitLens](https://www.gitkraken.com/gitlens) | GitLens+ Pro features included with GitKraken Student Pack | 6 months + discount | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=gorails.com&sz=32" width="18" height="18" alt="GoRails" /> [GoRails](https://gorails.com/) | Free access to all videos and lessons for 12 months | 12 months | Education & Learning | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=hazeover.com&sz=32" width="18" height="18" alt="Haze Over" /> [Haze Over](https://hazeover.com/) | Free app license, including minor updates | While student | Design & Productivity | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.heroku.com&sz=32" width="18" height="18" alt="Heroku" /> [Heroku](https://www.heroku.com/github-students) | Credit of $13 USD per month for 24 months | 24 months | Cloud & Hosting | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.honeybadger.io&sz=32" width="18" height="18" alt="Honeybadger" /> [Honeybadger](https://www.honeybadger.io/) | Free Small account for 1 year | 1 year | Security & Monitoring | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=icons8.com&sz=32" width="18" height="18" alt="Icons8" /> [Icons8](https://icons8.com/github-students) | 3-month All Access subscription with icons, photos, illustrations, music | 3 months | Design & Productivity | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=iconscout.com&sz=32" width="18" height="18" alt="IconScout" /> [IconScout](https://iconscout.com/) | Download 60 premium icons per month for 1 year | 1 year | Design & Productivity | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=imgbot.net&sz=32" width="18" height="18" alt="Imgbot" /> [Imgbot](https://imgbot.net/) | Free image optimization for all public and private projects | While student | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.interviewcake.com&sz=32" width="18" height="18" alt="Interview Cake" /> [Interview Cake](https://www.interviewcake.com/) | Access to full coding interview prep course for 1 week | 1 week | Education & Learning | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.jetbrains.com&sz=32" width="18" height="18" alt="JetBrains" /> [JetBrains](https://www.jetbrains.com/community/education/) | Free subscription for students, renewed annually | 12 months (renewable) | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.lambdatest.com&sz=32" width="18" height="18" alt="LambdaTest" /> [LambdaTest](https://www.lambdatest.com/github-students) | Free LambdaTest Live Plan for one year | 1 year | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=localstack.cloud&sz=32" width="18" height="18" alt="LocalStack" /> [LocalStack](https://localstack.cloud/) | Free license to LocalStack AWS emulator in cloud environment | While student | Cloud & Hosting | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=azure.microsoft.com&sz=32" width="18" height="18" alt="Microsoft Azure" /> [Microsoft Azure](https://azure.microsoft.com/en-us/free/students/) | Free access to 25+ Azure cloud services + $100 Azure credit (18+) | 12 months | Cloud & Hosting | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.mongodb.com&sz=32" width="18" height="18" alt="MongoDB" /> [MongoDB](https://www.mongodb.com/students) | $50 in MongoDB Atlas Credits + Compass + University certification ($150) | While student | Databases & APIs | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.name.com&sz=32" width="18" height="18" alt="Name.com" /> [Name.com](https://www.name.com/partner/github-students) | 1 free year domain registration + 1 free year Advanced Security (SSL) | 1 year | Domains & Websites | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=nc.me&sz=32" width="18" height="18" alt="Namecheap" /> [Namecheap](https://nc.me/) | 1 year domain name registration on .me TLD + 1 SSL certificate free | 1 year | Domains & Websites | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=newrelic.com&sz=32" width="18" height="18" alt="New Relic" /> [New Relic](https://newrelic.com/) | Free New Relic while you are a student ($300/month value) | While student | Security & Monitoring | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.notion.so&sz=32" width="18" height="18" alt="Notion" /> [Notion](https://www.notion.so/students) | Notion Education plan with additional AI responses | While student | Design & Productivity | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=pageclip.co&sz=32" width="18" height="18" alt="Pageclip" /> [Pageclip](https://pageclip.co/) | Free basic plan while you are a student | While student | Domains & Websites | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=poeditor.com&sz=32" width="18" height="18" alt="POEditor" /> [POEditor](https://poeditor.com/) | Plus Plan for free for one year | 1 year | Design & Productivity | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=polypane.app&sz=32" width="18" height="18" alt="Polypane" /> [Polypane](https://polypane.app/github-students/) | Polypane free for 1 year | 1 year | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=pomodoneapp.com&sz=32" width="18" height="18" alt="Pomodone" /> [Pomodone](https://pomodoneapp.com/) | PomoDone Lite plan free for 2 years | 2 years | Design & Productivity | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=popsql.com&sz=32" width="18" height="18" alt="PopSQL" /> [PopSQL](https://popsql.com/) | Free Premium subscription for PopSQL while a student | While student | Databases & APIs | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=requestly.com&sz=32" width="18" height="18" alt="Requestly" /> [Requestly](https://requestly.com/) | Requestly Professional plan (worth $270) free for one year | 1 year | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=scrimba.com&sz=32" width="18" height="18" alt="Scrimba" /> [Scrimba](https://scrimba.com/) | 1 month of free access to entirety of catalogue (40+ courses) | 1 month | Education & Learning | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=sentry.io&sz=32" width="18" height="18" alt="Sentry" /> [Sentry](https://sentry.io/for/education/) | 50K errors, 100K transactions, 1GB attachments, 500 replays (1 yr renewable) | 1 year (renewable) | Security & Monitoring | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=simpleanalytics.com&sz=32" width="18" height="18" alt="Simple Analytics" /> [Simple Analytics](https://simpleanalytics.com/) | Starter plan free for one year (100k page views/month) | 1 year | Security & Monitoring | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.sqlgate.com&sz=32" width="18" height="18" alt="Sqlgate" /> [Sqlgate](https://www.sqlgate.com/) | Access to most Standard Subscription features for 1 year | 1 year | Databases & APIs | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=stripe.com&sz=32" width="18" height="18" alt="Stripe" /> [Stripe](https://stripe.com/) | Waived transaction fees on first $1000 in revenue processed | While student | Databases & APIs | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=symfonycasts.com&sz=32" width="18" height="18" alt="SymfonyCasts" /> [SymfonyCasts](https://symfonycasts.com/) | Free 3-month subscription for students | 3 months | Education & Learning | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=get.tech&sz=32" width="18" height="18" alt="Tech Domains" /> [Tech Domains](https://get.tech/github-student-developer-pack) | One standard .TECH domain free for 1 year | 1 year | Domains & Websites | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=termius.com&sz=32" width="18" height="18" alt="Termius" /> [Termius](https://termius.com/education) | Free access to Premium plan while you are a student | While student | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=testmail.app&sz=32" width="18" height="18" alt="Testmail.app" /> [Testmail.app](https://testmail.app/) | Free Essential plan while you are a student | While student | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=themeisle.com&sz=32" width="18" height="18" alt="Themeisle" /> [Themeisle](https://themeisle.com/) | Free year of Neve Agency WordPress theme exclusively for students | 1 year | Domains & Websites | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=todiagram.com&sz=32" width="18" height="18" alt="ToDiagram" /> [ToDiagram](https://todiagram.com/) | ToDiagram Pro Plan (full editor, no data limits, 10 cloud docs) | While student | Design & Productivity | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.git-tower.com&sz=32" width="18" height="18" alt="Tower" /> [Tower](https://www.git-tower.com/students/github) | 6 months of Tower Pro free, then 70% off while enrolled (up to 4 years) | 6 months + discount | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.travis-ci.com&sz=32" width="18" height="18" alt="Travis CI" /> [Travis CI](https://www.travis-ci.com/) | Private builds for free while you are a student | While student | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=vaadin.com&sz=32" width="18" height="18" alt="Vaadin" /> [Vaadin](https://vaadin.com/) | Free Pro subscription license to access commercial components and tools | While student | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.visme.co&sz=32" width="18" height="18" alt="Visme" /> [Visme](https://www.visme.co/) | 3 free months access to Visme Starter plan | 3 months | Design & Productivity | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=workingcopyapp.com&sz=32" width="18" height="18" alt="Working Copy" /> [Working Copy](https://workingcopyapp.com/) | All Pro features for free while you are a student | While student | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.xojo.com&sz=32" width="18" height="18" alt="Xojo" /> [Xojo](https://www.xojo.com/) | Xojo Desktop license free while you are a student | While student | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=www.zyte.com&sz=32" width="18" height="18" alt="Zyte" /> [Zyte](https://www.zyte.com/) | 1 Free Forever Scrapy Cloud Unit (unlimited team/projects/requests) | Forever | Databases & APIs | `active` |
 
 ---
 
