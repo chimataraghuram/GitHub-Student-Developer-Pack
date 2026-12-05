@@ -160,18 +160,17 @@ Because partner offers change over time, this repository keeps everything organi
 ### Step 1: Prepare Your GitHub Account
 - Sign in to your personal GitHub account (or create one).
 - Enable **Two-Factor Authentication (2FA)** in your GitHub security settings.
-- Make sure your **GitHub profile name** and **billing name** match the name on your student ID or academic document.
+- Ensure your **GitHub profile** and account details are accurate and up to date.
 
 ### Step 2: Open the Official Benefits Page
-- Go to the [GitHub Student Developer Pack](https://github.com/settings/education/benefits) page and click **Start an application**.
+- Go to the [GitHub Student Developer Pack](https://github.com/settings/education/benefits) page and start your student application.
 
 ### Step 3: Select Your School & Academic Email
-- Allow browser **location access** when prompted (GitHub checks that your location matches your school).
-- Select your school from the list and add your **school-issued email** (`.edu` or institution domain) if you have one.
+- Allow browser **location access** if prompted, select your school, and add your **school-issued email** if you have one.
 
 ### Step 4: Upload Academic Proof
-- Use your device camera to take a clear photo of your **dated student ID card**, **enrollment letter**, or **tuition receipt** (must clearly show your name, school name, and current academic dates).
-- Submit the application and wait for approval (usually takes from a few minutes up to a few days).
+- Follow the on-screen prompts to submit a valid academic proof (such as a dated student ID card, enrollment letter, or transcript).
+- Refer to [GitHub Education's official documentation](https://docs.github.com/en/education) for the latest accepted documents and requirements.
 
 ### Step 5: Claim Your Offers
 - Once approved, return to the [Benefits dashboard](https://github.com/settings/education/benefits) and follow each partner's activation link.

@@ -67,6 +67,9 @@ def sync_offers_json(official: list[dict]) -> tuple[list[dict], bool]:
         key = item["partner"].lower()
         if key in by_name:
             entry = by_name[key]
+            if entry.get("last_checked") != today:
+                entry["last_checked"] = today
+                changed = True
             if entry.get("status") != "active":
                 entry["status"] = "active"
                 entry["last_verified"] = today
@@ -80,10 +83,11 @@ def sync_offers_json(official: list[dict]) -> tuple[list[dict], bool]:
                 "partner": item["partner"],
                 "benefit": item["benefit"],
                 "category": "developer-tools",
-                "status": "active",
+                "status": "needs-verification",
                 "duration": "While student",
                 "official_offer_url": item["url"],
                 "source_url": PACK_URL,
+                "last_checked": today,
                 "last_verified": today,
             })
             changed = True
