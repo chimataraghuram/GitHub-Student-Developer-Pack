@@ -39,7 +39,7 @@
 
 ## 1. What is the GitHub Student Developer Pack?
 
-The [GitHub Student Developer Pack](https://education.github.com/pack) is an official program by [GitHub Education](https://education.github.com/) that gives verified students free access to developer tools, cloud credits, domains, and learning platforms from industry partners.
+The [GitHub Student Developer Pack](https://github.com/settings/education/benefits) is an official program by [GitHub Education](https://education.github.com/) that gives verified students free access to developer tools, cloud credits, domains, and learning platforms from industry partners.
 
 Because partner offers change over time, this repository organizes the Pack's benefits into a structured directory backed by [`data/offers.json`](data/offers.json), category pages in `benefits/`, and a transparent [`CHANGELOG.md`](CHANGELOG.md).
 
@@ -153,7 +153,7 @@ See [`CHANGELOG.md`](CHANGELOG.md) for the full history.
 
 ## 6. How to Claim the Pack
 
-1. Visit the [GitHub Student Developer Pack](https://education.github.com/pack) page.
+1. Visit the [GitHub Student Developer Pack](https://github.com/settings/education/benefits) page.
 2. Sign in with your GitHub account.
 3. Apply for student verification and submit your academic proof.
 4. Once approved, browse the Pack dashboard and follow each partner's activation instructions.
@@ -219,7 +219,7 @@ Contributions are welcome! Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) befo
 
 ## 12. Official Resources
 
-- [GitHub Student Developer Pack](https://education.github.com/pack)
+- [GitHub Student Developer Pack](https://github.com/settings/education/benefits)
 - [GitHub Education](https://education.github.com/)
 - [GitHub Education Docs](https://docs.github.com/en/education)
 - [Repository Changelog](CHANGELOG.md)
