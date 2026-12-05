@@ -176,20 +176,11 @@ Because partner offers change over time, this repository keeps everything organi
 
 ---
 
-## 5. Eligibility, Verification & Official Resources
+## 5. Eligibility, Verification & FAQ
 
 Eligibility requirements, accepted verification documents, and regional rules are set by GitHub Education and may change over time.
 
 Always refer to [GitHub Education's official documentation](https://docs.github.com/en/education) for current eligibility and verification requirements.
-
-- [GitHub Student Developer Pack](https://github.com/settings/education/benefits)
-- [GitHub Education](https://education.github.com/)
-- [GitHub Education Docs](https://docs.github.com/en/education)
-- [Repository Changelog](CHANGELOG.md)
-
----
-
-## 6. Frequently Asked Questions
 
 <details>
 <summary><strong>Is the GitHub Student Developer Pack free?</strong></summary>
@@ -213,13 +204,13 @@ Open an issue using our <a href=".github/ISSUE_TEMPLATE/outdated-offer.md">Outda
 
 ---
 
-## 7. Contributing
+## 6. Contributing
 
 Contributions are welcome! Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) before opening an issue or pull request.
 
 ---
 
-## 8. License & Disclaimer
+## 7. License & Disclaimer
 
 Licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
 
@@ -229,7 +220,7 @@ This repository is an independent, community-maintained resource and is **not** 
 
 ---
 
-## 9. Developer
+## 8. Developer
 
 <div align="center">
 
