@@ -84,20 +84,17 @@ def sync_offers_json(official: list[dict], offers_path: Path = OFFERS_PATH) -> t
                 "official_offer_url": item["url"],
                 "source_url": PACK_URL,
                 "last_checked": today,
-                "last_verified": today,
+                "last_verified": None,
                 "notes": "",
             })
             changed = True
 
-    active_count = sum(1 for o in existing if o.get("status") == "active")
-    if official and len(official) >= 0.8 * active_count:
-        for entry in existing:
-            if entry["partner"].lower() not in official_names and entry.get("status") == "active":
-                entry["status"] = "needs-verification"
-                entry["last_checked"] = today
-                changed = True
-    elif official:
-        print(f"Warning: only fetched {len(official)} offers (expected >= {int(0.8 * active_count)}); skipping status checks.")
+    missing_active = [
+        o["partner"] for o in existing
+        if o.get("status") == "active" and o["partner"].lower() not in official_names
+    ]
+    if missing_active:
+        print(f"Note: {len(missing_active)} active offer(s) not seen in scrape (kept active for manual review): {', '.join(missing_active[:5])}")
 
     if changed:
         out = existing if isinstance(data, list) else {**data, "offers": existing}
@@ -121,18 +118,24 @@ def render_table(offers: list[dict]) -> str:
     }
 
     active = sorted([o for o in offers if o.get("status") == "active"], key=lambda x: x["partner"].lower())
-    removed = sorted([o for o in offers if o.get("status") != "active"], key=lambda x: x["partner"].lower())
+    other = sorted([o for o in offers if o.get("status") != "active"], key=lambda x: x["partner"].lower())
+    status_counts = []
+    for st in ("active", "needs-verification", "paused", "expired", "removed"):
+        cnt = sum(1 for o in offers if o.get("status") == st)
+        if cnt or st in ("active", "removed"):
+            status_counts.append(f"**{cnt}** {st}")
+    counts_str = ", ".join(status_counts)
 
     lines = [
         "> **Most Popular:** [GitHub Copilot Student](https://github.com/features/copilot) · [JetBrains IDEs](https://www.jetbrains.com/community/education/) · [Microsoft Azure (\$100 Credit)](https://azure.microsoft.com/en-us/free/students/) · [Namecheap (.me Domain)](https://nc.me/) · [Notion Education](https://www.notion.so/students)",
         "",
-        f"**{len(offers)}** offers (**{len(active)}** active, **{len(removed)}** removed) — automatically checked daily against the official GitHub Student Developer Pack. Offer details and availability may change; always confirm them with the official partner:",
+        f"**{len(offers)}** offers ({counts_str}) — automatically checked daily against the official GitHub Student Developer Pack. Offer details and availability may change; always confirm them with the official partner:",
         "",
         "| Partner | Benefit | Duration | Category | Status |",
         "| :---: | :--- | :--- | :--- | :--- |",
     ]
 
-    for o in active + removed:
+    for o in active + other:
         name = o["partner"]
         url = o.get("official_offer_url", PACK_URL)
         domain = urlparse(url).netloc or "github.com"

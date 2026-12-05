@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
   sync:
@@ -26,14 +27,10 @@ jobs:
       - name: Sync offers from official site
         run: python scripts/sync_offers.py
 
-      - name: Commit and push if changed
-        run: |
-          if [ -n "$(git status --porcelain)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/offers.json README.md benefits/
-            git commit -m "chore: sync Student Developer Pack offers from official site"
-            git push
-          else
-            echo "No changes detected."
-          fi
+      - name: Create Pull Request if changed
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: "chore: sync Student Developer Pack offers from official site"
+          title: "chore: daily Student Developer Pack offers sync"
+          body: "Automated daily check against https://education.github.com/pack. Please review changes before merging."
+          branch: "chore/daily-offers-sync"
