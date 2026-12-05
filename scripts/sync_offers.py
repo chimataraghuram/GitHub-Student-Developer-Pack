@@ -120,6 +120,8 @@ def render_table(offers: list[dict]) -> str:
     removed = sorted([o for o in offers if o.get("status") != "active"], key=lambda x: x["partner"].lower())
 
     lines = [
+        "> **Most Popular:** [GitHub Copilot Student](https://github.com/features/copilot) · [JetBrains IDEs](https://www.jetbrains.com/community/education/) · [Microsoft Azure (\$100 Credit)](https://azure.microsoft.com/en-us/free/students/) · [Namecheap (.me Domain)](https://nc.me/) · [Notion Education](https://www.notion.so/students)",
+        "",
         f"**{len(offers)}** offers (**{len(active)}** active, **{len(removed)}** removed) — synced daily from the official GitHub Student Developer Pack:",
         "",
         "| Partner | Benefit | Duration | Category | Status |",
@@ -154,6 +156,49 @@ def update_readme(offers: list[dict]) -> bool:
     return False
 
 
+def update_category_pages(offers: list[dict]) -> bool:
+    benefits_dir = ROOT / "benefits"
+    if not benefits_dir.exists():
+        return False
+
+    by_cat: dict[str, list[dict]] = {}
+    for o in offers:
+        cat = o.get("category", "developer-tools")
+        by_cat.setdefault(cat, []).append(o)
+
+    changed = False
+    for cat, cat_offers in by_cat.items():
+        path = benefits_dir / f"{cat}.md"
+        if not path.exists():
+            continue
+        existing_lines = path.read_text(encoding="utf-8").splitlines()
+        header = []
+        for line in existing_lines:
+            if line.startswith("| Partner"):
+                break
+            header.append(line)
+
+        sorted_offers = sorted(cat_offers, key=lambda x: (x.get("status") != "active", x["partner"].lower()))
+        table = [
+            "| Partner | Benefit | Duration | Status | Last Verified |",
+            "| :--- | :--- | :--- | :--- | :--- |",
+        ]
+        for o in sorted_offers:
+            name = o["partner"]
+            url = o.get("official_offer_url", PACK_URL)
+            benefit = o.get("benefit", "").replace("|", "\\|")
+            duration = o.get("duration", "While student")
+            status = o.get("status", "active")
+            verified = o.get("last_verified", date.today().isoformat())
+            table.append(f"| [{name}]({url}) | {benefit} | {duration} | `{status}` | {verified} |")
+
+        new_text = "\n".join(header + table) + "\n"
+        if new_text != path.read_text(encoding="utf-8"):
+            path.write_text(new_text, encoding="utf-8")
+            changed = True
+    return changed
+
+
 def main() -> None:
     official = fetch_official_offers()
     print(f"Fetched {len(official)} offers from {PACK_URL}")
@@ -162,7 +207,8 @@ def main() -> None:
         return
     offers, json_changed = sync_offers_json(official)
     readme_changed = update_readme(offers)
-    print(f"JSON changed: {json_changed}, README changed: {readme_changed}")
+    cats_changed = update_category_pages(offers)
+    print(f"JSON changed: {json_changed}, README changed: {readme_changed}, Categories changed: {cats_changed}")
 
 
 if __name__ == "__main__":
