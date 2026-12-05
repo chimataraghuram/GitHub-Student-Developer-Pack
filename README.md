@@ -129,23 +129,16 @@ Generated from [`data/offers.json`](data/offers.json) (`73` active offers):
 
 ## 3. Explore Benefits in Domain Categories & Learning Roadmaps
 
-| Category | What Visitors Find | Details |
-| :--- | :--- | :--- |
-| **AI & Machine Learning** | AI tools, APIs, ML platforms | [`benefits/ai-machine-learning.md`](benefits/ai-machine-learning.md) |
-| **Cloud & Hosting** | Cloud credits, hosting services | [`benefits/cloud-hosting.md`](benefits/cloud-hosting.md) |
-| **Developer Tools** | IDEs, coding tools, extensions | [`benefits/developer-tools.md`](benefits/developer-tools.md) |
-| **Education & Learning** | Courses, tutorials, learning platforms | [`benefits/education-learning.md`](benefits/education-learning.md) |
-| **Domains & Websites** | Domain registration, website tools | [`benefits/domains-websites.md`](benefits/domains-websites.md) |
-| **Databases & APIs** | Database services, API platforms | [`benefits/databases-apis.md`](benefits/databases-apis.md) |
-| **Design & Productivity** | UI/UX, collaboration, productivity | [`benefits/design-productivity.md`](benefits/design-productivity.md) |
-| **Security & Monitoring** | Security and monitoring tools | [`benefits/security-monitoring.md`](benefits/security-monitoring.md) |
-
-### Student Learning Roadmaps
-
-- [AI & Machine Learning Roadmap](roadmaps/ai-ml.md)
-- [Python Full Stack Roadmap](roadmaps/python-full-stack.md)
-- [Web Development Roadmap](roadmaps/web-development.md)
-- [Cloud Computing Roadmap](roadmaps/cloud-computing.md)
+| Category | What Visitors Find | Details | Learning Roadmap |
+| :--- | :--- | :--- | :--- |
+| **AI & Machine Learning** | AI tools, APIs, ML platforms | [`benefits/ai-machine-learning.md`](benefits/ai-machine-learning.md) | [AI & Machine Learning Roadmap](roadmaps/ai-ml.md) |
+| **Cloud & Hosting** | Cloud credits, hosting services | [`benefits/cloud-hosting.md`](benefits/cloud-hosting.md) | [Cloud Computing Roadmap](roadmaps/cloud-computing.md) |
+| **Developer Tools** | IDEs, coding tools, extensions | [`benefits/developer-tools.md`](benefits/developer-tools.md) | [Web Development Roadmap](roadmaps/web-development.md) |
+| **Education & Learning** | Courses, tutorials, learning platforms | [`benefits/education-learning.md`](benefits/education-learning.md) | [Python Full Stack Roadmap](roadmaps/python-full-stack.md) |
+| **Domains & Websites** | Domain registration, website tools | [`benefits/domains-websites.md`](benefits/domains-websites.md) | — |
+| **Databases & APIs** | Database services, API platforms | [`benefits/databases-apis.md`](benefits/databases-apis.md) | — |
+| **Design & Productivity** | UI/UX, collaboration, productivity | [`benefits/design-productivity.md`](benefits/design-productivity.md) | — |
+| **Security & Monitoring** | Security and monitoring tools | [`benefits/security-monitoring.md`](benefits/security-monitoring.md) | — |
 
 ---
 
