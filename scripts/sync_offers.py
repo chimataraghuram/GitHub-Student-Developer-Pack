@@ -123,7 +123,7 @@ def render_table(offers: list[dict]) -> str:
         f"**{len(offers)}** offers (**{len(active)}** active, **{len(removed)}** removed) — synced daily from the official GitHub Student Developer Pack:",
         "",
         "| Partner | Benefit | Duration | Category | Status |",
-        "| :--- | :--- | :--- | :--- | :--- |",
+        "| :---: | :--- | :--- | :--- | :--- |",
     ]
 
     for o in active + removed:

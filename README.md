@@ -50,7 +50,7 @@ Because partner offers change over time, this repository keeps everything organi
 **84** offers (**83** active, **1** removed) — synced daily from the official GitHub Student Developer Pack:
 
 | Partner | Benefit | Duration | Category | Status |
-| :--- | :--- | :--- | :--- | :--- |
+| :---: | :--- | :--- | :--- | :--- |
 | <img src="https://www.google.com/s2/favicons?domain=1password.com&sz=64" width="28" height="28" alt="1Password" /><br />[1Password](https://1password.com/github-students) | Get 1Password free for 2 years including 1Password Developer Tools | 2 years | Security & Monitoring | `active` |
 | <img src="https://www.google.com/s2/favicons?domain=www.adafruit.com&sz=64" width="28" height="28" alt="Adafruit" /><br />[Adafruit](https://www.adafruit.com/) | One year of Adafruit IO+ and discounts on selected hardware | 1 year | Developer Tools | `active` |
 | <img src="https://www.google.com/s2/favicons?domain=www.algoexpert.io&sz=64" width="28" height="28" alt="AlgoExpert" /><br />[AlgoExpert](https://www.algoexpert.io/) | Free access to 20 coding interview questions + 10% discount on all products | While student | Education & Learning | `active` |
