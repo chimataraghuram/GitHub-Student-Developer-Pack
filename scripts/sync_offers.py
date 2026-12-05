@@ -120,7 +120,7 @@ def render_table(offers: list[dict]) -> str:
     removed = sorted([o for o in offers if o.get("status") != "active"], key=lambda x: x["partner"].lower())
 
     lines = [
-        f"Generated from [`data/offers.json`](data/offers.json) (`{len(offers)}` offers: `{len(active)}` active, `{len(removed)}` removed):",
+        f"**{len(offers)}** offers (**{len(active)}** active, **{len(removed)}** removed) — synced daily from the official GitHub Student Developer Pack:",
         "",
         "| Partner | Benefit | Duration | Category | Status |",
         "| :--- | :--- | :--- | :--- | :--- |",
