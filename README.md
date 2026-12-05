@@ -250,7 +250,7 @@ This repository is an independent, community-maintained resource and is **not** 
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://chimataraghuram.github.io">
+      <a href="https://chimataraghuram.vercel.app/">
         <img src="https://img.shields.io/badge/PORTFOLIO-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
       </a>
       <br /><br />
