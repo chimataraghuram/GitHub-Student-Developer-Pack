@@ -89,6 +89,7 @@ def sync_offers_json(official: list[dict]) -> tuple[list[dict], bool]:
                 "source_url": PACK_URL,
                 "last_checked": today,
                 "last_verified": today,
+                "notes": "",
             })
             changed = True
 

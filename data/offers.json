@@ -821,7 +821,8 @@
     "duration": "While student",
     "official_offer_url": "https://education.github.com/experts",
     "source_url": "https://education.github.com/pack",
-    "last_verified": "2026-12-05"
+    "last_verified": "2026-12-05",
+    "notes": ""
   },
   {
     "partner": "GitHub Codespaces",
@@ -831,7 +832,8 @@
     "duration": "While student",
     "official_offer_url": "https://github.com/features/codespaces",
     "source_url": "https://education.github.com/pack",
-    "last_verified": "2026-12-05"
+    "last_verified": "2026-12-05",
+    "notes": ""
   },
   {
     "partner": "GitHub Desktop",
@@ -841,7 +843,8 @@
     "duration": "Forever",
     "official_offer_url": "https://desktop.github.com/",
     "source_url": "https://education.github.com/pack",
-    "last_verified": "2026-12-05"
+    "last_verified": "2026-12-05",
+    "notes": ""
   },
   {
     "partner": "GitHub Pages",
@@ -851,7 +854,8 @@
     "duration": "Forever",
     "official_offer_url": "https://pages.github.com/",
     "source_url": "https://education.github.com/pack",
-    "last_verified": "2026-12-05"
+    "last_verified": "2026-12-05",
+    "notes": ""
   },
   {
     "partner": "Microsoft 365",
@@ -861,7 +865,8 @@
     "duration": "While student",
     "official_offer_url": "https://www.microsoft.com/en-us/education/products/office",
     "source_url": "https://education.github.com/pack",
-    "last_verified": "2026-12-05"
+    "last_verified": "2026-12-05",
+    "notes": ""
   },
   {
     "partner": "Microsoft Azure (for ages 13-17)",
@@ -871,7 +876,8 @@
     "duration": "While student",
     "official_offer_url": "https://azure.microsoft.com/en-us/free/students/",
     "source_url": "https://education.github.com/pack",
-    "last_verified": "2026-12-05"
+    "last_verified": "2026-12-05",
+    "notes": ""
   },
   {
     "partner": "Microsoft Visual Studio Dev Essentials",
@@ -881,7 +887,8 @@
     "duration": "1 year",
     "official_offer_url": "https://visualstudio.microsoft.com/dev-essentials/",
     "source_url": "https://education.github.com/pack",
-    "last_verified": "2026-12-05"
+    "last_verified": "2026-12-05",
+    "notes": ""
   },
   {
     "partner": "Notion Template Collection",
@@ -891,7 +898,8 @@
     "duration": "While student",
     "official_offer_url": "https://www.notion.so/templates",
     "source_url": "https://education.github.com/pack",
-    "last_verified": "2026-12-05"
+    "last_verified": "2026-12-05",
+    "notes": ""
   },
   {
     "partner": "Octicons",
@@ -901,7 +909,8 @@
     "duration": "Forever",
     "official_offer_url": "https://primer.style/foundations/icons",
     "source_url": "https://education.github.com/pack",
-    "last_verified": "2026-12-05"
+    "last_verified": "2026-12-05",
+    "notes": ""
   },
   {
     "partner": "Visual Studio Code",
@@ -911,6 +920,7 @@
     "duration": "Forever",
     "official_offer_url": "https://code.visualstudio.com/",
     "source_url": "https://education.github.com/pack",
-    "last_verified": "2026-12-05"
+    "last_verified": "2026-12-05",
+    "notes": ""
   }
 ]
