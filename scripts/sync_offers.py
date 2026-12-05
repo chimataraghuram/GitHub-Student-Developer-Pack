@@ -130,7 +130,7 @@ def render_table(offers: list[dict]) -> str:
         name = o["partner"]
         url = o.get("official_offer_url", PACK_URL)
         domain = urlparse(url).netloc or "github.com"
-        icon = f'<img src="https://www.google.com/s2/favicons?domain={domain}&sz=32" width="18" height="18" alt="{name}" />'
+        icon = f'<img src="https://www.google.com/s2/favicons?domain={domain}&sz=64" width="28" height="28" alt="{name}" />'
         benefit = o.get("benefit", "").replace("|", "\\|")
         duration = o.get("duration", "While student")
         cat = category_labels.get(o.get("category", ""), o.get("category", "Developer Tools"))
