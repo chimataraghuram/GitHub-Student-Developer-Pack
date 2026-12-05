@@ -88,12 +88,15 @@ def sync_offers_json(official: list[dict]) -> tuple[list[dict], bool]:
             })
             changed = True
 
-    if official:
+    active_count = sum(1 for o in existing if o.get("status") == "active")
+    if official and len(official) >= 0.8 * active_count:
         for entry in existing:
             if entry["partner"].lower() not in official_names and entry.get("status") == "active":
                 entry["status"] = "removed"
                 entry["last_verified"] = today
                 changed = True
+    elif official:
+        print(f"Warning: only fetched {len(official)} offers (expected >= {int(0.8 * active_count)}); skipping removal check.")
 
     if changed:
         out = existing if isinstance(data, list) else {**data, "offers": existing}
