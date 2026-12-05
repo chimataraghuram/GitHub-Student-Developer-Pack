@@ -135,7 +135,7 @@ def render_table(offers: list[dict]) -> str:
         duration = o.get("duration", "While student")
         cat = category_labels.get(o.get("category", ""), o.get("category", "Developer Tools"))
         status = o.get("status", "active")
-        lines.append(f"| {icon} [{name}]({url}) | {benefit} | {duration} | {cat} | `{status}` |")
+        lines.append(f"| {icon}<br />[{name}]({url}) | {benefit} | {duration} | {cat} | `{status}` |")
 
     return "\n".join(lines)
 
