@@ -214,3 +214,14 @@ Licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
 Maintained by [@chimataraghuram](https://github.com/chimataraghuram) and contributors.
 
 This repository is an independent, community-maintained resource and is **not** affiliated with, sponsored by, or endorsed by GitHub, Inc. or any listed partner. All trademarks belong to their respective owners.
+
+---
+
+## 9. Student Developer & Support
+
+Built by a student developer to help students discover and claim free developer tools and resources.
+
+- **GitHub:** [@chimataraghuram](https://github.com/chimataraghuram)
+- **Portfolio:** [Your Portfolio](https://chimataraghuram.github.io) *(update with your portfolio URL)*
+- **LinkedIn:** [Your LinkedIn](https://www.linkedin.com/in/chimataraghuram) *(update with your LinkedIn URL)*
+- **Sponsor:** If you find this repository helpful, you can [sponsor this project on GitHub](https://github.com/sponsors/chimataraghuram) or check out my other open-source projects!
