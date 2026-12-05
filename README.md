@@ -155,12 +155,19 @@ Because partner offers change over time, this repository keeps everything organi
 
 ## 4. How to Claim the Pack
 
-1. Visit the [GitHub Student Developer Pack](https://github.com/settings/education/benefits) page.
-2. Sign in with your GitHub account.
-3. Apply for student verification and submit your academic proof.
-4. Once approved, browse the Pack dashboard and follow each partner's activation instructions.
+### Step 1: Open the Official Benefits Page
+Go to the [GitHub Student Developer Pack](https://github.com/settings/education/benefits) page.
 
-See [GitHub's official application guide](https://docs.github.com/en/education/explore-the-benefits-of-teaching-and-learning-with-github-education/github-global-campus-for-students/apply-to-github-global-campus-as-a-student) for exact steps.
+### Step 2: Sign In to GitHub
+Sign in with your personal GitHub account (create one first if you don't have it).
+
+### Step 3: Verify Your Student Status
+Click **Get student benefits**, select your school, and upload a valid academic proof (school email, student ID card, or enrollment letter).
+
+### Step 4: Claim Your Offers
+Once approved, return to the [Benefits dashboard](https://github.com/settings/education/benefits) and follow each partner's activation link.
+
+> Need more help? See [GitHub's official application guide](https://docs.github.com/en/education/explore-the-benefits-of-teaching-and-learning-with-github-education/github-global-campus-for-students/apply-to-github-global-campus-as-a-student).
 
 ---
 
