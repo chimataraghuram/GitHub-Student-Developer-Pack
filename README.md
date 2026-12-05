@@ -164,11 +164,16 @@ See [GitHub's official application guide](https://docs.github.com/en/education/e
 
 ---
 
-## 5. Eligibility & Verification
+## 5. Eligibility, Verification & Official Resources
 
 Eligibility requirements, accepted verification documents, and regional rules are set by GitHub Education and may change over time.
 
 Always refer to [GitHub Education's official documentation](https://docs.github.com/en/education) for current eligibility and verification requirements.
+
+- [GitHub Student Developer Pack](https://github.com/settings/education/benefits)
+- [GitHub Education](https://education.github.com/)
+- [GitHub Education Docs](https://docs.github.com/en/education)
+- [Repository Changelog](CHANGELOG.md)
 
 ---
 
@@ -202,16 +207,7 @@ Contributions are welcome! Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) befo
 
 ---
 
-## 8. Official Resources
-
-- [GitHub Student Developer Pack](https://github.com/settings/education/benefits)
-- [GitHub Education](https://education.github.com/)
-- [GitHub Education Docs](https://docs.github.com/en/education)
-- [Repository Changelog](CHANGELOG.md)
-
----
-
-## 9. License & Disclaimer
+## 8. License & Disclaimer
 
 Licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
 
