@@ -74,6 +74,8 @@ def sync_offers_json(official: list[dict], offers_path: Path = OFFERS_PATH) -> t
             if entry.get("status") != "removed" and item["benefit"] and entry.get("benefit") != item["benefit"]:
                 entry["benefit"] = item["benefit"]
                 changed = True
+            if item.get("url") and item["url"] != PACK_URL and entry.get("official_offer_url") != item["url"]:
+                print(f"Note: URL changed for {entry['partner']} ({entry.get('official_offer_url')} -> {item['url']}); review manually.")
         else:
             existing.append({
                 "partner": item["partner"],
