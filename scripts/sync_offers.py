@@ -5,8 +5,6 @@ from pathlib import Path
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
-from bs4 import BeautifulSoup
-
 PACK_URL = "https://education.github.com/pack"
 ROOT = Path(__file__).resolve().parent.parent
 OFFERS_PATH = ROOT / "data" / "offers.json"
@@ -14,6 +12,8 @@ README_PATH = ROOT / "README.md"
 
 
 def fetch_official_offers() -> list[dict]:
+    from bs4 import BeautifulSoup
+
     req = Request(PACK_URL, headers={"User-Agent": "Mozilla/5.0"})
     with urlopen(req, timeout=30) as resp:
         html = resp.read().decode("utf-8", errors="replace")
@@ -53,8 +53,8 @@ def fetch_official_offers() -> list[dict]:
     return offers
 
 
-def sync_offers_json(official: list[dict]) -> tuple[list[dict], bool]:
-    with open(OFFERS_PATH, "r", encoding="utf-8") as f:
+def sync_offers_json(official: list[dict], offers_path: Path = OFFERS_PATH) -> tuple[list[dict], bool]:
+    with open(offers_path, "r", encoding="utf-8") as f:
         data = json.load(f)
 
     existing = data if isinstance(data, list) else data.get("offers", [])
@@ -70,13 +70,9 @@ def sync_offers_json(official: list[dict]) -> tuple[list[dict], bool]:
             if entry.get("last_checked") != today:
                 entry["last_checked"] = today
                 changed = True
-            if entry.get("status") != "active":
-                entry["status"] = "active"
-                entry["last_verified"] = today
-                changed = True
-            if item["benefit"] and entry.get("benefit") != item["benefit"]:
+            # Never auto-reactivate removed offers; only update benefit on active/needs-verification
+            if entry.get("status") != "removed" and item["benefit"] and entry.get("benefit") != item["benefit"]:
                 entry["benefit"] = item["benefit"]
-                entry["last_verified"] = today
                 changed = True
         else:
             existing.append({
@@ -97,15 +93,15 @@ def sync_offers_json(official: list[dict]) -> tuple[list[dict], bool]:
     if official and len(official) >= 0.8 * active_count:
         for entry in existing:
             if entry["partner"].lower() not in official_names and entry.get("status") == "active":
-                entry["status"] = "removed"
-                entry["last_verified"] = today
+                entry["status"] = "needs-verification"
+                entry["last_checked"] = today
                 changed = True
     elif official:
-        print(f"Warning: only fetched {len(official)} offers (expected >= {int(0.8 * active_count)}); skipping removal check.")
+        print(f"Warning: only fetched {len(official)} offers (expected >= {int(0.8 * active_count)}); skipping status checks.")
 
     if changed:
         out = existing if isinstance(data, list) else {**data, "offers": existing}
-        with open(OFFERS_PATH, "w", encoding="utf-8") as f:
+        with open(offers_path, "w", encoding="utf-8") as f:
             json.dump(out, f, indent=2, ensure_ascii=False)
             f.write("\n")
 
@@ -130,7 +126,7 @@ def render_table(offers: list[dict]) -> str:
     lines = [
         "> **Most Popular:** [GitHub Copilot Student](https://github.com/features/copilot) · [JetBrains IDEs](https://www.jetbrains.com/community/education/) · [Microsoft Azure (\$100 Credit)](https://azure.microsoft.com/en-us/free/students/) · [Namecheap (.me Domain)](https://nc.me/) · [Notion Education](https://www.notion.so/students)",
         "",
-        f"**{len(offers)}** offers (**{len(active)}** active, **{len(removed)}** removed) — synced daily from the official GitHub Student Developer Pack:",
+        f"**{len(offers)}** offers (**{len(active)}** active, **{len(removed)}** removed) — automatically checked daily against the official GitHub Student Developer Pack. Offer details and availability may change; always confirm them with the official partner:",
         "",
         "| Partner | Benefit | Duration | Category | Status |",
         "| :---: | :--- | :--- | :--- | :--- |",
