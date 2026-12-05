@@ -217,11 +217,57 @@ This repository is an independent, community-maintained resource and is **not** 
 
 ---
 
-## 9. Student Developer & Support
+## 9. Developer
 
-Built by a student developer to help students discover and claim free developer tools and resources.
+<div align="center">
 
-- **GitHub:** [@chimataraghuram](https://github.com/chimataraghuram)
-- **Portfolio:** [Your Portfolio](https://chimataraghuram.github.io) *(update with your portfolio URL)*
-- **LinkedIn:** [Your LinkedIn](https://www.linkedin.com/in/chimataraghuram) *(update with your LinkedIn URL)*
-- **Sponsor:** If you find this repository helpful, you can [sponsor this project on GitHub](https://github.com/sponsors/chimataraghuram) or check out my other open-source projects!
+<img src="https://github.com/chimataraghuram.png" width="120" height="120" alt="Chimata Raghuram" />
+
+<h3>CHIMATA RAGHURAM (TECHBOY)</h3>
+
+<p><em>Indian Student Developer · Full-Stack Developer &amp; AI Enthusiast</em></p>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://www.linkedin.com/in/chimataraghuram">
+        <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      </a>
+      <br /><br />
+      <strong>💼 Professional Network</strong>
+      <br />
+      <sub>Let's connect, share insights &amp; discuss career opportunities</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/chimataraghuram">
+        <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+      </a>
+      <br /><br />
+      <strong>🐙 Open Source</strong>
+      <br />
+      <sub>Browse repositories, star projects &amp; check latest commits</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://chimataraghuram.github.io">
+        <img src="https://img.shields.io/badge/PORTFOLIO-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+      </a>
+      <br /><br />
+      <strong>🌐 Projects &amp; Work</strong>
+      <br />
+      <sub>Explore my portfolio, featured builds &amp; student projects</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/sponsors/chimataraghuram">
+        <img src="https://img.shields.io/badge/SPONSOR-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor" />
+      </a>
+      <br /><br />
+      <strong>💖 Support &amp; Fuel</strong>
+      <br />
+      <sub>Fuel open-source AI builds, research &amp; developer tools</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
