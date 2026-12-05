@@ -155,19 +155,24 @@ Because partner offers change over time, this repository keeps everything organi
 
 ## 4. How to Claim the Pack
 
-### Step 1: Open the Official Benefits Page
-Go to the [GitHub Student Developer Pack](https://github.com/settings/education/benefits) page.
+### Step 1: Prepare Your GitHub Account
+- Sign in to your personal GitHub account (or create one).
+- Enable **Two-Factor Authentication (2FA)** in your GitHub security settings.
+- Make sure your **GitHub profile name** and **billing name** match the name on your student ID or academic document.
 
-### Step 2: Sign In to GitHub
-Sign in with your personal GitHub account (create one first if you don't have it).
+### Step 2: Open the Official Benefits Page
+- Go to the [GitHub Student Developer Pack](https://github.com/settings/education/benefits) page and click **Start an application**.
 
-### Step 3: Verify Your Student Status
-Click **Get student benefits**, select your school, and upload a valid academic proof (school email, student ID card, or enrollment letter).
+### Step 3: Select Your School & Academic Email
+- Allow browser **location access** when prompted (GitHub checks that your location matches your school).
+- Select your school from the list and add your **school-issued email** (`.edu` or institution domain) if you have one.
 
-### Step 4: Claim Your Offers
-Once approved, return to the [Benefits dashboard](https://github.com/settings/education/benefits) and follow each partner's activation link.
+### Step 4: Upload Academic Proof
+- Use your device camera to take a clear photo of your **dated student ID card**, **enrollment letter**, or **tuition receipt** (must clearly show your name, school name, and current academic dates).
+- Submit the application and wait for approval (usually takes from a few minutes up to a few days).
 
-> Need more help? See [GitHub's official application guide](https://docs.github.com/en/education/explore-the-benefits-of-teaching-and-learning-with-github-education/github-global-campus-for-students/apply-to-github-global-campus-as-a-student).
+### Step 5: Claim Your Offers
+- Once approved, return to the [Benefits dashboard](https://github.com/settings/education/benefits) and follow each partner's activation link.
 
 ---
 
