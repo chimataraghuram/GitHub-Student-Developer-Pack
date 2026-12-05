@@ -47,7 +47,7 @@ Because partner offers change over time, this repository organizes the Pack's be
 
 ## 2. GitHub Student Developer Pack Active Benefits
 
-Generated from [`data/offers.json`](data/offers.json) (`73` active offers):
+Generated from [`data/offers.json`](data/offers.json) (`74` offers: `73` active, `1` removed):
 
 | Partner | Benefit | Duration | Category | Status |
 | :--- | :--- | :--- | :--- | :--- |
@@ -63,6 +63,7 @@ Generated from [`data/offers.json`](data/offers.json) (`73` active offers):
 | <img src="https://www.google.com/s2/favicons?domain=www.boot.dev&sz=32" width="18" height="18" alt="Boot.dev" /> [Boot.dev](https://www.boot.dev/) | 3 months of free access to Boot.dev complete interactive membership | 3 months | Education & Learning | `active` |
 | <img src="https://www.google.com/s2/favicons?domain=bootstrapstudio.io&sz=32" width="18" height="18" alt="Bootstrap Studio" /> [Bootstrap Studio](https://bootstrapstudio.io/) | Free license for Bootstrap Studio while you are a student | While student | Design & Productivity | `active` |
 | <img src="https://www.google.com/s2/favicons?domain=www.browserstack.com&sz=32" width="18" height="18" alt="BrowserStack" /> [BrowserStack](https://www.browserstack.com/github-students) | Free Automate Mobile Plan for 1 parallel and 1 user | 1 year | Developer Tools | `active` |
+| <img src="https://www.google.com/s2/favicons?domain=bump.sh&sz=32" width="18" height="18" alt="Bump.sh" /> [Bump.sh](https://bump.sh/) | Free access to Standard plan, worth $149/month (left the pack 12/10/25) | While student | Developer Tools | `removed` |
 | <img src="https://www.google.com/s2/favicons?domain=cambercloud.com&sz=32" width="18" height="18" alt="Camber" /> [Camber](https://cambercloud.com/) | Free Camber Student plan: 40 compute hours, 50 GB storage, 50 agent messages/mo | While student | AI & Machine Learning | `active` |
 | <img src="https://www.google.com/s2/favicons?domain=carto.com&sz=32" width="18" height="18" alt="Carto" /> [Carto](https://carto.com/) | Free account upgrades, increased DB storage, Location Data Services Credits | 2 years | Databases & APIs | `active` |
 | <img src="https://www.google.com/s2/favicons?domain=clerk.com&sz=32" width="18" height="18" alt="Clerk" /> [Clerk](https://clerk.com/) | Free Pro plan while you are a student | While student | Security & Monitoring | `active` |
