@@ -28,8 +28,9 @@
 <p>
   <a href="#3-explore-benefits"><strong>Explore Benefits</strong></a> ·
   <a href="#6-how-to-claim-the-pack"><strong>How to Claim</strong></a> ·
-  <a href="https://github.com/settings/education/benefits"><strong>Official Link</strong></a> ·
   <a href="#10-contributing"><strong>Contribute</strong></a>
+  <br />
+  <a href="https://github.com/settings/education/benefits"><strong>Official Link</strong></a>
 </p>
 
 > **Disclaimer:** This is an independent, community-maintained project and is **not** affiliated with, endorsed by, or officially connected to GitHub, Inc. or any listed partner.
