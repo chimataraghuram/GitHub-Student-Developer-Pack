@@ -211,14 +211,10 @@ Contributions are welcome! Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) befo
 
 ---
 
-## 9. License
+## 9. License & Disclaimer
 
 Licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
 
 Maintained by [@chimataraghuram](https://github.com/chimataraghuram) and contributors.
-
----
-
-## 10. Disclaimer
 
 This repository is an independent, community-maintained resource and is **not** affiliated with, sponsored by, or endorsed by GitHub, Inc. or any listed partner. All trademarks belong to their respective owners.
