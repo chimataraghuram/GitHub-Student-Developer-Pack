@@ -35,7 +35,7 @@ class TestOffersAndSync(unittest.TestCase):
         data = json.loads((ROOT / "data" / "offers.json").read_text(encoding="utf-8"))
         offers = data if isinstance(data, list) else data.get("offers", [])
         active = sum(1 for o in offers if o.get("status") == "active")
-        removed = len(offers) - active
+        removed = sum(1 for o in offers if o.get("status") == "removed")
 
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         m = re.search(r"\*\*(\d+)\*\* offers \(\*\*(\d+)\*\* active, \*\*(\d+)\*\* removed\)", readme)

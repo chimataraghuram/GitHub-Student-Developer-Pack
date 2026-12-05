@@ -74,6 +74,8 @@ def sync_offers_json(official: list[dict], offers_path: Path = OFFERS_PATH) -> t
             if entry.get("status") != "removed" and item["benefit"] and entry.get("benefit") != item["benefit"]:
                 entry["benefit"] = item["benefit"]
                 changed = True
+            if item.get("url") and item["url"] != PACK_URL and entry.get("official_offer_url") != item["url"]:
+                print(f"Note: URL changed for {entry['partner']} ({entry.get('official_offer_url')} -> {item['url']}); review manually.")
         else:
             existing.append({
                 "partner": item["partner"],
@@ -196,7 +198,7 @@ def update_category_pages(offers: list[dict]) -> bool:
             benefit = o.get("benefit", "").replace("|", "\\|")
             duration = o.get("duration", "While student")
             status = o.get("status", "active")
-            verified = o.get("last_verified", date.today().isoformat())
+            verified = o.get("last_verified") or "Not verified"
             table.append(f"| [{name}]({url}) | {benefit} | {duration} | `{status}` | {verified} |")
 
         new_text = "\n".join(header + table) + "\n"
