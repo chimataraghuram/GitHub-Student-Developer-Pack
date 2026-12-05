@@ -47,7 +47,7 @@ Because partner offers change over time, this repository keeps everything organi
 
 ## 2. GitHub Student Developer Pack Active Benefits
 
-Generated from [`data/offers.json`](data/offers.json) (`84` offers: `83` active, `1` removed):
+**84** offers (**83** active, **1** removed) — synced daily from the official GitHub Student Developer Pack:
 
 | Partner | Benefit | Duration | Category | Status |
 | :--- | :--- | :--- | :--- | :--- |
