@@ -127,7 +127,7 @@ Generated from [`data/offers.json`](data/offers.json) (`73` active offers):
 
 ---
 
-## 3. Explore Benefits in Domain Categories
+## 3. Explore Benefits in Domain Categories & Learning Roadmaps
 
 | Category | What Visitors Find | Details |
 | :--- | :--- | :--- |
@@ -140,18 +140,16 @@ Generated from [`data/offers.json`](data/offers.json) (`73` active offers):
 | **Design & Productivity** | UI/UX, collaboration, productivity | [`benefits/design-productivity.md`](benefits/design-productivity.md) |
 | **Security & Monitoring** | Security and monitoring tools | [`benefits/security-monitoring.md`](benefits/security-monitoring.md) |
 
----
+### Student Learning Roadmaps
 
-## 5. Recently Added & Updated
-
-- **2026-11-28:** Added initial directory of 74 partner offers in [`data/offers.json`](data/offers.json) and category pages in `benefits/`.
-- **2025-12-10:** Marked **Bump.sh** as `removed` (left the pack).
-
-See [`CHANGELOG.md`](CHANGELOG.md) for the full history.
+- [AI & Machine Learning Roadmap](roadmaps/ai-ml.md)
+- [Python Full Stack Roadmap](roadmaps/python-full-stack.md)
+- [Web Development Roadmap](roadmaps/web-development.md)
+- [Cloud Computing Roadmap](roadmaps/cloud-computing.md)
 
 ---
 
-## 6. How to Claim the Pack
+## 4. How to Claim the Pack
 
 1. Visit the [GitHub Student Developer Pack](https://github.com/settings/education/benefits) page.
 2. Sign in with your GitHub account.
@@ -162,7 +160,7 @@ See [GitHub's official application guide](https://docs.github.com/en/education/e
 
 ---
 
-## 7. Eligibility & Verification
+## 5. Eligibility & Verification
 
 Eligibility requirements, accepted verification documents, and regional rules are set by GitHub Education and may change over time.
 
@@ -170,16 +168,7 @@ Always refer to [GitHub Education's official documentation](https://docs.github.
 
 ---
 
-## 8. Student Learning Roadmaps
-
-- [AI & Machine Learning Roadmap](roadmaps/ai-ml.md)
-- [Python Full Stack Roadmap](roadmaps/python-full-stack.md)
-- [Web Development Roadmap](roadmaps/web-development.md)
-- [Cloud Computing Roadmap](roadmaps/cloud-computing.md)
-
----
-
-## 9. Frequently Asked Questions
+## 6. Frequently Asked Questions
 
 <details>
 <summary><strong>Is the GitHub Student Developer Pack free?</strong></summary>
@@ -203,21 +192,13 @@ Open an issue using our <a href=".github/ISSUE_TEMPLATE/outdated-offer.md">Outda
 
 ---
 
-## 10. Contributing
+## 7. Contributing
 
 Contributions are welcome! Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) before opening an issue or pull request.
 
 ---
 
-## 11. Data Verification & Update Policy
-
-- Offers are tracked in [`data/offers.json`](data/offers.json) with `official_offer_url`, `source_url`, `status`, and `last_verified` fields.
-- Unconfirmed offers are marked `needs-verification`.
-- GitHub and partner websites remain the final authority on availability and terms.
-
----
-
-## 12. Official Resources
+## 8. Official Resources
 
 - [GitHub Student Developer Pack](https://github.com/settings/education/benefits)
 - [GitHub Education](https://education.github.com/)
@@ -226,7 +207,7 @@ Contributions are welcome! Please read [`CONTRIBUTING.md`](CONTRIBUTING.md) befo
 
 ---
 
-## 13. License
+## 9. License
 
 Licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
 
@@ -234,24 +215,6 @@ Maintained by [@chimataraghuram](https://github.com/chimataraghuram) and contrib
 
 ---
 
-## 14. Disclaimer
+## 10. Disclaimer
 
 This repository is an independent, community-maintained resource and is **not** affiliated with, sponsored by, or endorsed by GitHub, Inc. or any listed partner. All trademarks belong to their respective owners.
-
----
-
-## Table of Contents
-
-1. [What is the GitHub Student Developer Pack?](#1-what-is-the-github-student-developer-pack)
-2. [GitHub Student Developer Pack Active Benefits](#2-github-student-developer-pack-active-benefits)
-3. [Explore Benefits in Domain Categories](#3-explore-benefits-in-domain-categories)
-5. [Recently Added & Updated](#5-recently-added--updated)
-6. [How to Claim the Pack](#6-how-to-claim-the-pack)
-7. [Eligibility & Verification](#7-eligibility--verification)
-8. [Student Learning Roadmaps](#8-student-learning-roadmaps)
-9. [Frequently Asked Questions](#9-frequently-asked-questions)
-10. [Contributing](#10-contributing)
-11. [Data Verification & Update Policy](#11-data-verification--update-policy)
-12. [Official Resources](#12-official-resources)
-13. [License](#13-license)
-14. [Disclaimer](#14-disclaimer)
