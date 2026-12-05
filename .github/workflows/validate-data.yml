@@ -44,7 +44,11 @@ jobs:
               assert o['status'] in valid_statuses, f'Offer {o[\"partner\"]} has invalid status {o[\"status\"]}'
               assert o['official_offer_url'].startswith('https://'), f'Invalid URL for {o[\"partner\"]}'
               assert o['source_url'].startswith('https://'), f'Invalid source_url for {o[\"partner\"]}'
-              datetime.strptime(o['last_verified'], '%Y-%m-%d')
+              if o['last_verified'] is not None:
+                  datetime.strptime(o['last_verified'], '%Y-%m-%d')
 
           print(f'Validated {len(offers)} offers across {len(categories)} categories.')
           "
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
