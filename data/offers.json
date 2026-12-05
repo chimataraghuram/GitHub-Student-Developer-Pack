@@ -812,5 +812,105 @@
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
     "notes": ""
+  },
+  {
+    "partner": "GitHub Campus Experts",
+    "benefit": "Apply to become part of the program while you're a student",
+    "category": "education-learning",
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://education.github.com/experts",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-12-05"
+  },
+  {
+    "partner": "GitHub Codespaces",
+    "benefit": "Free Pro level access to Codespaces to use anywhere in your account",
+    "category": "developer-tools",
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://github.com/features/codespaces",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-12-05"
+  },
+  {
+    "partner": "GitHub Desktop",
+    "benefit": "Open Source by GitHub, free for everyone",
+    "category": "developer-tools",
+    "status": "active",
+    "duration": "Forever",
+    "official_offer_url": "https://desktop.github.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-12-05"
+  },
+  {
+    "partner": "GitHub Pages",
+    "benefit": "Get one site per GitHub account and organization, and unlimited project sites",
+    "category": "domains-websites",
+    "status": "active",
+    "duration": "Forever",
+    "official_offer_url": "https://pages.github.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-12-05"
+  },
+  {
+    "partner": "Microsoft 365",
+    "benefit": "Free or discounted access to productivity apps with AI built in, 1TB cloud storage, and advanced security",
+    "category": "design-productivity",
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://www.microsoft.com/en-us/education/products/office",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-12-05"
+  },
+  {
+    "partner": "Microsoft Azure (for ages 13-17)",
+    "benefit": "Free access to Azure App Services, Functions, Notification Hubs, MySQL, Application Insights, Azure DevOps",
+    "category": "cloud-hosting",
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://azure.microsoft.com/en-us/free/students/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-12-05"
+  },
+  {
+    "partner": "Microsoft Visual Studio Dev Essentials",
+    "benefit": "Visual Studio Community, Pluralsight training, 1 free year of Azure services with $200 credit for 1st month",
+    "category": "developer-tools",
+    "status": "active",
+    "duration": "1 year",
+    "official_offer_url": "https://visualstudio.microsoft.com/dev-essentials/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-12-05"
+  },
+  {
+    "partner": "Notion Template Collection",
+    "benefit": "Collection of templates for CS course dashboards, hackathons, and portfolios",
+    "category": "design-productivity",
+    "status": "active",
+    "duration": "While student",
+    "official_offer_url": "https://www.notion.so/templates",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-12-05"
+  },
+  {
+    "partner": "Octicons",
+    "benefit": "Using Figma designs to build the Octicons icon library",
+    "category": "design-productivity",
+    "status": "active",
+    "duration": "Forever",
+    "official_offer_url": "https://primer.style/foundations/icons",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-12-05"
+  },
+  {
+    "partner": "Visual Studio Code",
+    "benefit": "Coding packs to download everything you need to start coding in Java, Python, or .NET",
+    "category": "developer-tools",
+    "status": "active",
+    "duration": "Forever",
+    "official_offer_url": "https://code.visualstudio.com/",
+    "source_url": "https://education.github.com/pack",
+    "last_verified": "2026-12-05"
   }
 ]
