@@ -1,7 +1,10 @@
 import json
 import re
+import tempfile
 import unittest
 from pathlib import Path
+
+from scripts.sync_offers import sync_offers_json
 
 ROOT = Path(__file__).resolve().parent.parent
 VALID_CATEGORIES = {
@@ -26,7 +29,7 @@ class TestOffersAndSync(unittest.TestCase):
             self.assertNotIn(key, seen, f"Duplicate partner: {o['partner']}")
             seen.add(key)
             self.assertIn(o.get("category"), VALID_CATEGORIES, f"Invalid category for {o['partner']}")
-            self.assertTrue(o.get("official_offer_url", "").startswith("http"), f"Invalid URL for {o['partner']}")
+            self.assertTrue(o.get("official_offer_url", "").startswith("https://"), f"Invalid URL for {o['partner']}")
 
     def test_readme_counts_match_offers_json(self):
         data = json.loads((ROOT / "data" / "offers.json").read_text(encoding="utf-8"))
@@ -41,17 +44,37 @@ class TestOffersAndSync(unittest.TestCase):
         self.assertEqual(int(m.group(2)), active)
         self.assertEqual(int(m.group(3)), removed)
 
-    def test_incomplete_scrape_does_not_remove_offers(self):
-        # Simulate an incomplete scrape returning only 2 offers
-        partial_official = [
-            {"partner": "1Password", "benefit": "Get 1Password free for 2 years", "url": "https://1password.com"},
-            {"partner": "GitHub Pro", "benefit": "Free use of GitHub Pro", "url": "https://github.com"},
+    def test_sync_offers_json_safety_and_behavior(self):
+        sample = [
+            {"partner": "Alpha", "benefit": "Old benefit", "category": "developer-tools", "status": "active", "duration": "1 year", "official_offer_url": "https://alpha.example.com", "source_url": "https://education.github.com/pack", "last_verified": "2026-01-01", "notes": ""},
+            {"partner": "Beta", "benefit": "Beta benefit", "category": "developer-tools", "status": "active", "duration": "1 year", "official_offer_url": "https://beta.example.com", "source_url": "https://education.github.com/pack", "last_verified": "2026-01-01", "notes": ""},
+            {"partner": "Gamma", "benefit": "Gamma benefit", "category": "developer-tools", "status": "active", "duration": "1 year", "official_offer_url": "https://gamma.example.com", "source_url": "https://education.github.com/pack", "last_verified": "2026-01-01", "notes": ""},
+            {"partner": "OldTool", "benefit": "Removed", "category": "developer-tools", "status": "removed", "duration": "1 year", "official_offer_url": "https://old.example.com", "source_url": "https://education.github.com/pack", "last_verified": "2025-12-10", "notes": ""},
         ]
-        # Ensure sync_offers_json skips removal when < 80% of active offers are fetched
-        data = json.loads((ROOT / "data" / "offers.json").read_text(encoding="utf-8"))
-        offers = data if isinstance(data, list) else data.get("offers", [])
-        active_before = sum(1 for o in offers if o.get("status") == "active")
-        self.assertLess(len(partial_official), 0.8 * active_before)
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "offers.json"
+            p.write_text(json.dumps(sample), encoding="utf-8")
+
+            # 1. Incomplete scrape (1 of 3 active) should not mark Beta/Gamma as removed or needs-verification
+            offers, _ = sync_offers_json([{"partner": "Alpha", "benefit": "Old benefit", "url": "https://other.example.com"}], offers_path=p)
+            by_name = {o["partner"]: o for o in offers}
+            self.assertEqual(by_name["Beta"]["status"], "active")
+            self.assertEqual(by_name["Alpha"]["official_offer_url"], "https://alpha.example.com")
+            self.assertEqual(by_name["Alpha"]["last_verified"], "2026-01-01")
+            self.assertIn("last_checked", by_name["Alpha"])
+
+            # 2. Removed offer is not reactivated; new offer gets needs-verification
+            offers, _ = sync_offers_json([
+                {"partner": "Alpha", "benefit": "New benefit", "url": "https://alpha.example.com"},
+                {"partner": "Beta", "benefit": "Beta benefit", "url": "https://beta.example.com"},
+                {"partner": "Gamma", "benefit": "Gamma benefit", "url": "https://gamma.example.com"},
+                {"partner": "OldTool", "benefit": "Removed", "url": "https://old.example.com"},
+                {"partner": "NewTool", "benefit": "Brand new", "url": "https://new.example.com"},
+            ], offers_path=p)
+            by_name = {o["partner"]: o for o in offers}
+            self.assertEqual(by_name["OldTool"]["status"], "removed")
+            self.assertEqual(by_name["NewTool"]["status"], "needs-verification")
+            self.assertEqual(by_name["Alpha"]["last_verified"], "2026-01-01")
 
 
 if __name__ == "__main__":

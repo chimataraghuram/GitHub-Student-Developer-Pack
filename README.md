@@ -49,7 +49,7 @@ Because partner offers change over time, this repository keeps everything organi
 
 > **Most Popular:** [GitHub Copilot Student](https://github.com/features/copilot) · [JetBrains IDEs](https://www.jetbrains.com/community/education/) · [Microsoft Azure (\$100 Credit)](https://azure.microsoft.com/en-us/free/students/) · [Namecheap (.me Domain)](https://nc.me/) · [Notion Education](https://www.notion.so/students)
 
-**84** offers (**83** active, **1** removed) — synced daily from the official GitHub Student Developer Pack:
+**84** offers (**83** active, **1** removed) — automatically checked daily against the official GitHub Student Developer Pack. Offer details and availability may change; always confirm them with the official partner:
 
 | Partner | Benefit | Duration | Category | Status |
 | :---: | :--- | :--- | :--- | :--- |
