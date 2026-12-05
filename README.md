@@ -41,7 +41,7 @@
 
 The [GitHub Student Developer Pack](https://github.com/settings/education/benefits) is an official program by [GitHub Education](https://education.github.com/) that gives verified students free access to developer tools, cloud credits, domains, and learning platforms from industry partners.
 
-Because partner offers change over time, this repository organizes the Pack's benefits into a structured directory backed by [`data/offers.json`](data/offers.json), category pages in `benefits/`, and a transparent [`CHANGELOG.md`](CHANGELOG.md).
+Because partner offers change over time, this repository keeps everything organized in the [Active Benefits table](#2-github-student-developer-pack-active-benefits) and [Domain Categories & Learning Roadmaps](#3-explore-benefits-in-domain-categories--learning-roadmaps) below so students can easily find and claim every offer.
 
 ---
 
