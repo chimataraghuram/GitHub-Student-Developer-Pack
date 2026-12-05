@@ -196,7 +196,7 @@ def update_category_pages(offers: list[dict]) -> bool:
             benefit = o.get("benefit", "").replace("|", "\\|")
             duration = o.get("duration", "While student")
             status = o.get("status", "active")
-            verified = o.get("last_verified", date.today().isoformat())
+            verified = o.get("last_verified") or "Not verified"
             table.append(f"| [{name}]({url}) | {benefit} | {duration} | `{status}` | {verified} |")
 
         new_text = "\n".join(header + table) + "\n"
