@@ -209,49 +209,18 @@ Open an issue using our <a href=".github/ISSUE_TEMPLATE/outdated-offer.md">Outda
 
 ### Everyone Is Welcome!
 
-This project is built for students, and everyone is welcome to help make it better!
+This project helps students discover valuable developer opportunities, and everyone is welcome to contribute!
 
-The GitHub Student Developer Pack offers valuable tools, resources, and opportunities that can help students learn, build projects, and grow their skills. But keeping track of all these benefits, understanding them, and making them easier to discover shouldn't be a one-person effort.
+Whether you're a student, developer, or open-source beginner, you can help by:
 
-**That's where you come in!**
+- Adding new offers or updating existing ones.
+- Fixing incorrect information or broken links.
+- Improving documentation.
+- Sharing ideas and reporting issues.
 
-Whether you're a student, developer, educator, open-source enthusiast, or someone who simply wants to help the community, your contribution matters. You don't need to be an experienced developer or an open-source expert to get involved.
+Every small contribution makes this resource better for students. Let's build something useful together!
 
-### What Can You Contribute?
-
-There are many ways to make this project better:
-
-- **Add New Offers:** Help us discover newly added benefits and opportunities.
-- **Update Existing Offers:** Report changes to benefits, eligibility, duration, or availability.
-- **Fix Incorrect Information:** Help keep descriptions, links, and details accurate.
-- **Improve Documentation:** Make guides and explanations easier for students to understand.
-- **Share Ideas:** Suggest new features, improvements, and ways to make this resource more useful.
-- **Fix Issues:** Help resolve bugs, broken links, and other repository issues.
-- **Spread the Word:** Share this project with fellow students who could benefit from it.
-
-Even a small contribution, such as fixing a typo or reporting an outdated link, can help someone else.
-
-### New to Open Source?
-
-No problem! This project is beginner-friendly, and your first contribution is welcome here.
-
-If you're new to GitHub or open source, you can start with something simple:
-
-1. Explore the repository and find something that could be improved.
-2. Check the existing [Issues](https://github.com/chimataraghuram/GitHub-Student-Developer-Pack/issues) or suggest a new improvement.
-3. Read our [Contributing Guidelines](CONTRIBUTING.md).
-4. Make your changes and submit a Pull Request.
-5. Our community can review your contribution and help you along the way.
-
-### Let's Build Something Helpful Together
-
-This isn't just a list of student benefits. It's a community-driven effort to help students discover opportunities, access valuable resources, and make the most of their learning journey.
-
-Every contribution helps another student find something useful, discover a new tool, or take their next step in technology.
-
-**You don't have to make a big contribution to make a difference. Start small, share what you know, and help us make this resource better for everyone.**
-
-Thank you to everyone who contributes, shares feedback, reports issues, and supports this project. Your efforts help keep this resource useful for students everywhere.
+Read our [Contributing Guidelines](CONTRIBUTING.md) or check existing [Issues](https://github.com/chimataraghuram/GitHub-Student-Developer-Pack/issues) to get started.
 
 **Happy Contributing!**
 
