@@ -255,11 +255,17 @@ Read our [Contributing Guidelines](CONTRIBUTING.md) or check existing [Issues](h
 
 ## 7. License & Disclaimer
 
-Licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
+### License
+
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for full details. You are free to use, copy, modify, and share this resource for personal, educational, or community purposes with attribution.
 
 Maintained by [@chimataraghuram](https://github.com/chimataraghuram) and contributors.
 
-This repository is an independent, community-maintained resource and is **not** affiliated with, sponsored by, or endorsed by GitHub, Inc. or any listed partner. All trademarks belong to their respective owners.
+### Disclaimer
+
+- This repository is an **independent, community-maintained resource** and is **not** affiliated with, sponsored by, or endorsed by GitHub, Inc. or any listed partner.
+- All product names, logos, and trademarks belong to their respective owners.
+- Partner offers, eligibility rules, durations, and availability are governed solely by GitHub Education and each individual partner, and may change at any time. Always verify current terms on the official partner's website.
 
 ---
 
