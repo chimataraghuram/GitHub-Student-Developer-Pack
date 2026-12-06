@@ -20,5 +20,5 @@ Thank you for helping keep this community-maintained directory accurate, up-to-d
 ## Verification Standards
 
 - Every offer must include a `last_verified` date in `YYYY-MM-DD` format.
-- Unconfirmed changes should be marked with `"status": "Needs verification"`.
+- Unconfirmed changes should be marked with `"status": "needs-verification"`.
 - Never include referral links, affiliate links, or unofficial third-party mirrors.
