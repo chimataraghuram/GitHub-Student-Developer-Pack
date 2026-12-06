@@ -67,15 +67,13 @@ def sync_offers_json(official: list[dict], offers_path: Path = OFFERS_PATH) -> t
         key = item["partner"].lower()
         if key in by_name:
             entry = by_name[key]
-            if entry.get("last_checked") != today:
-                entry["last_checked"] = today
-                changed = True
             # Never auto-reactivate removed offers; only update benefit on active/needs-verification
             if entry.get("status") != "removed" and item["benefit"] and entry.get("benefit") != item["benefit"]:
                 entry["benefit"] = item["benefit"]
+                entry["last_checked"] = today
                 changed = True
             if item.get("url") and item["url"] != PACK_URL and entry.get("official_offer_url") != item["url"]:
-                print(f"Note: URL changed for {entry['partner']} ({entry.get('official_offer_url')} -> {item['url']}); review manually.")
+                print(f"::notice title=URL Changed::{entry['partner']}: {entry.get('official_offer_url')} -> {item['url']}")
         else:
             existing.append({
                 "partner": item["partner"],

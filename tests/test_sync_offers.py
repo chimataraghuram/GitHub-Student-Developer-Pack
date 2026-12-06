@@ -34,15 +34,17 @@ class TestOffersAndSync(unittest.TestCase):
     def test_readme_counts_match_offers_json(self):
         data = json.loads((ROOT / "data" / "offers.json").read_text(encoding="utf-8"))
         offers = data if isinstance(data, list) else data.get("offers", [])
-        active = sum(1 for o in offers if o.get("status") == "active")
-        removed = sum(1 for o in offers if o.get("status") == "removed")
-
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        m = re.search(r"\*\*(\d+)\*\* offers \(\*\*(\d+)\*\* active, \*\*(\d+)\*\* removed\)", readme)
-        self.assertIsNotNone(m, "Offer count summary not found in README.md")
-        self.assertEqual(int(m.group(1)), len(offers))
-        self.assertEqual(int(m.group(2)), active)
-        self.assertEqual(int(m.group(3)), removed)
+        total_m = re.search(r"\*\*(\d+)\*\* offers \(", readme)
+        self.assertIsNotNone(total_m, "Offer count summary not found in README.md")
+        self.assertEqual(int(total_m.group(1)), len(offers))
+
+        for status in ("active", "needs-verification", "paused", "expired", "removed"):
+            expected = sum(1 for o in offers if o.get("status") == status)
+            m = re.search(rf"\*\*(\d+)\*\* {re.escape(status)}", readme)
+            if expected > 0 or status in ("active", "removed"):
+                self.assertIsNotNone(m, f"Status '{status}' count missing in README.md")
+                self.assertEqual(int(m.group(1)), expected)
 
     def test_sync_offers_json_safety_and_behavior(self):
         sample = [
@@ -55,13 +57,13 @@ class TestOffersAndSync(unittest.TestCase):
             p = Path(tmp) / "offers.json"
             p.write_text(json.dumps(sample), encoding="utf-8")
 
-            # 1. Incomplete scrape (1 of 3 active) should not mark Beta/Gamma as removed or needs-verification
-            offers, _ = sync_offers_json([{"partner": "Alpha", "benefit": "Old benefit", "url": "https://other.example.com"}], offers_path=p)
+            # 1. Incomplete scrape (1 of 3 active) should not mark Beta/Gamma as removed or trigger a PR
+            offers, changed = sync_offers_json([{"partner": "Alpha", "benefit": "Old benefit", "url": "https://other.example.com"}], offers_path=p)
             by_name = {o["partner"]: o for o in offers}
+            self.assertFalse(changed)
             self.assertEqual(by_name["Beta"]["status"], "active")
             self.assertEqual(by_name["Alpha"]["official_offer_url"], "https://alpha.example.com")
             self.assertEqual(by_name["Alpha"]["last_verified"], "2026-01-01")
-            self.assertIn("last_checked", by_name["Alpha"])
 
             # 2. Removed offer is not reactivated; new offer gets needs-verification
             offers, _ = sync_offers_json([
