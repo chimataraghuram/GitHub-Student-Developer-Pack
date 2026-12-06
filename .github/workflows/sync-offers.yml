@@ -28,9 +28,16 @@ jobs:
         run: python scripts/sync_offers.py
 
       - name: Create Pull Request if changed
+        id: cpr
         uses: peter-evans/create-pull-request@v7
         with:
           commit-message: "chore: sync Student Developer Pack offers from official site"
           title: "chore: daily Student Developer Pack offers sync"
-          body: "Automated daily check against https://education.github.com/pack. Please review changes before merging."
+          body: "Automated daily check against https://education.github.com/pack. Auto-merges once CI validation passes."
           branch: "chore/daily-offers-sync"
+
+      - name: Enable auto-merge on PR
+        if: steps.cpr.outputs.pull-request-number != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh pr merge --auto --squash "${{ steps.cpr.outputs.pull-request-number }}"
