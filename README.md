@@ -179,9 +179,26 @@ Because partner offers change over time, this repository keeps everything organi
 
 ## 5. Eligibility, Verification & FAQ
 
-Eligibility requirements, accepted verification documents, and regional rules are set by GitHub Education and may change over time.
+### Eligibility Requirements
 
-Always refer to [GitHub Education's official documentation](https://docs.github.com/en/education) for current eligibility and verification requirements.
+To qualify for the GitHub Student Developer Pack, you generally need to:
+
+- Be currently enrolled in a degree- or diploma-granting course of study (high school, college, university, or equivalent).
+- Be at least 13 years old (some partner offers have higher age requirements, such as 18+).
+- Have a verifiable school-issued email address or official academic documentation.
+- Have a personal GitHub account with **Two-Factor Authentication (2FA)** enabled.
+
+### Accepted Academic Proof
+
+If your school doesn't provide an academic email—or if additional verification is requested—GitHub typically accepts clear photos of dated documents such as:
+
+- A current **student ID card** showing your name and enrollment/expiration date.
+- An official **enrollment verification letter** or **class schedule**.
+- A recent **tuition receipt** or **academic transcript**.
+
+> Eligibility rules, accepted documents, and regional restrictions are set by GitHub Education and may change over time. Always refer to [GitHub Education's official documentation](https://docs.github.com/en/education) for the latest requirements.
+
+### Frequently Asked Questions
 
 <details>
 <summary><strong>Is the GitHub Student Developer Pack free?</strong></summary>
@@ -196,6 +213,16 @@ No. Some partner offers have regional or age restrictions set by the partner's o
 <details>
 <summary><strong>Do benefits expire?</strong></summary>
 Yes. Most partner offers have a fixed duration or remain active only while you are a verified student.
+</details>
+
+<details>
+<summary><strong>What if my school is not listed or my application is rejected?</strong></summary>
+Double-check that your academic document clearly shows your full name, school name, and current dates, and that your GitHub profile name matches. If your school isn't listed, follow the prompts on the application page to submit your school's details.
+</details>
+
+<details>
+<summary><strong>Can I renew my student benefits?</strong></summary>
+Yes. Once your academic verification expires, you can re-apply with updated proof of enrollment as long as you are still a student.
 </details>
 
 <details>
