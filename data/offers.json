@@ -1,80 +1,87 @@
 [
   {
     "partner": "1Password",
-    "benefit": "Get 1Password free for 2 years including 1Password Developer Tools",
+    "benefit": "Whether you’re coding, cramming for an exam, or collaborating with classmates, 1Password keeps all of your important information safe and at your fingertips. Get started with the password manager that is designed to simplify and secure the software development process. Get 1Password free for 2 years, including 1Password Developer Tools",
     "category": "security-monitoring",
     "status": "active",
     "duration": "2 years",
     "official_offer_url": "https://1password.com/github-students",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Adafruit",
-    "benefit": "One year of Adafruit IO+ and discounts on selected hardware",
+    "benefit": "Adafruit is an open-source hardware and open-source educational electronics company based in NYC, USA. One year of Adafruit IO+ and discounts on selected hardware.",
     "category": "developer-tools",
     "status": "active",
     "duration": "1 year",
     "official_offer_url": "https://www.adafruit.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "AlgoExpert",
-    "benefit": "Free access to 20 coding interview questions + 10% discount on all products",
+    "benefit": "The ultimate resource to prepare for coding interviews. Everything you need, in one streamlined platform. Free access to 20 coding interview questions on AlgoExpert as well as a 10% discount on all AlgoExpert products.",
     "category": "education-learning",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://www.algoexpert.io/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Appfigures",
-    "benefit": "Free access to analytics tracking, alerts, and App Store Optimization tools",
+    "benefit": "App Store analytics, optimization, and intelligence. \"Free access to universal analytics and performance reports for one year.",
     "category": "security-monitoring",
     "status": "active",
     "duration": "1 year",
     "official_offer_url": "https://appfigures.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Appwrite",
-    "benefit": "Free access to Appwrite Education plan (2 projects, worth $40/month)",
+    "benefit": "Appwrite is an open-source, developer infrastructure platform for building web, mobile, and AI apps. It includes both a backend server and a fully integrated hosting solution for deploying static and server-side rendered frontends. Free access to Appwrite's Education plan (2 projects with equivalent resource limits as Appwrite Pro, worth $40/month) for six months.",
     "category": "databases-apis",
     "status": "active",
     "duration": "6 months",
     "official_offer_url": "https://appwrite.io/education",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Arduino",
-    "benefit": "Free Arduino Create Maker plan for 6 months + hardware discounts",
+    "benefit": "Empower scientists and artists of the future with creative STEM programs. Free Arduino Cloud for 6 months and discounts on selected hardware.",
     "category": "developer-tools",
     "status": "active",
     "duration": "6 months",
     "official_offer_url": "https://www.arduino.cc/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "AstraSecurity",
-    "benefit": "6 month access to website firewall & malware scanner",
+    "benefit": "Security suite for your website - firewall, malware scanner & managed bug bounty platform. 6 month access to website firewall & malware scanner",
     "category": "security-monitoring",
     "status": "active",
     "duration": "6 months",
     "official_offer_url": "https://www.getastra.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Blackfire.io",
@@ -89,47 +96,51 @@
   },
   {
     "partner": "Blockchair",
-    "benefit": "100,000 free requests",
+    "benefit": "Connect to the world of blockchains through Blockchair’s professional APIs — supports most major cryptocurrencies. 100,000 free requests.",
     "category": "databases-apis",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://blockchair.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Boot.dev",
-    "benefit": "3 months of free access to Boot.dev complete interactive membership",
+    "benefit": "The game-like learning platform for backend developers and devops engineers Master Python, Golang, TypeScript and more in our immersive programming curriculum. Learn Backend Development, DevOps, and Data Analysis with 3 months of free access to Boot.dev’s complete interactive membership.",
     "category": "education-learning",
     "status": "active",
     "duration": "3 months",
     "official_offer_url": "https://www.boot.dev/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Bootstrap Studio",
-    "benefit": "Free license for Bootstrap Studio while you are a student",
+    "benefit": "Bootstrap Studio is a powerful desktop app for creating responsive websites using the Bootstrap framework. A free license for Bootstrap Studio while you are a student.",
     "category": "design-productivity",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://bootstrapstudio.io/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "BrowserStack",
-    "benefit": "Free Automate Mobile Plan for 1 parallel and 1 user",
+    "benefit": "Test your web apps with BrowserStack's Real Device Cloud, which gives you instant access to 2000+ browsers and real iOS and Android devices. Free Automate Mobile Plan for 1 parallel and 1 user for 1 year.",
     "category": "developer-tools",
     "status": "active",
     "duration": "1 year",
     "official_offer_url": "https://www.browserstack.com/github-students",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Bump.sh",
@@ -144,179 +155,195 @@
   },
   {
     "partner": "Camber",
-    "benefit": "Free Camber Student plan: 40 compute hours, 50 GB storage, 50 agent messages/mo",
+    "benefit": "A coding agent for data and scientific work — write, run, and scale analysis against your own data in the cloud. Free Camber Student plan for as long as you're enrolled. Camber is a coding agent built for data and scientific work: connect Postgres, Trino, or S3, and have it write, debug, and run real analysis against your own data. Drive it from Cursor or Claude Code via the Camber MCP server, or from the browser. Long jobs keep running in the cloud after you close your laptop. Includes 40 compute hours, 50 GB storage, and 50 agent messages per month.",
     "category": "ai-machine-learning",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://cambercloud.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Carto",
-    "benefit": "Free account upgrades, increased DB storage, Location Data Services Credits",
+    "benefit": "An open and powerful platform for spatial data analysis, visualization, and application creation. Free account upgrades with increased database storage, real time data, Location Data Services Credits, and premium features for 2 years.",
     "category": "databases-apis",
     "status": "active",
     "duration": "2 years",
     "official_offer_url": "https://carto.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Clerk",
-    "benefit": "Free Pro plan while you are a student",
+    "benefit": "Clerk provides authentication, user management, billing, and much more. Flexible APIs and prebuilt components allow you to launch SaaS billing apps and B2B auth quickly and securely. Free Pro plan while you're a student.",
     "category": "security-monitoring",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://clerk.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Codecov",
-    "benefit": "Free access to Codecov on public and private repositories",
+    "benefit": "Codecov makes it easy to implement code coverage to develop healthier code Free access to Codecov on public and private repositories.",
     "category": "developer-tools",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://about.codecov.io/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Codedex",
-    "benefit": "1 month of Codedex Club premium membership for free",
+    "benefit": "Codédex is a brand new learn-to-code platform for Gen Z with courses in Python, HTML, CSS, JavaScript, React, Git & GitHub, Command Line, and more. Start your coding adventure today. Effective Nov. 1: Verified students receive 1 month of Codédex Club, a premium membership for free.",
     "category": "education-learning",
     "status": "active",
     "duration": "1 month",
     "official_offer_url": "https://www.codedex.io/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "CodeScene",
-    "benefit": "Free Student account to analyze private GitHub repositories",
+    "benefit": "Learn how to write healthier code, pinpoint and manage tech debt and other code quality issues. CodeScene gives you instant feedback on your code and recommendations based on the best coding practices and latest standards. Integrate CodeScene into your pull requests to get automated code reviews, set quality gates and only merge quality code. 25+ programming languages are supported. A free Student account to analyze private GitHub repositories.",
     "category": "developer-tools",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://codescene.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "ConfigCat",
-    "benefit": "1000 feature flags, unlimited users for free",
+    "benefit": "Learn feature flags with the industry leading feature flag service. 1000 feature flags, ∞ users for free.",
     "category": "developer-tools",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://configcat.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Dashlane",
-    "benefit": "Dashlane Premium free for 6 months",
+    "benefit": "Cloud-based password manager. Dashlane Premium free for 6 months.",
     "category": "security-monitoring",
     "status": "active",
     "duration": "6 months",
     "official_offer_url": "https://www.dashlane.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "DataCamp",
-    "benefit": "Free 3-month individual subscription for students",
+    "benefit": "DataCamp helps companies and individuals make better use of data. Our users build data fluency while learning from the world’s top data scientists. DataCamp has partnered with GitHub Education to offer three months of free access when you sign up for a DataCamp subscription with your GitHub student account.",
     "category": "education-learning",
     "status": "active",
     "duration": "3 months",
     "official_offer_url": "https://www.datacamp.com/github-students",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "DataDog",
-    "benefit": "Pro Account, including 10 servers, free for 2 years",
+    "benefit": "Cloud-based infrastructure monitoring. Pro Account, including 10 servers. Free for 2 years.",
     "category": "security-monitoring",
     "status": "active",
     "duration": "2 years",
     "official_offer_url": "https://www.datadoghq.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Deepnote",
-    "benefit": "Free Deepnote Team plan: unlimited members & projects, 5GB RAM, 2vCPU",
+    "benefit": "Deepnote is a new kind of data notebook built for collaboration - Jupyter compatible, works magically in the cloud, and sharing is as easy as sending a link. Our offer includes free use of the Deepnote Team plan while you are a student. The Deepnote Team Plan includes: Unlimited team members & projects, 30-day version history, unlimited basic machines with up to 5GB RAM and 2vCPU, premium integrations (Snowflake, SQL Server, BigQuery, Redshift, and more), and 30-day revision history.",
     "category": "ai-machine-learning",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://deepnote.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "DeepScan",
-    "benefit": "Free 6-month trial while you are a student",
+    "benefit": "DeepScan is a platform for building better and more reliable JavaScript apps. Free 6-month trial while you are a student.",
     "category": "developer-tools",
     "status": "active",
     "duration": "6 months",
     "official_offer_url": "https://deepscan.io/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "DevCycle",
-    "benefit": "1 Free Year on Starter Plan to Verified Students",
+    "benefit": "DevCycle is a Feature Flag Management platform built for developers. 1 Free Year on our Starter Plan to Verified Students. Includes unlimited seats, unlimited feature flags, and unlimited usage.",
     "category": "developer-tools",
     "status": "active",
     "duration": "1 year",
     "official_offer_url": "https://devcycle.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Doppler",
-    "benefit": "Free Doppler subscription while an active student",
+    "benefit": "A different way to manage secrets. From local development to production, we work on every stack, scaling with you as your team and products grow. Free Doppler Team subscription while the user is an active student.",
     "category": "security-monitoring",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://www.doppler.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Educative",
-    "benefit": "6 free months of 60+ courses covering Web Dev, Python, Java, ML",
+    "benefit": "Discover the best learning environment to learn and retain concepts effortlessly. Experience instant coding with browser-based Playgrounds, engage with interactive hands-on labs, and follow guided tutorials for seamless mastery. Dive into 6 months of free access to over 70 practical courses, covering hot topics like Web Development, Python, Java, and Machine Learning. Plus, students enjoy an awesome 30% discount on any subscription they pick!",
     "category": "education-learning",
     "status": "active",
     "duration": "6 months",
     "official_offer_url": "https://www.educative.io/github-students",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "FrontendMasters",
-    "benefit": "Free 6-months access to all courses and workshops",
+    "benefit": "Advance your skills with in-depth JavaScript, Node.js & front-end engineering courses. Free 6-months access to all courses and workshops.",
     "category": "education-learning",
     "status": "active",
     "duration": "6 months",
     "official_offer_url": "https://frontendmasters.com/welcome/github-student-developers/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "GitHub Copilot Student",
@@ -342,36 +369,39 @@
   },
   {
     "partner": "GitKraken",
-    "benefit": "6 months free of GitKraken Student plan + 80% off remaining months",
+    "benefit": "GitKraken Desktop is the most popular Git client for Windows, Mac & Linux, offering both a GUI and terminal interface. Deep integration with GitHub repos and issues enable interactive pull request management and issue management directly in the client. The GitKraken Student Plan: Free for 6 months and then up to 80% off the Pro price as long as you’re a student.",
     "category": "developer-tools",
     "status": "active",
     "duration": "6 months + discount",
     "official_offer_url": "https://www.gitkraken.com/github-student-developer-pack-bundle",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "GitLens",
-    "benefit": "GitLens+ Pro features included with GitKraken Student Pack",
+    "benefit": "GitLens is the #1 Git extension for VS Code; enriching your IDE with Git visualizations such as inline blame annotations, the Commit Graph, and the innovative Launchpad. GitLens provides auto-linking and rich hover information for GitHub pull requests and issues. The GitKraken Student plan: free for 6 months and then up to 80% off the Pro price as long as you’re a student.",
     "category": "developer-tools",
     "status": "active",
     "duration": "6 months + discount",
     "official_offer_url": "https://www.gitkraken.com/gitlens",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "GoRails",
-    "benefit": "Free access to all videos and lessons for 12 months",
+    "benefit": "Tutorials for web developers learning Ruby, Rails, Javascript, Turbolinks, Stimulus.js, Vue.js, and more. Free access to all videos and lessons for 12 months.",
     "category": "education-learning",
     "status": "active",
     "duration": "12 months",
     "official_offer_url": "https://gorails.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Haze Over",
@@ -386,58 +416,63 @@
   },
   {
     "partner": "Heroku",
-    "benefit": "Credit of $13 USD per month for 24 months",
+    "benefit": "A flexible, easy-to-use platform to deploy, run, and manage your apps. Enjoy a credit of $13 USD per month for 24 months.",
     "category": "cloud-hosting",
     "status": "active",
     "duration": "24 months",
     "official_offer_url": "https://www.heroku.com/github-students",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Honeybadger",
-    "benefit": "Free Small account for 1 year",
+    "benefit": "The web developer's secret weapon: exception, uptime, and cron monitoring that's so awesome, you'll wish your site had more errors. Free Small account for 1 year.",
     "category": "security-monitoring",
     "status": "active",
     "duration": "1 year",
     "official_offer_url": "https://www.honeybadger.io/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Icons8",
-    "benefit": "3-month All Access subscription with icons, photos, illustrations, music",
+    "benefit": "Icons8 provides design resources: icons, UI illustrations, photos and software to class up your projects. Free 3-month subscription that includes: icons, photos, illustrations, and music.",
     "category": "design-productivity",
     "status": "active",
     "duration": "3 months",
     "official_offer_url": "https://icons8.com/github-students",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "IconScout",
-    "benefit": "Download 60 premium icons per month for 1 year",
+    "benefit": "IconScout is a design resources marketplace with over 4.9 million icons, illustrations, 3D assets, and Lottie animations. Free access to 60 premium icons from selected contributors every month for 1 year.",
     "category": "design-productivity",
     "status": "active",
     "duration": "1 year",
     "official_offer_url": "https://iconscout.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Imgbot",
-    "benefit": "Free image optimization for all public and private projects",
+    "benefit": "Imgbot is a GitHub App that automatically optimizes your images. Free image optimization for all your public and private projects while you are a student.",
     "category": "developer-tools",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://imgbot.net/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Interview Cake",
@@ -452,190 +487,207 @@
   },
   {
     "partner": "JetBrains",
-    "benefit": "Free subscription for students, renewed annually",
+    "benefit": "Professional desktop IDEs: IntelliJ IDEA, PyCharm, and more. A free subscription for students, to be renewed annually.",
     "category": "developer-tools",
     "status": "active",
     "duration": "12 months (renewable)",
     "official_offer_url": "https://www.jetbrains.com/community/education/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "LambdaTest",
-    "benefit": "Free LambdaTest Live Plan for one year",
+    "benefit": "Perform automated and live interactive cross browser testing on 2000+ real browsers and operating systems online. Free LambdaTest Live Plan for one year.",
     "category": "developer-tools",
     "status": "active",
     "duration": "1 year",
     "official_offer_url": "https://www.lambdatest.com/github-students",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "LocalStack",
-    "benefit": "Free license to LocalStack AWS emulator in cloud environment",
+    "benefit": "LocalStack emulates AWS services right on your laptop, so you can build and test cloud applications without connecting to the AWS cloud. Free license to LocalStack’s most powerful AWS emulator in a ready-to-use cloud environment",
     "category": "cloud-hosting",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://localstack.cloud/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Microsoft Azure",
-    "benefit": "Free access to 25+ Azure cloud services + $100 Azure credit (18+)",
+    "benefit": "Access to Microsoft Azure cloud services and learning resources – no credit card required Free access to 25+ Microsoft Azure cloud services plus $100 in Azure credit. For students aged 18+.",
     "category": "cloud-hosting",
     "status": "active",
     "duration": "12 months",
     "official_offer_url": "https://azure.microsoft.com/en-us/free/students/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "MongoDB",
-    "benefit": "$50 in MongoDB Atlas Credits + Compass + University certification ($150)",
+    "benefit": "A general purpose, document-based, distributed database built for modern application developers and for the cloud era. $50 in MongoDB Atlas Credits, plus access to MongoDB Compass and MongoDB University including free certification valued at $150.",
     "category": "databases-apis",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://www.mongodb.com/students",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Name.com",
-    "benefit": "1 free year domain registration + 1 free year Advanced Security (SSL)",
+    "benefit": "Domains, Google Workspace, Titan, Wix, WordPress Hosting, and more. Build your project on a select free domain with over 25 domain extensions like .live, .studio, .software, .app, and .dev. Be sure your Name.com account includes a unique address, otherwise the system may assume your request is a duplicate.",
     "category": "domains-websites",
     "status": "active",
     "duration": "1 year",
     "official_offer_url": "https://www.name.com/partner/github-students",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Namecheap",
-    "benefit": "1 year domain name registration on .me TLD + 1 SSL certificate free",
+    "benefit": "Affordable registration, hosting, and domain management 1 year domain name registration on the .me TLD. 1 SSL certificate free for 1 year.",
     "category": "domains-websites",
     "status": "active",
     "duration": "1 year",
     "official_offer_url": "https://nc.me/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "New Relic",
-    "benefit": "Free New Relic while you are a student ($300/month value)",
+    "benefit": "New Relic is an observability platform that helps fully understand how to improve your software. Free New Relic while you are a student. ($300/month value)",
     "category": "security-monitoring",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://newrelic.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Notion",
-    "benefit": "Notion Education plan with additional AI responses",
+    "benefit": "Notion is a single space where you can think, write, and plan. Capture thoughts, manage projects, or even run an entire company — and do it exactly the way you want. Everything in the Notion Education plan with additional AI responses. Notion Education plan offers everything in our Plus plan + increased sharing & collaboration capabilities and longer page history.",
     "category": "design-productivity",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://www.notion.so/students",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Pageclip",
-    "benefit": "Free basic plan while you are a student",
+    "benefit": "A server for your static websites and HTML forms. Free basic plan while you are a student.",
     "category": "domains-websites",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://pageclip.co/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "POEditor",
-    "benefit": "Plus Plan for free for one year",
+    "benefit": "POEditor is a highly scalable localization management platform for teams. Plus Plan for free for one year.",
     "category": "design-productivity",
     "status": "active",
     "duration": "1 year",
     "official_offer_url": "https://poeditor.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Polypane",
-    "benefit": "Polypane free for 1 year",
+    "benefit": "A powerful browser and developer tool that lets developers and designers make better websites and web apps in less time. You'll get free use of Polypane's individual plan for 1 year.",
     "category": "developer-tools",
     "status": "active",
     "duration": "1 year",
     "official_offer_url": "https://polypane.app/github-students/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Pomodone",
-    "benefit": "PomoDone Lite plan free for 2 years",
+    "benefit": "With PomoDone, hack and track your time and boost your productivity by applying Pomodoro technique to your workflow -- eliminate distraction, sharpen focus and prevent burnout. PomoDone Lite plan free for 2-years.",
     "category": "design-productivity",
     "status": "active",
     "duration": "2 years",
     "official_offer_url": "https://pomodoneapp.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "PopSQL",
-    "benefit": "Free Premium subscription for PopSQL while a student",
+    "benefit": "Modern, collaborative SQL editor for your team — write queries, visualize data, and share your results. Free Premium subscription for PopSQL while you're a student.",
     "category": "databases-apis",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://popsql.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Requestly",
-    "benefit": "Requestly Professional plan (worth $270) free for one year",
+    "benefit": "Requestly is an open-source tool for developers to intercept, modify, and mock HTTP requests and responses to build, test, and manage APIs Requestly Professional plan (worth $270) free for one year.",
     "category": "developer-tools",
     "status": "active",
     "duration": "1 year",
     "official_offer_url": "https://requestly.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Scrimba",
-    "benefit": "1 month of free access to entirety of catalogue (40+ courses)",
+    "benefit": "Scrimba is an interactive learning platform for frontend developers. Level up your coding skills with interactive courses, projects, and challenges. Learn JavaScript, CSS, React, Python, and more. Enjoy 1 month of free access to Full access to Scrimba’s Pro courses, projects, and coding challenges, which includes 40+ courses.",
     "category": "education-learning",
     "status": "active",
     "duration": "1 month",
     "official_offer_url": "https://scrimba.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Sentry",
-    "benefit": "50K errors, 100K transactions, 1GB attachments, 500 replays (1 yr renewable)",
+    "benefit": "Track errors in every language, framework, and library. Students enjoy: 50K errors, 100K transactions, 1GB attachments, 500 replays, Team features, 1 yr limit (can renew), Disabled On-demand",
     "category": "security-monitoring",
     "status": "active",
     "duration": "1 year (renewable)",
     "official_offer_url": "https://sentry.io/for/education/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Simple Analytics",
@@ -650,36 +702,39 @@
   },
   {
     "partner": "Sqlgate",
-    "benefit": "Access to most Standard Subscription features for 1 year",
+    "benefit": "Simple but powerful IDE for multiple SQL databases. Access to most Standard Subscription features for 1 year.",
     "category": "databases-apis",
     "status": "active",
     "duration": "1 year",
     "official_offer_url": "https://www.sqlgate.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Stripe",
-    "benefit": "Waived transaction fees on first $1000 in revenue processed",
+    "benefit": "Build web and mobile applications to accept payments, send payouts, and manage your business online with Stripe. Get $25 in Stripe credits to offset fees on products including Stripe Payments, Billing, and more.",
     "category": "databases-apis",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://stripe.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "SymfonyCasts",
-    "benefit": "Free 3-month subscription for students",
+    "benefit": "Master Symfony and PHP with video tutorials and code challenges. Free 3-month subscription for students.",
     "category": "education-learning",
     "status": "active",
     "duration": "3 months",
     "official_offer_url": "https://symfonycasts.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Tech Domains",
@@ -694,14 +749,15 @@
   },
   {
     "partner": "Termius",
-    "benefit": "Free access to Premium plan while you are a student",
+    "benefit": "SSH client that works on desktop and mobile. Termius securely syncs data across all your devices. Free access to all Termius Pro and Termius Team features, while you're a student.",
     "category": "developer-tools",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://termius.com/education",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Testmail.app",
@@ -716,69 +772,75 @@
   },
   {
     "partner": "Themeisle",
-    "benefit": "Free year of Neve Agency WordPress theme exclusively for students",
+    "benefit": "Neve’s mobile-first approach, compatibility with AMP and popular page-builders makes website building accessible for everyone. Free year of Neve Agency WordPress theme exclusively for students.",
     "category": "domains-websites",
     "status": "active",
     "duration": "1 year",
     "official_offer_url": "https://themeisle.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "ToDiagram",
-    "benefit": "ToDiagram Pro Plan (full editor, no data limits, 10 cloud docs)",
+    "benefit": "ToDiagram is a browser-based interactive data editor that turns any JSON, YAML, CSV and XML into editable diagrams with fully customizable formats, allowing you to define nodes and edges for any diagram. ToDiagram Pro Plan including full editor access, no data limits, and up to 10 documents stored in the cloud. This offer does not include AI-assistant functionality.",
     "category": "design-productivity",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://todiagram.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Tower",
-    "benefit": "6 months of Tower Pro free, then 70% off while enrolled (up to 4 years)",
+    "benefit": "The Git client that brings all of Git and GitHub's power to the desktop, for Mac and Windows. 6 months of Tower Pro free, then 70% off while enrolled, for up to 4 years.",
     "category": "developer-tools",
     "status": "active",
     "duration": "6 months + discount",
     "official_offer_url": "https://www.git-tower.com/students/github",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Travis CI",
-    "benefit": "Private builds for free while you are a student",
+    "benefit": "Continuous integration platform for open source and private projects Private builds for free while you're a student.",
     "category": "developer-tools",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://www.travis-ci.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Vaadin",
-    "benefit": "Free Pro subscription license to access commercial components and tools",
+    "benefit": "Best open source Java framework for building Progressive Web Applications. Free Pro subscription license to access the commercial components and tools.",
     "category": "developer-tools",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://vaadin.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Visme",
-    "benefit": "3 free months access to Visme Starter plan",
+    "benefit": "The all-in-one platform for creating engaging and interactive presentations, visual documents, data visualizations, short videos and other branded content you can be proud of. Get 3 free months free access to Visme's Starter plan.",
     "category": "design-productivity",
     "status": "active",
     "duration": "3 months",
     "official_offer_url": "https://www.visme.co/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Working Copy",
@@ -793,134 +855,254 @@
   },
   {
     "partner": "Xojo",
-    "benefit": "Xojo Desktop license free while you are a student",
+    "benefit": "A cross-platform development tool for making native apps for Desktop, Mobile, Web and Raspberry Pi. Xojo Pro license free while you are a student.",
     "category": "developer-tools",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://www.xojo.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Zyte",
-    "benefit": "1 Free Forever Scrapy Cloud Unit (unlimited team/projects/requests)",
+    "benefit": "Zyte's Scrapy Cloud is a battle-tested cloud platform for running web crawlers. Manage and automate your web spiders at scale. 1 Free Forever Scrapy Cloud Unit - unlimited team members, projects or requests. Unlimited crawl time and 120 day data retention.",
     "category": "databases-apis",
     "status": "active",
     "duration": "Forever",
     "official_offer_url": "https://www.zyte.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-11-28",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "GitHub Campus Experts",
-    "benefit": "Apply to become part of the program while you're a student",
+    "benefit": "GitHub Campus Experts are students who build technical communities on campus, with training and support from GitHub. Apply to become part of the program while you’re a student.",
     "category": "education-learning",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://education.github.com/experts",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-12-05",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "GitHub Codespaces",
-    "benefit": "Free Pro level access to Codespaces to use anywhere in your account",
+    "benefit": "Create a codespace to start developing in a secure, configurable, and dedicated development environment that works how and where you want it to. Free Pro level access to Codespaces to use anywhere in your account.",
     "category": "developer-tools",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://github.com/features/codespaces",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-12-05",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "GitHub Desktop",
-    "benefit": "Open Source by GitHub, free for everyone",
+    "benefit": "Reduces frustration and makes Git and GitHub workflows more approachable. Open Source by GitHub, free for everyone.",
     "category": "developer-tools",
     "status": "active",
     "duration": "Forever",
     "official_offer_url": "https://desktop.github.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-12-05",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "GitHub Pages",
-    "benefit": "Get one site per GitHub account and organization, and unlimited project sites",
+    "benefit": "Websites for you and your projects. Hosted directly from your GitHub repository. Just edit, push, and your changes are live. Get one site per GitHub account and organization, and unlimited project sites.",
     "category": "domains-websites",
     "status": "active",
     "duration": "Forever",
     "official_offer_url": "https://pages.github.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-12-05",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Microsoft 365",
-    "benefit": "Free or discounted access to productivity apps with AI built in, 1TB cloud storage, and advanced security",
+    "benefit": "Microsoft 365 brings Copilot, your AI assistant, into familiar apps, like Word, Excel, and PowerPoint, to help you learn faster, study smarter, and turn ideas into polished work—from class notes and group projects to resumes and job applications. Students can now get free or discounted access to our powerful productivity apps with AI built in, 1TB of cloud Storage, and and advanced security for your data and devices.  Sign up today to unlock all your benefits.",
     "category": "design-productivity",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://www.microsoft.com/en-us/education/products/office",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-12-05",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Microsoft Azure (for ages 13-17)",
-    "benefit": "Free access to Azure App Services, Functions, Notification Hubs, MySQL, Application Insights, Azure DevOps",
+    "benefit": "Access to Microsoft Azure cloud services and learning resources for students aged 13-17 – no credit card required For students age 13-17. Free access to Azure App Services, Azure Functions, Notification Hubs, MySQL database from MySQL in-app, Application Insights, Azure DevOps.",
     "category": "cloud-hosting",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://azure.microsoft.com/en-us/free/students/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-12-05",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Microsoft Visual Studio Dev Essentials",
-    "benefit": "Visual Studio Community, Pluralsight training, 1 free year of Azure services with $200 credit for 1st month",
+    "benefit": "Free developer tools, cloud services and training from Microsoft. Visual Studio Community, Visual Studio Community for Mac, access to Pluralsight training, 1 free year of Azure services with $200 credit for the 1st month and more.",
     "category": "developer-tools",
     "status": "active",
     "duration": "1 year",
     "official_offer_url": "https://visualstudio.microsoft.com/dev-essentials/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-12-05",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Notion Template Collection",
-    "benefit": "Collection of templates for CS course dashboards, hackathons, and portfolios",
+    "benefit": "Notion and Github for Education are partnering together to bring the next generation of software to students around the world. From setting up your CS course dashboard to running your hackathons to building your portfolios — this collection of templates has got you covered, in the classroom and beyond.",
     "category": "design-productivity",
     "status": "active",
     "duration": "While student",
     "official_offer_url": "https://www.notion.so/templates",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-12-05",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Octicons",
-    "benefit": "Using Figma designs to build the Octicons icon library",
+    "benefit": "Octicons is an open source library created specifically for GitHub's UI. Using Figma designs to build the Octicons icon library",
     "category": "design-productivity",
     "status": "active",
     "duration": "Forever",
     "official_offer_url": "https://primer.style/foundations/icons",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-12-05",
-    "notes": ""
+    "notes": "",
+    "last_checked": "2026-12-06"
   },
   {
     "partner": "Visual Studio Code",
-    "benefit": "Coding packs to download everything you need to start coding in Java, Python, or .NET",
+    "benefit": "Microsoft's goal is to empower all students with the best resources and tools as they learn to code. These coding packs help you download everything you need to start coding in Java, Python, or .NET.",
     "category": "developer-tools",
     "status": "active",
     "duration": "Forever",
     "official_offer_url": "https://code.visualstudio.com/",
     "source_url": "https://education.github.com/pack",
     "last_verified": "2026-12-05",
+    "notes": "",
+    "last_checked": "2026-12-06"
+  },
+  {
+    "partner": ".TECH",
+    "benefit": "A powerful domain extension to convey that you belong to the technology industry. One standard .TECH domain free for 1 year.",
+    "category": "developer-tools",
+    "status": "needs-verification",
+    "duration": "While student",
+    "official_offer_url": "https://education.github.com/pack",
+    "source_url": "https://education.github.com/pack",
+    "last_checked": "2026-12-06",
+    "last_verified": null,
+    "notes": ""
+  },
+  {
+    "partner": "GitHub",
+    "benefit": "Powerful collaboration, code review, and code management Free GitHub Pro while you are a student.",
+    "category": "developer-tools",
+    "status": "needs-verification",
+    "duration": "While student",
+    "official_offer_url": "https://github.com/contact",
+    "source_url": "https://education.github.com/pack",
+    "last_checked": "2026-12-06",
+    "last_verified": null,
+    "notes": ""
+  },
+  {
+    "partner": "GitHub Copilot",
+    "benefit": "Use GitHub Copilot Student to get autocomplete-style suggestions from an AI pair programmer as you code. GitHub Copilot Student is available to verified students. The plan includes unlimited code completions and an allowance of GitHub AI Credits, plus limited chat and agent usage with models available through auto model selection only.",
+    "category": "developer-tools",
+    "status": "needs-verification",
+    "duration": "While student",
+    "official_offer_url": "https://github.com/orgs/community/discussions/categories/github-education",
+    "source_url": "https://education.github.com/pack",
+    "last_checked": "2026-12-06",
+    "last_verified": null,
+    "notes": ""
+  },
+  {
+    "partner": "Testmail",
+    "benefit": "Get unlimited email addresses and mailboxes for automating email tests with our powerful APIs. Free Essential plan while you're a student.",
+    "category": "developer-tools",
+    "status": "needs-verification",
+    "duration": "While student",
+    "official_offer_url": "https://education.github.com/pack",
+    "source_url": "https://education.github.com/pack",
+    "last_checked": "2026-12-06",
+    "last_verified": null,
+    "notes": ""
+  },
+  {
+    "partner": "HazeOver",
+    "benefit": "Get focused while working on your projects or studying with HazeOver for Mac. Free app license, including minor updates.",
+    "category": "developer-tools",
+    "status": "needs-verification",
+    "duration": "While student",
+    "official_offer_url": "https://hazeover.com/contact.html",
+    "source_url": "https://education.github.com/pack",
+    "last_checked": "2026-12-06",
+    "last_verified": null,
+    "notes": ""
+  },
+  {
+    "partner": "Blackfire",
+    "benefit": "Code performance measurement tool. Find & fix bottlenecks. Free Developer subscription for students.",
+    "category": "developer-tools",
+    "status": "needs-verification",
+    "duration": "While student",
+    "official_offer_url": "https://education.github.com/pack",
+    "source_url": "https://education.github.com/pack",
+    "last_checked": "2026-12-06",
+    "last_verified": null,
+    "notes": ""
+  },
+  {
+    "partner": "InterviewCake",
+    "benefit": "Interview Cake makes coding interviews a piece of cake with practice questions, data structures and algorithms reference pages, cheat sheets, and more. Access to the full coding interview prep course for 1 week.",
+    "category": "developer-tools",
+    "status": "needs-verification",
+    "duration": "While student",
+    "official_offer_url": "https://education.github.com/pack",
+    "source_url": "https://education.github.com/pack",
+    "last_checked": "2026-12-06",
+    "last_verified": null,
+    "notes": ""
+  },
+  {
+    "partner": "WorkingCopy",
+    "benefit": "Powerful Git client for iPhone & iPad. All Pro features for free while you are a student.",
+    "category": "developer-tools",
+    "status": "needs-verification",
+    "duration": "While student",
+    "official_offer_url": "https://education.github.com/pack",
+    "source_url": "https://education.github.com/pack",
+    "last_checked": "2026-12-06",
+    "last_verified": null,
+    "notes": ""
+  },
+  {
+    "partner": "SimpleAnalytics",
+    "benefit": "Privacy-friendly analytics with a simple interface and API. Starter plan free for one year, including 100k page views per month.",
+    "category": "developer-tools",
+    "status": "needs-verification",
+    "duration": "While student",
+    "official_offer_url": "https://simpleanalytics.com/contact",
+    "source_url": "https://education.github.com/pack",
+    "last_checked": "2026-12-06",
+    "last_verified": null,
     "notes": ""
   }
 ]
