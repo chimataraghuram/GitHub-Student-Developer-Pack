@@ -22,7 +22,7 @@ def fetch_official_offers() -> list[dict]:
     offers = []
     seen = set()
 
-    for card in soup.select("[data-testid='offer-card'], .pack-offer-card, article"):
+    for card in soup.select("[data-testid='offer-card'], .pack-offer-card"):
         title_el = card.select_one("h3, h4, .h4, .f4")
         if not title_el:
             continue
