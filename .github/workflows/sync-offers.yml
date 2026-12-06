@@ -38,6 +38,7 @@ jobs:
 
       - name: Enable auto-merge on PR
         if: steps.cpr.outputs.pull-request-number != ''
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh pr merge --auto --squash "${{ steps.cpr.outputs.pull-request-number }}"
