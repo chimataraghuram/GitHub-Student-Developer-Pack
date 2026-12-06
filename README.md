@@ -249,6 +249,12 @@ Every small contribution makes this resource better for students. Let's build so
 
 Read our [Contributing Guidelines](CONTRIBUTING.md) or check existing [Issues](https://github.com/chimataraghuram/GitHub-Student-Developer-Pack/issues) to get started.
 
+### Contributors
+
+<a href="https://github.com/chimataraghuram/GitHub-Student-Developer-Pack/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=chimataraghuram/GitHub-Student-Developer-Pack" alt="Contributors" />
+</a>
+
 **Happy Contributing!**
 
 ---
