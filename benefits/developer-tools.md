@@ -4,32 +4,40 @@
 
 | Partner | Benefit | Duration | Status | Last Verified |
 | :--- | :--- | :--- | :--- | :--- |
-| [Adafruit](https://www.adafruit.com/) | One year of Adafruit IO+ and discounts on selected hardware | 1 year | `active` | 2026-11-28 |
-| [Arduino](https://www.arduino.cc/) | Free Arduino Create Maker plan for 6 months + hardware discounts | 6 months | `active` | 2026-11-28 |
-| [BrowserStack](https://www.browserstack.com/github-students) | Free Automate Mobile Plan for 1 parallel and 1 user | 1 year | `active` | 2026-11-28 |
-| [Codecov](https://about.codecov.io/) | Free access to Codecov on public and private repositories | While student | `active` | 2026-11-28 |
-| [CodeScene](https://codescene.com/) | Free Student account to analyze private GitHub repositories | While student | `active` | 2026-11-28 |
-| [ConfigCat](https://configcat.com/) | 1000 feature flags, unlimited users for free | While student | `active` | 2026-11-28 |
-| [DeepScan](https://deepscan.io/) | Free 6-month trial while you are a student | 6 months | `active` | 2026-11-28 |
-| [DevCycle](https://devcycle.com/) | 1 Free Year on Starter Plan to Verified Students | 1 year | `active` | 2026-11-28 |
+| [Adafruit](https://www.adafruit.com/) | Adafruit is an open-source hardware and open-source educational electronics company based in NYC, USA. One year of Adafruit IO+ and discounts on selected hardware. | 1 year | `active` | 2026-11-28 |
+| [Arduino](https://www.arduino.cc/) | Empower scientists and artists of the future with creative STEM programs. Free Arduino Cloud for 6 months and discounts on selected hardware. | 6 months | `active` | 2026-11-28 |
+| [BrowserStack](https://www.browserstack.com/github-students) | Test your web apps with BrowserStack's Real Device Cloud, which gives you instant access to 2000+ browsers and real iOS and Android devices. Free Automate Mobile Plan for 1 parallel and 1 user for 1 year. | 1 year | `active` | 2026-11-28 |
+| [Codecov](https://about.codecov.io/) | Codecov makes it easy to implement code coverage to develop healthier code Free access to Codecov on public and private repositories. | While student | `active` | 2026-11-28 |
+| [CodeScene](https://codescene.com/) | Learn how to write healthier code, pinpoint and manage tech debt and other code quality issues. CodeScene gives you instant feedback on your code and recommendations based on the best coding practices and latest standards. Integrate CodeScene into your pull requests to get automated code reviews, set quality gates and only merge quality code. 25+ programming languages are supported. A free Student account to analyze private GitHub repositories. | While student | `active` | 2026-11-28 |
+| [ConfigCat](https://configcat.com/) | Learn feature flags with the industry leading feature flag service. 1000 feature flags, ∞ users for free. | While student | `active` | 2026-11-28 |
+| [DeepScan](https://deepscan.io/) | DeepScan is a platform for building better and more reliable JavaScript apps. Free 6-month trial while you are a student. | 6 months | `active` | 2026-11-28 |
+| [DevCycle](https://devcycle.com/) | DevCycle is a Feature Flag Management platform built for developers. 1 Free Year on our Starter Plan to Verified Students. Includes unlimited seats, unlimited feature flags, and unlimited usage. | 1 year | `active` | 2026-11-28 |
+| [GitHub Codespaces](https://github.com/features/codespaces) | Create a codespace to start developing in a secure, configurable, and dedicated development environment that works how and where you want it to. Free Pro level access to Codespaces to use anywhere in your account. | While student | `active` | 2026-12-05 |
+| [GitHub Desktop](https://desktop.github.com/) | Reduces frustration and makes Git and GitHub workflows more approachable. Open Source by GitHub, free for everyone. | Forever | `active` | 2026-12-05 |
 | [GitHub Pro](https://github.com/pricing) | Free use of the GitHub Pro plan while you are a student | While student | `active` | 2026-11-28 |
-| [GitKraken](https://www.gitkraken.com/github-student-developer-pack-bundle) | 6 months free of GitKraken Student plan + 80% off remaining months | 6 months + discount | `active` | 2026-11-28 |
-| [GitLens](https://www.gitkraken.com/gitlens) | GitLens+ Pro features included with GitKraken Student Pack | 6 months + discount | `active` | 2026-11-28 |
-| [Imgbot](https://imgbot.net/) | Free image optimization for all public and private projects | While student | `active` | 2026-11-28 |
-| [JetBrains](https://www.jetbrains.com/community/education/) | Free subscription for students, renewed annually | 12 months (renewable) | `active` | 2026-11-28 |
-| [LambdaTest](https://www.lambdatest.com/github-students) | Free LambdaTest Live Plan for one year | 1 year | `active` | 2026-11-28 |
-| [Polypane](https://polypane.app/github-students/) | Polypane free for 1 year | 1 year | `active` | 2026-11-28 |
-| [Requestly](https://requestly.com/) | Requestly Professional plan (worth $270) free for one year | 1 year | `active` | 2026-11-28 |
-| [Termius](https://termius.com/education) | Free access to Premium plan while you are a student | While student | `active` | 2026-11-28 |
+| [GitKraken](https://www.gitkraken.com/github-student-developer-pack-bundle) | GitKraken Desktop is the most popular Git client for Windows, Mac & Linux, offering both a GUI and terminal interface. Deep integration with GitHub repos and issues enable interactive pull request management and issue management directly in the client. The GitKraken Student Plan: Free for 6 months and then up to 80% off the Pro price as long as you’re a student. | 6 months + discount | `active` | 2026-11-28 |
+| [GitLens](https://www.gitkraken.com/gitlens) | GitLens is the #1 Git extension for VS Code; enriching your IDE with Git visualizations such as inline blame annotations, the Commit Graph, and the innovative Launchpad. GitLens provides auto-linking and rich hover information for GitHub pull requests and issues. The GitKraken Student plan: free for 6 months and then up to 80% off the Pro price as long as you’re a student. | 6 months + discount | `active` | 2026-11-28 |
+| [Imgbot](https://imgbot.net/) | Imgbot is a GitHub App that automatically optimizes your images. Free image optimization for all your public and private projects while you are a student. | While student | `active` | 2026-11-28 |
+| [JetBrains](https://www.jetbrains.com/community/education/) | Professional desktop IDEs: IntelliJ IDEA, PyCharm, and more. A free subscription for students, to be renewed annually. | 12 months (renewable) | `active` | 2026-11-28 |
+| [LambdaTest](https://www.lambdatest.com/github-students) | Perform automated and live interactive cross browser testing on 2000+ real browsers and operating systems online. Free LambdaTest Live Plan for one year. | 1 year | `active` | 2026-11-28 |
+| [Microsoft Visual Studio Dev Essentials](https://visualstudio.microsoft.com/dev-essentials/) | Free developer tools, cloud services and training from Microsoft. Visual Studio Community, Visual Studio Community for Mac, access to Pluralsight training, 1 free year of Azure services with $200 credit for the 1st month and more. | 1 year | `active` | 2026-12-05 |
+| [Polypane](https://polypane.app/github-students/) | A powerful browser and developer tool that lets developers and designers make better websites and web apps in less time. You'll get free use of Polypane's individual plan for 1 year. | 1 year | `active` | 2026-11-28 |
+| [Requestly](https://requestly.com/) | Requestly is an open-source tool for developers to intercept, modify, and mock HTTP requests and responses to build, test, and manage APIs Requestly Professional plan (worth $270) free for one year. | 1 year | `active` | 2026-11-28 |
+| [Termius](https://termius.com/education) | SSH client that works on desktop and mobile. Termius securely syncs data across all your devices. Free access to all Termius Pro and Termius Team features, while you're a student. | While student | `active` | 2026-11-28 |
 | [Testmail.app](https://testmail.app/) | Free Essential plan while you are a student | While student | `active` | 2026-11-28 |
-| [Tower](https://www.git-tower.com/students/github) | 6 months of Tower Pro free, then 70% off while enrolled (up to 4 years) | 6 months + discount | `active` | 2026-11-28 |
-| [Travis CI](https://www.travis-ci.com/) | Private builds for free while you are a student | While student | `active` | 2026-11-28 |
-| [Vaadin](https://vaadin.com/) | Free Pro subscription license to access commercial components and tools | While student | `active` | 2026-11-28 |
+| [Tower](https://www.git-tower.com/students/github) | The Git client that brings all of Git and GitHub's power to the desktop, for Mac and Windows. 6 months of Tower Pro free, then 70% off while enrolled, for up to 4 years. | 6 months + discount | `active` | 2026-11-28 |
+| [Travis CI](https://www.travis-ci.com/) | Continuous integration platform for open source and private projects Private builds for free while you're a student. | While student | `active` | 2026-11-28 |
+| [Vaadin](https://vaadin.com/) | Best open source Java framework for building Progressive Web Applications. Free Pro subscription license to access the commercial components and tools. | While student | `active` | 2026-11-28 |
+| [Visual Studio Code](https://code.visualstudio.com/) | Microsoft's goal is to empower all students with the best resources and tools as they learn to code. These coding packs help you download everything you need to start coding in Java, Python, or .NET. | Forever | `active` | 2026-12-05 |
 | [Working Copy](https://workingcopyapp.com/) | All Pro features for free while you are a student | While student | `active` | 2026-11-28 |
-| [Xojo](https://www.xojo.com/) | Xojo Desktop license free while you are a student | While student | `active` | 2026-11-28 |
-
-## Removed Offers
-
-| Partner | Benefit | Status | Notes |
-| :--- | :--- | :--- | :--- |
-| [Bump.sh](https://bump.sh/) | Free access to Standard plan, worth $149/month (left the pack 12/10/25) | `removed` | Left the pack on 2025-12-10 |
+| [Xojo](https://www.xojo.com/) | A cross-platform development tool for making native apps for Desktop, Mobile, Web and Raspberry Pi. Xojo Pro license free while you are a student. | While student | `active` | 2026-11-28 |
+| [.TECH](https://education.github.com/pack) | A powerful domain extension to convey that you belong to the technology industry. One standard .TECH domain free for 1 year. | While student | `needs-verification` | Not verified |
+| [Blackfire](https://education.github.com/pack) | Code performance measurement tool. Find & fix bottlenecks. Free Developer subscription for students. | While student | `needs-verification` | Not verified |
+| [Bump.sh](https://bump.sh/) | Free access to Standard plan, worth $149/month (left the pack 12/10/25) | While student | `removed` | 2026-11-28 |
+| [GitHub](https://github.com/contact) | Powerful collaboration, code review, and code management Free GitHub Pro while you are a student. | While student | `needs-verification` | Not verified |
+| [GitHub Copilot](https://github.com/orgs/community/discussions/categories/github-education) | Use GitHub Copilot Student to get autocomplete-style suggestions from an AI pair programmer as you code. GitHub Copilot Student is available to verified students. The plan includes unlimited code completions and an allowance of GitHub AI Credits, plus limited chat and agent usage with models available through auto model selection only. | While student | `needs-verification` | Not verified |
+| [HazeOver](https://hazeover.com/contact.html) | Get focused while working on your projects or studying with HazeOver for Mac. Free app license, including minor updates. | While student | `needs-verification` | Not verified |
+| [InterviewCake](https://education.github.com/pack) | Interview Cake makes coding interviews a piece of cake with practice questions, data structures and algorithms reference pages, cheat sheets, and more. Access to the full coding interview prep course for 1 week. | While student | `needs-verification` | Not verified |
+| [SimpleAnalytics](https://simpleanalytics.com/contact) | Privacy-friendly analytics with a simple interface and API. Starter plan free for one year, including 100k page views per month. | While student | `needs-verification` | Not verified |
+| [Testmail](https://education.github.com/pack) | Get unlimited email addresses and mailboxes for automating email tests with our powerful APIs. Free Essential plan while you're a student. | While student | `needs-verification` | Not verified |
+| [WorkingCopy](https://education.github.com/pack) | Powerful Git client for iPhone & iPad. All Pro features for free while you are a student. | While student | `needs-verification` | Not verified |
