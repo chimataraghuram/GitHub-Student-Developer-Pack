@@ -78,6 +78,37 @@ class TestOffersAndSync(unittest.TestCase):
             self.assertEqual(by_name["NewTool"]["status"], "needs-verification")
             self.assertEqual(by_name["Alpha"]["last_verified"], "2026-01-01")
 
+    def test_fetch_official_offers_html_fixture(self):
+        try:
+            import bs4  # noqa: F401
+        except ImportError:
+            self.skipTest("beautifulsoup4 not installed locally")
+
+        from unittest.mock import MagicMock, patch
+        from scripts.sync_offers import fetch_official_offers
+
+        html = """
+        <html><body>
+          <div data-testid="offer-card">
+            <h4>ExamplePartner</h4>
+            <p>Free Pro plan for 1 year</p>
+            <p>Get help at <a href="https://example.com/support">support</a></p>
+          </div>
+          <article><h4>Unrelated Blog Post</h4><p>Should be ignored</p></article>
+        </body></html>
+        """.encode("utf-8")
+
+        mock_resp = MagicMock()
+        mock_resp.read.return_value = html
+        mock_resp.__enter__.return_value = mock_resp
+
+        with patch("scripts.sync_offers.urlopen", return_value=mock_resp):
+            offers = fetch_official_offers()
+
+        self.assertEqual(len(offers), 1)
+        self.assertEqual(offers[0]["partner"], "ExamplePartner")
+        self.assertEqual(offers[0]["benefit"], "Free Pro plan for 1 year")
+
 
 if __name__ == "__main__":
     unittest.main()
