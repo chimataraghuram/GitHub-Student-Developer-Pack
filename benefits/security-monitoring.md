@@ -5,7 +5,7 @@
 | Partner | Benefit | Duration | Status | Last Verified |
 | :--- | :--- | :--- | :--- | :--- |
 | [1Password](https://1password.com/github-students) | Whether you’re coding, cramming for an exam, or collaborating with classmates, 1Password keeps all of your important information safe and at your fingertips. Get started with the password manager that is designed to simplify and secure the software development process. Get 1Password free for 2 years, including 1Password Developer Tools | 2 years | `active` | 2026-11-28 |
-| [Appfigures](https://appfigures.com/) | App Store analytics, optimization, and intelligence. "Free access to universal analytics and performance reports for one year. | 1 year | `active` | 2026-11-28 |
+| [Appfigures](https://appfigures.com/) | App Store analytics, optimization, and intelligence. Free access to universal analytics and performance reports for one year. | 1 year | `active` | 2026-11-28 |
 | [AstraSecurity](https://www.getastra.com/) | Security suite for your website - firewall, malware scanner & managed bug bounty platform. 6 month access to website firewall & malware scanner | 6 months | `active` | 2026-11-28 |
 | [Blackfire.io](https://www.blackfire.io/) | Free Profiler subscription for students and teachers | While student | `active` | 2026-11-28 |
 | [Clerk](https://clerk.com/) | Clerk provides authentication, user management, billing, and much more. Flexible APIs and prebuilt components allow you to launch SaaS billing apps and B2B auth quickly and securely. Free Pro plan while you're a student. | While student | `active` | 2026-11-28 |
